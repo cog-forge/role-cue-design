@@ -1,0 +1,1658 @@
+diff --git a/frontend/public/cue/cheer.svg b/frontend/public/cue/cheer.svg
+new file mode 100644
+index 0000000..ec11657
+--- /dev/null
++++ b/frontend/public/cue/cheer.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M132 94V46" stroke="#182846" stroke-width="25"/><path d="M130 52Q124 20 96 28M134 52Q140 20 168 28" stroke="#182846" stroke-width="25"/><path d="M132 98V46" stroke="#5d9fe6" stroke-width="9"/><path d="M130 52Q124 20 96 28M134 52Q140 20 168 28" stroke="#5d9fe6" stroke-width="9"/></g><path fill="#fbd060" d="M52 45Q54.7 57.3 67 60Q54.7 62.7 52 75Q49.3 62.7 37 60Q49.3 57.3 52 45Z"/><path fill="#fbd060" d="M222 29Q223.98 38.02 233 40Q223.98 41.98 222 51Q220.02 41.98 211 40Q220.02 38.02 222 29Z"/><path fill="#f6a6bd" d="M212 84Q213.44 90.56 220 92Q213.44 93.44 212 100Q210.56 93.44 204 92Q210.56 90.56 212 84Z"/><rect x="66" y="15" width="8" height="18" rx="4" fill="#f6a6bd" transform="rotate(-28 70 24)"/><rect x="186" y="5" width="8" height="18" rx="4" fill="#fbd060" transform="rotate(24 190 14)"/><rect x="34" y="91" width="8" height="18" rx="4" fill="#5d9fe6" transform="rotate(20 38 100)"/><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(62 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-62 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><path d="M92 161Q104 144 116 161" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 161Q160 144 172 161" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M117 179H147Q145 200 132 200T117 179Z" fill="#182846" stroke="#182846" stroke-width="5" stroke-linejoin="round"/><path d="M124 196Q132 188 140 196 132 201 124 196Z" fill="#f6a6bd"/></g></svg>
+diff --git a/frontend/public/cue/happy.svg b/frontend/public/cue/happy.svg
+new file mode 100644
+index 0000000..b9fa73b
+--- /dev/null
++++ b/frontend/public/cue/happy.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M132 94V52" stroke="#182846" stroke-width="25"/><path d="M130 58Q124 26 96 34M134 58Q140 26 168 34" stroke="#182846" stroke-width="25"/><path d="M132 98V52" stroke="#5d9fe6" stroke-width="9"/><path d="M130 58Q124 26 96 34M134 58Q140 26 168 34" stroke="#5d9fe6" stroke-width="9"/></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><path d="M92 161Q104 144 116 161" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 161Q160 144 172 161" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M117 179H147Q145 200 132 200T117 179Z" fill="#182846" stroke="#182846" stroke-width="5" stroke-linejoin="round"/><path d="M124 196Q132 188 140 196 132 201 124 196Z" fill="#f6a6bd"/></g></svg>
+diff --git a/frontend/public/cue/hello.svg b/frontend/public/cue/hello.svg
+new file mode 100644
+index 0000000..9faede5
+--- /dev/null
++++ b/frontend/public/cue/hello.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><g fill="#fff"><circle cx="110" cy="44" r="7"/><circle cx="133" cy="44" r="7"/><circle cx="156" cy="44" r="7"/></g></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-62 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="107" cy="151" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="163" cy="151" r="3.6" fill="#fff"/></g><path d="M120 182Q132 194 144 182" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+diff --git a/frontend/public/cue/listen.svg b/frontend/public/cue/listen.svg
+new file mode 100644
+index 0000000..122c958
+--- /dev/null
++++ b/frontend/public/cue/listen.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M46 150Q46 76 132 76T218 150" stroke="#182846" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 150Q46 76 132 76T218 150" stroke="#3671c5" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="22" y="138" width="34" height="56" rx="17" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="208" y="138" width="34" height="56" rx="17" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M40 194Q44 214 88 208" stroke="#182846" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="208" r="8" fill="#182846"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="107" cy="151" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="163" cy="151" r="3.6" fill="#fff"/></g><path d="M120 182Q132 194 144 182" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+diff --git a/frontend/public/cue/note.svg b/frontend/public/cue/note.svg
+new file mode 100644
+index 0000000..106f283
+--- /dev/null
++++ b/frontend/public/cue/note.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><path d="M106 36h54M106 52h34" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="106" cy="160" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="162" cy="160" r="3.6" fill="#fff"/></g><path d="M120 182Q132 194 144 182" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g transform="rotate(38 206 190)" stroke="#182846" stroke-linejoin="round"><rect x="196" y="140" width="20" height="62" rx="4" fill="#fbd060" stroke-width="8"/><path d="M197 202 206 220 215 202Z" fill="#fff" stroke-width="7"/></g><ellipse cx="206" cy="206" rx="17" ry="14" fill="#5d9fe6" stroke="#182846" stroke-width="8"/></g></svg>
+diff --git a/frontend/public/cue/proud.svg b/frontend/public/cue/proud.svg
+new file mode 100644
+index 0000000..e2eaa2e
+--- /dev/null
++++ b/frontend/public/cue/proud.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><path fill="#fbd060" d="M133 23Q136.78 40.22 154 44Q136.78 47.78 133 65Q129.22 47.78 112 44Q129.22 40.22 133 23Z"/></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><path d="M92 154Q104 165 116 154" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 154Q160 165 172 154" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 182Q132 194 144 182" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+diff --git a/frontend/public/cue/sad.svg b/frontend/public/cue/sad.svg
+new file mode 100644
+index 0000000..bf4ec80
+--- /dev/null
++++ b/frontend/public/cue/sad.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><path d="M132 58Q146 78 132 84 118 78 132 58Z" fill="#5d9fe6" stroke="#182846" stroke-width="7" stroke-linejoin="round"/><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="107" cy="151" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="163" cy="151" r="3.6" fill="#fff"/></g><path d="M88 136 108 129M176 136 156 129" stroke="#182846" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M178 164Q188 180 178 184 168 180 178 164Z" fill="#fff" stroke="#182846" stroke-width="5"/><path d="M120 193Q132 181 144 193" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+diff --git a/frontend/public/cue/sleep.svg b/frontend/public/cue/sleep.svg
+new file mode 100644
+index 0000000..9817289
+--- /dev/null
++++ b/frontend/public/cue/sleep.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g stroke="#3671c5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M134 72h16l-16 17h16" stroke-width="7"/><path d="M162 44h13l-13 14h13" stroke-width="6"/><path d="M186 22h10l-10 11h10" stroke-width="5"/></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><path d="M92 154Q104 165 116 154" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 154Q160 165 172 154" stroke="#182846" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 182Q132 194 144 182" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+diff --git a/frontend/public/cue/think.svg b/frontend/public/cue/think.svg
+new file mode 100644
+index 0000000..6916374
+--- /dev/null
++++ b/frontend/public/cue/think.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><g fill="#fff"><circle cx="110" cy="44" r="7"/><circle cx="133" cy="44" r="7"/><circle cx="156" cy="44" r="7"/></g></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="108" cy="149" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="164" cy="149" r="3.6" fill="#fff"/></g><path d="M120 188Q128 180 134 186T145 183" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+diff --git a/frontend/public/cue/wow.svg b/frontend/public/cue/wow.svg
+new file mode 100644
+index 0000000..6a14456
+--- /dev/null
++++ b/frontend/public/cue/wow.svg
+@@ -0,0 +1 @@
++<svg viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-belly"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><rect x="128.5" y="25" width="9" height="23" rx="4.5" fill="#fff"/><circle cx="133" cy="58" r="5.2" fill="#fff"/></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-belly)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="11.5" ry="14.5" fill="#182846"/><circle cx="108" cy="150" r="4.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="11.5" ry="14.5" fill="#182846"/><circle cx="164" cy="150" r="4.6" fill="#fff"/></g><ellipse cx="132" cy="188" rx="7.5" ry="10" fill="#182846"/></g></svg>
+diff --git a/frontend/src/app/(auth)/forgot-password/page.tsx b/frontend/src/app/(auth)/forgot-password/page.tsx
+index 8e0ef73..6f0c02e 100644
+--- a/frontend/src/app/(auth)/forgot-password/page.tsx
++++ b/frontend/src/app/(auth)/forgot-password/page.tsx
+@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
+ 
+ export default function ForgotPasswordPage() {
+   return (
+-    <LoginView>
++    <LoginView scene="recover">
+       <ForgotPasswordForm />
+     </LoginView>
+   );
+diff --git a/frontend/src/app/(auth)/register/page.tsx b/frontend/src/app/(auth)/register/page.tsx
+index b2efb97..86d8769 100644
+--- a/frontend/src/app/(auth)/register/page.tsx
++++ b/frontend/src/app/(auth)/register/page.tsx
+@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
+ 
+ export default function RegisterPage() {
+   return (
+-    <LoginView>
++    <LoginView scene="register">
+       <RegisterForm />
+     </LoginView>
+   );
+diff --git a/frontend/src/app/(auth)/reset-password/page.tsx b/frontend/src/app/(auth)/reset-password/page.tsx
+index af1e865..15ef843 100644
+--- a/frontend/src/app/(auth)/reset-password/page.tsx
++++ b/frontend/src/app/(auth)/reset-password/page.tsx
+@@ -13,7 +13,7 @@ export default async function ResetPasswordPage({
+ }: PageProps<"/reset-password">) {
+   const { token } = await searchParams;
+   return (
+-    <LoginView>
++    <LoginView scene="recover">
+       <ResetPasswordForm
+         token={typeof token === "string" ? token : undefined}
+       />
+diff --git a/frontend/src/app/(auth)/two-factor/page.tsx b/frontend/src/app/(auth)/two-factor/page.tsx
+index cd2e89b..7abada6 100644
+--- a/frontend/src/app/(auth)/two-factor/page.tsx
++++ b/frontend/src/app/(auth)/two-factor/page.tsx
+@@ -14,7 +14,7 @@ export default async function TwoFactorPage({
+ }: PageProps<"/two-factor">) {
+   const { returnTo } = await searchParams;
+   return (
+-    <LoginView>
++    <LoginView scene="verify">
+       <TwoFactorForm returnTo={workspaceReturnTo(returnTo)} />
+     </LoginView>
+   );
+diff --git a/frontend/src/app/globals.css b/frontend/src/app/globals.css
+index 6d3c450..04fa3c3 100644
+--- a/frontend/src/app/globals.css
++++ b/frontend/src/app/globals.css
+@@ -114,10 +114,9 @@
+   }
+ }
+ 
+-/* The public palette. The landing pages and the workspace sidebar keep it as designed; every other
+-   light screen is repainted by the "Workspace light theme" block below. */
+-:root,
+-html:not(.dark) [data-slot="workspace-sidebar"] {
++/* The public palette. The landing pages keep it as designed; every other light screen is repainted by the
++   "Workspace light theme" block below. */
++:root {
+   color-scheme: light;
+ 
+   /* The one place the brand colours live. A colour is always paired with the text colour used on top of it.
+@@ -548,8 +547,8 @@ html:not(.dark) [data-slot="workspace-sidebar"] {
+   }
+ }
+ 
+-/* Workspace light theme: pastel blue. The page is a pale sky, cards are white and float on it, and the
+-   landing's pastel hero colour carries through to the screens behind the sign-in. Public pages mark
++/* Workspace light theme: pastel blue. The sidebar is the pastel panel, the page beside it is white, and the
++   landing's pastel hero colour marks the one card that matters on a screen. Public pages mark
+    themselves with data-rolecue-theme="light" and keep the palette above. */
+ html:not(.dark):not(:has([data-rolecue-theme="light"])) {
+   --brand-primary: #3671c5;
+@@ -559,8 +558,8 @@ html:not(.dark):not(:has([data-rolecue-theme="light"])) {
+   --brand-secondary-foreground: #1f4f9f;
+   --brand-deep: #2256ad;
+ 
+-  --rolecue-canvas: #f3f9ff;
+-  --rolecue-canvas-rgb: 243 249 255;
++  --rolecue-canvas: #fdfeff;
++  --rolecue-canvas-rgb: 253 254 255;
+   --rolecue-surface: #ffffff;
+   --rolecue-surface-soft: #eaf4fe;
+   --rolecue-hero-surface: #c8e4fd;
+@@ -706,9 +705,66 @@ html:not(.dark):not(:has([data-rolecue-theme="light"])) {
+   --sidebar-ring: var(--rolecue-brand-blue);
+ }
+ 
+-/* The sidebar keeps its own typeface, shape and weight in both themes. */
+-html:not(.dark) [data-slot="workspace-sidebar"],
++/* The sidebar is a pastel panel. The current page is cut out of it in the colour of the page, so the panel
++   opens onto what you are reading. */
++html:not(.dark):not(:has([data-rolecue-theme="light"]))
++  [data-slot="workspace-sidebar"] {
++  --sidebar: #dcedfe;
++  --sidebar-foreground: #182846;
++  --sidebar-accent: rgb(255 255 255 / 55%);
++  --sidebar-accent-foreground: #182846;
++  --sidebar-border: rgb(34 86 173 / 16%);
++  --muted-foreground: #445a7e;
++  --secondary: rgb(255 255 255 / 62%);
++  --secondary-foreground: #182846;
++  --accent: rgb(255 255 255 / 55%);
++  --accent-foreground: #182846;
++}
+ html.dark [data-slot="workspace-sidebar"] {
++  --sidebar: #1b2a3f;
++  --sidebar-accent: rgb(255 255 255 / 7%);
++  --sidebar-border: rgb(255 255 255 / 12%);
++  --secondary: rgb(255 255 255 / 8%);
++  --accent: rgb(255 255 255 / 8%);
++}
++
++/* The cut-out. It runs to the edge of the panel, and two quarter circles round the corners it leaves. */
++.sidebar-notch {
++  --notch: 1.125rem;
++  position: absolute;
++  inset: 0 calc(var(--sidebar-gutter) * -1) 0 0;
++  border-radius: 9999px 0 0 9999px;
++  background: var(--background);
++}
++.sidebar-notch::before,
++.sidebar-notch::after {
++  content: "";
++  position: absolute;
++  right: 0;
++  width: var(--notch);
++  height: var(--notch);
++}
++.sidebar-notch::before {
++  bottom: 100%;
++  background: radial-gradient(
++    circle at 0 0,
++    transparent calc(var(--notch) - 0.5px),
++    var(--background) var(--notch)
++  );
++}
++.sidebar-notch::after {
++  top: 100%;
++  background: radial-gradient(
++    circle at 0 100%,
++    transparent calc(var(--notch) - 0.5px),
++    var(--background) var(--notch)
++  );
++}
++
++/* The sidebar keeps its own typeface, shape and weight in both themes. */
++[data-slot="workspace-sidebar"] {
++  /* The panel's own padding: how far the current page reaches past its row. */
++  --sidebar-gutter: 0.75rem;
+   --rolecue-font-sans:
+     var(--font-albert-sans), "Albert Sans", "PingFang SC", "Microsoft YaHei",
+     Arial, Helvetica, sans-serif;
+@@ -1424,3 +1480,172 @@ html[data-posting-transition]::view-transition-new(posting-tabs) {
+ .shadow-card .shadow-card {
+   --tw-shadow: 0 0 #0000;
+ }
++
++/* Cue, the mascot. It breathes, blinks and flicks its tail; nothing moves for people who ask for less. */
++@media (prefers-reduced-motion: no-preference) {
++  .cue-body {
++    transform-box: fill-box;
++    transform-origin: 50% 100%;
++    animation: cue-breathe 3.6s ease-in-out infinite;
++  }
++  .cue-eye {
++    transform-box: fill-box;
++    transform-origin: center;
++    animation: cue-blink 4.6s linear infinite;
++  }
++  .cue-tail {
++    transform-origin: 218px 138px;
++    animation: cue-tail 4.2s ease-in-out infinite;
++  }
++  .cue-wave {
++    animation: cue-wave 3.4s ease-in-out infinite;
++  }
++  .cue-dots > * {
++    animation: cue-dot 1.5s ease-in-out infinite;
++  }
++  .cue-dots > :nth-child(2) {
++    animation-delay: 0.16s;
++  }
++  .cue-dots > :nth-child(3) {
++    animation-delay: 0.32s;
++  }
++  .gooey-iconWrapper::before {
++    animation: cue-peek 0.7s var(--ease-smooth-out) 0.15s both;
++  }
++}
++@keyframes cue-breathe {
++  50% {
++    transform: scale(1.018, 0.982);
++  }
++}
++@keyframes cue-blink {
++  0%,
++  95%,
++  100% {
++    transform: scaleY(1);
++  }
++  97.5% {
++    transform: scaleY(0.1);
++  }
++}
++@keyframes cue-tail {
++  0%,
++  60%,
++  100% {
++    transform: rotate(0);
++  }
++  70% {
++    transform: rotate(9deg);
++  }
++  82% {
++    transform: rotate(-7deg);
++  }
++}
++@keyframes cue-wave {
++  0%,
++  45%,
++  100% {
++    transform: rotate(0);
++  }
++  10%,
++  26% {
++    transform: rotate(-18deg);
++  }
++  18%,
++  34% {
++    transform: rotate(8deg);
++  }
++}
++@keyframes cue-dot {
++  0%,
++  60%,
++  100% {
++    transform: translateY(0);
++  }
++  30% {
++    transform: translateY(-6px);
++  }
++}
++@keyframes cue-peek {
++  from {
++    opacity: 0;
++    transform: translate(-50%, 60%) scale(0.4);
++  }
++  60% {
++    opacity: 1;
++    transform: translate(-50%, -8%) scale(1.08);
++  }
++}
++
++/* Toasts follow the theme, and Cue looks over their edge with the mood of the message. */
++.gooey-wrapper {
++  font-family: var(--rolecue-font-sans);
++}
++.gooey-wrapper[data-theme] .gooey-blobSvg path {
++  fill: var(--popover);
++}
++.gooey-wrapper[data-theme] .gooey-blobSvg {
++  filter: drop-shadow(0 0 0.75px var(--toast-edge))
++    drop-shadow(0 0.625rem 1.25rem var(--toast-shade));
++}
++.gooey-wrapper {
++  --toast-edge: rgb(34 86 173 / 55%);
++  --toast-shade: rgb(34 86 173 / 20%);
++}
++.dark .gooey-wrapper {
++  --toast-edge: rgb(255 255 255 / 60%);
++  --toast-shade: rgb(0 0 0 / 45%);
++}
++.gooey-wrapper .gooey-timestamp {
++  display: none;
++}
++.gooey-contentCompact {
++  padding: 9px 18px 9px 12px;
++}
++.gooey-contentExpanded {
++  padding: 9px 18px 18px 12px;
++}
++.gooey-wrapper[data-theme] .gooey-title {
++  color: var(--popover-foreground);
++  font-family: var(--font-baloo), var(--rolecue-font-sans);
++  font-size: 1rem;
++  line-height: 1.3;
++}
++.gooey-wrapper[data-theme] .gooey-description {
++  color: var(--muted-foreground);
++  font-size: 0.875rem;
++  margin-top: 0.625rem;
++}
++.gooey-iconWrapper {
++  position: relative;
++  width: 3rem;
++  height: 1.375rem;
++}
++.gooey-titleSuccess .gooey-iconWrapper > *,
++.gooey-titleError .gooey-iconWrapper > *,
++.gooey-titleWarning .gooey-iconWrapper > *,
++.gooey-titleInfo .gooey-iconWrapper > * {
++  display: none;
++}
++.gooey-iconWrapper::before {
++  position: absolute;
++  bottom: -0.5rem;
++  left: 50%;
++  width: 3.5rem;
++  height: 3.4rem;
++  background: center / contain no-repeat;
++  transform: translate(-50%, 0);
++}
++.gooey-titleSuccess .gooey-iconWrapper::before {
++  content: "";
++  background-image: url("/cue/happy.svg");
++}
++.gooey-titleError .gooey-iconWrapper::before {
++  content: "";
++  background-image: url("/cue/sad.svg");
++}
++.gooey-titleWarning .gooey-iconWrapper::before,
++.gooey-titleInfo .gooey-iconWrapper::before {
++  content: "";
++  background-image: url("/cue/wow.svg");
++}
+diff --git a/frontend/src/components/cue/cue.tsx b/frontend/src/components/cue/cue.tsx
+new file mode 100644
+index 0000000..19fc5b1
+--- /dev/null
++++ b/frontend/src/components/cue/cue.tsx
+@@ -0,0 +1,455 @@
++import { useId, type ReactNode, type SVGProps } from "react";
++import { cn } from "@/lib/utils";
++
++/** Cue, the whale of RoleCue. What comes out of the spout is the voice, so the spout carries the mood. */
++export const cueMoods = [
++  "hello",
++  "happy",
++  "cheer",
++  "proud",
++  "think",
++  "wow",
++  "sad",
++  "sleep",
++  "listen",
++  "note",
++] as const;
++export type CueMood = (typeof cueMoods)[number];
++
++const INK = "#182846";
++const SKIN = "#a8d2fb";
++const DEEP = "#5d9fe6";
++const BLUE = "#3671c5";
++const PALE = "#eef7ff";
++const RIBS = "#c3def8";
++const BLUSH = "#f6a6bd";
++const SUN = "#fbd060";
++const WHITE = "#fff";
++
++const BODY =
++  "M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z";
++const outline = {
++  stroke: INK,
++  strokeWidth: 9,
++  strokeLinejoin: "round",
++} as const;
++const line = {
++  fill: "none",
++  strokeLinecap: "round",
++  strokeLinejoin: "round",
++} as const;
++
++function Star({
++  x,
++  y,
++  r,
++  fill = SUN,
++}: Record<"x" | "y" | "r", number> & { fill?: string }) {
++  const k = r * 0.18;
++  return (
++    <path
++      fill={fill}
++      d={`M${x} ${y - r}Q${x + k} ${y - k} ${x + r} ${y}Q${x + k} ${y + k} ${x} ${y + r}Q${x - k} ${y + k} ${x - r} ${y}Q${x - k} ${y - k} ${x} ${y - r}Z`}
++    />
++  );
++}
++
++function Confetti({
++  x,
++  y,
++  turn,
++  fill,
++}: Record<"x" | "y" | "turn", number> & { fill: string }) {
++  return (
++    <rect
++      x={x - 4}
++      y={y - 9}
++      width={8}
++      height={18}
++      rx={4}
++      fill={fill}
++      transform={`rotate(${turn} ${x} ${y})`}
++    />
++  );
++}
++
++/** The speech bubble of the logo, standing on the blowhole. */
++function Bubble({ children }: { children: ReactNode }) {
++  return (
++    <g transform="translate(-14 0)">
++      <path d="M121 72 134 94 145 70Z" fill={BLUE} {...outline} />
++      <rect
++        x={84}
++        y={14}
++        width={98}
++        height={60}
++        rx={28}
++        fill={BLUE}
++        {...outline}
++      />
++      <path d="M125 68 134 88 143 68Z" fill={BLUE} />
++      {children}
++    </g>
++  );
++}
++
++function Dots() {
++  return (
++    <g className="cue-dots" fill={WHITE}>
++      <circle cx={110} cy={44} r={7} />
++      <circle cx={133} cy={44} r={7} />
++      <circle cx={156} cy={44} r={7} />
++    </g>
++  );
++}
++
++function Fountain({ rise = 0 }: { rise?: number }) {
++  const y = (value: number) => value - rise;
++  const jet = `M130 ${y(58)}Q124 ${y(26)} 96 ${y(34)}M134 ${y(58)}Q140 ${y(26)} 168 ${y(34)}`;
++  return (
++    <g {...line}>
++      <path d={`M132 94V${y(52)}`} stroke={INK} strokeWidth={25} />
++      <path d={jet} stroke={INK} strokeWidth={25} />
++      <path d={`M132 98V${y(52)}`} stroke={DEEP} strokeWidth={9} />
++      <path d={jet} stroke={DEEP} strokeWidth={9} />
++    </g>
++  );
++}
++
++const spouts: Record<CueMood, ReactNode> = {
++  hello: (
++    <Bubble>
++      <Dots />
++    </Bubble>
++  ),
++  happy: <Fountain />,
++  cheer: (
++    <>
++      <Fountain rise={6} />
++      <Star x={52} y={60} r={15} />
++      <Star x={222} y={40} r={11} />
++      <Star x={212} y={92} r={8} fill={BLUSH} />
++      <Confetti x={70} y={24} turn={-28} fill={BLUSH} />
++      <Confetti x={190} y={14} turn={24} fill={SUN} />
++      <Confetti x={38} y={100} turn={20} fill={DEEP} />
++    </>
++  ),
++  proud: (
++    <Bubble>
++      <Star x={133} y={44} r={21} />
++    </Bubble>
++  ),
++  think: (
++    <Bubble>
++      <Dots />
++    </Bubble>
++  ),
++  wow: (
++    <Bubble>
++      <rect x={128.5} y={25} width={9} height={23} rx={4.5} fill={WHITE} />
++      <circle cx={133} cy={58} r={5.2} fill={WHITE} />
++    </Bubble>
++  ),
++  sad: (
++    <path
++      d="M132 58Q146 78 132 84 118 78 132 58Z"
++      fill={DEEP}
++      stroke={INK}
++      strokeWidth={7}
++      strokeLinejoin="round"
++    />
++  ),
++  sleep: (
++    <g className="cue-dots" stroke={BLUE} {...line}>
++      <path d="M134 72h16l-16 17h16" strokeWidth={7} />
++      <path d="M162 44h13l-13 14h13" strokeWidth={6} />
++      <path d="M186 22h10l-10 11h10" strokeWidth={5} />
++    </g>
++  ),
++  listen: null,
++  note: (
++    <Bubble>
++      <path d="M106 36h54M106 52h34" stroke={WHITE} strokeWidth={8} {...line} />
++    </Bubble>
++  ),
++};
++
++type Eyes = "open" | "big" | "joy" | "shut";
++type Mouth = "smile" | "open" | "oh" | "hmm" | "sad";
++const faces: Record<
++  CueMood,
++  { eyes: Eyes; mouth: Mouth; look?: [number, number] }
++> = {
++  hello: { eyes: "open", mouth: "smile" },
++  happy: { eyes: "joy", mouth: "open" },
++  cheer: { eyes: "joy", mouth: "open" },
++  proud: { eyes: "shut", mouth: "smile" },
++  think: { eyes: "open", mouth: "hmm", look: [4, -7] },
++  wow: { eyes: "big", mouth: "oh" },
++  sad: { eyes: "open", mouth: "sad" },
++  sleep: { eyes: "shut", mouth: "smile" },
++  listen: { eyes: "open", mouth: "smile" },
++  note: { eyes: "open", mouth: "smile", look: [2, 4] },
++};
++
++function Eye({
++  x,
++  eyes,
++  look = [3, -5],
++}: {
++  x: number;
++  eyes: Eyes;
++  look?: [number, number];
++}) {
++  const y = 156;
++  if (eyes === "joy" || eyes === "shut")
++    return (
++      <path
++        d={
++          eyes === "joy"
++            ? `M${x - 12} ${y + 5}Q${x} ${y - 12} ${x + 12} ${y + 5}`
++            : `M${x - 12} ${y - 2}Q${x} ${y + 9} ${x + 12} ${y - 2}`
++        }
++        stroke={INK}
++        strokeWidth={7}
++        {...line}
++      />
++    );
++  const big = eyes === "big";
++  return (
++    <g className="cue-eye">
++      <ellipse
++        cx={x}
++        cy={y}
++        rx={big ? 11.5 : 9}
++        ry={big ? 14.5 : 12}
++        fill={INK}
++      />
++      <circle
++        cx={x + (big ? 4 : look[0])}
++        cy={y + (big ? -6 : look[1])}
++        r={big ? 4.6 : 3.6}
++        fill={WHITE}
++      />
++    </g>
++  );
++}
++
++const mouths: Record<Mouth, ReactNode> = {
++  smile: (
++    <path
++      d="M120 182Q132 194 144 182"
++      stroke={INK}
++      strokeWidth={6.5}
++      {...line}
++    />
++  ),
++  hmm: (
++    <path
++      d="M120 188Q128 180 134 186T145 183"
++      stroke={INK}
++      strokeWidth={6.5}
++      {...line}
++    />
++  ),
++  sad: (
++    <path
++      d="M120 193Q132 181 144 193"
++      stroke={INK}
++      strokeWidth={6.5}
++      {...line}
++    />
++  ),
++  oh: <ellipse cx={132} cy={188} rx={7.5} ry={10} fill={INK} />,
++  open: (
++    <>
++      <path
++        d="M117 179H147Q145 200 132 200T117 179Z"
++        fill={INK}
++        stroke={INK}
++        strokeWidth={5}
++        strokeLinejoin="round"
++      />
++      <path d="M124 196Q132 188 140 196 132 201 124 196Z" fill={BLUSH} />
++    </>
++  ),
++};
++
++function Fin({
++  side,
++  up,
++  wave,
++}: {
++  side: -1 | 1;
++  up?: boolean;
++  wave?: boolean;
++}) {
++  const x = side < 0 ? 40 : 224;
++  return (
++    <g
++      className={wave ? "cue-wave" : undefined}
++      style={{ transformOrigin: `${x}px 176px` }}
++    >
++      <ellipse
++        cx={x + side * 14}
++        cy={178}
++        rx={25}
++        ry={15}
++        fill={DEEP}
++        transform={`rotate(${side * (up ? -62 : 26)} ${x} 176)`}
++        {...outline}
++      />
++    </g>
++  );
++}
++
++export function Cue({
++  mood = "hello",
++  eyesShut = false,
++  className,
++  ...props
++}: {
++  mood?: CueMood;
++  /** For the moment a password is typed: Cue does not look. */
++  eyesShut?: boolean;
++} & SVGProps<SVGSVGElement>) {
++  const belly = useId();
++  const face = eyesShut
++    ? { ...faces[mood], eyes: "shut" as const }
++    : faces[mood];
++  const cheer = mood === "cheer";
++  return (
++    <svg
++      viewBox="0 0 264 256"
++      xmlns="http://www.w3.org/2000/svg"
++      aria-hidden="true"
++      data-cue={mood}
++      className={cn("overflow-visible", className)}
++      {...props}
++    >
++      <clipPath id={belly}>
++        <path d={BODY} />
++      </clipPath>
++      <g className="cue-body">
++        {!cheer && mood !== "sleep" && (
++          <g className="cue-tail">
++            <path
++              d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z"
++              fill={DEEP}
++              {...outline}
++            />
++          </g>
++        )}
++        {spouts[mood]}
++        <Fin side={-1} up={cheer} />
++        <Fin side={1} up={cheer || mood === "hello"} wave={mood === "hello"} />
++        <path d={BODY} fill={SKIN} />
++        <g clipPath={`url(#${belly})`}>
++          <ellipse cx={132} cy={250} rx={92} ry={48} fill={PALE} />
++          <path
++            d="M96 214v26M120 208v32M144 208v32M168 214v26"
++            stroke={RIBS}
++            strokeWidth={5}
++            {...line}
++          />
++        </g>
++        <path d={BODY} fill="none" {...outline} />
++        {mood === "listen" && (
++          <>
++            <path
++              d="M46 150Q46 76 132 76T218 150"
++              stroke={INK}
++              strokeWidth={22}
++              {...line}
++            />
++            <path
++              d="M46 150Q46 76 132 76T218 150"
++              stroke={BLUE}
++              strokeWidth={8}
++              {...line}
++            />
++            <rect
++              x={22}
++              y={138}
++              width={34}
++              height={56}
++              rx={17}
++              fill={BLUE}
++              {...outline}
++            />
++            <rect
++              x={208}
++              y={138}
++              width={34}
++              height={56}
++              rx={17}
++              fill={BLUE}
++              {...outline}
++            />
++            <path
++              d="M40 194Q44 214 88 208"
++              stroke={INK}
++              strokeWidth={8}
++              {...line}
++            />
++            <circle cx={92} cy={208} r={8} fill={INK} />
++          </>
++        )}
++        <ellipse cx={74} cy={180} rx={13} ry={8} fill={BLUSH} />
++        <ellipse cx={190} cy={180} rx={13} ry={8} fill={BLUSH} />
++        <Eye x={104} eyes={face.eyes} look={face.look} />
++        <Eye x={160} eyes={face.eyes} look={face.look} />
++        {mood === "sad" && (
++          <>
++            <path
++              d="M88 136 108 129M176 136 156 129"
++              stroke={INK}
++              strokeWidth={6}
++              {...line}
++            />
++            <path
++              d="M178 164Q188 180 178 184 168 180 178 164Z"
++              fill={WHITE}
++              stroke={INK}
++              strokeWidth={5}
++            />
++          </>
++        )}
++        {mouths[face.mouth]}
++        {mood === "note" && (
++          <>
++            <g
++              transform="rotate(38 206 190)"
++              stroke={INK}
++              strokeLinejoin="round"
++            >
++              <rect
++                x={196}
++                y={140}
++                width={20}
++                height={62}
++                rx={4}
++                fill={SUN}
++                strokeWidth={8}
++              />
++              <path
++                d="M197 202 206 220 215 202Z"
++                fill={WHITE}
++                strokeWidth={7}
++              />
++            </g>
++            <ellipse
++              cx={206}
++              cy={206}
++              rx={17}
++              ry={14}
++              fill={DEEP}
++              stroke={INK}
++              strokeWidth={8}
++            />
++          </>
++        )}
++      </g>
++    </svg>
++  );
++}
+diff --git a/frontend/src/components/layout/application-shell.tsx b/frontend/src/components/layout/application-shell.tsx
+index 07e460f..32ef3e4 100644
+--- a/frontend/src/components/layout/application-shell.tsx
++++ b/frontend/src/components/layout/application-shell.tsx
+@@ -140,7 +140,7 @@ export function ApplicationShell({
+             aria-label={t("sidebarLabel")}
+             data-slot="workspace-sidebar"
+             className={cn(
+-              "sticky top-3 m-3 mr-0 h-[calc(100dvh-24px)] shrink-0 rounded-3xl border bg-sidebar text-sidebar-foreground shadow-sm transition-[width] duration-550 ease-[cubic-bezier(.32,.72,0,1)] motion-reduce:transition-none",
++              "sticky top-3 m-3 mr-0 h-[calc(100dvh-24px)] shrink-0 rounded-3xl bg-sidebar text-sidebar-foreground transition-[width] duration-550 ease-[cubic-bezier(.32,.72,0,1)] motion-reduce:transition-none",
+               preferences.collapsed ? "w-[72px]" : "w-[264px]",
+             )}
+           >
+diff --git a/frontend/src/components/layout/workspace-sidebar-navigation.tsx b/frontend/src/components/layout/workspace-sidebar-navigation.tsx
+index 700e586..65a9973 100644
+--- a/frontend/src/components/layout/workspace-sidebar-navigation.tsx
++++ b/frontend/src/components/layout/workspace-sidebar-navigation.tsx
+@@ -80,7 +80,7 @@ export function WorkspaceSidebarNavigation({
+     <LayoutGroup id={navGroupId}>
+       <nav
+         aria-label={t("roleNavigation", { role })}
+-        className="sidebar-scroll -mr-2 min-h-0 flex-1 space-y-2 overflow-x-hidden overflow-y-auto overscroll-contain pr-2.5"
++        className="sidebar-scroll -mr-(--sidebar-gutter) min-h-0 flex-1 space-y-2 overflow-x-hidden overflow-y-auto overscroll-contain pr-(--sidebar-gutter)"
+       >
+         <ul>{renderItem(overview)}</ul>
+         <ul className="space-y-1">
+@@ -262,7 +262,8 @@ function NavigationLink({
+             "font-medium text-muted-foreground",
+             nested && "gap-2 pl-1",
+             collapsed && "justify-center px-0",
+-            selected && "font-semibold text-sidebar-foreground",
++            selected &&
++              "font-semibold text-brand-primary-ink hover:bg-transparent",
+             selected && collapsed && "bg-transparent",
+           )}
+         >
+@@ -271,13 +272,14 @@ function NavigationLink({
+               aria-hidden="true"
+               layoutId="sidebar-active-pill"
+               transition={reducedMotion ? { duration: 0 } : MOTION_SPRING}
+-              className="pointer-events-none absolute inset-0 -z-10 rounded-lg bg-sidebar-accent"
++              className="sidebar-notch pointer-events-none -z-10"
+             />
+           )}
+           <span
+             className={cn(
+               "grid size-8 shrink-0 place-items-center rounded-lg transition-colors duration-(--duration-quick)",
+-              selected && "bg-workspace-accent text-white shadow-xs",
++              selected &&
++                "rounded-full bg-workspace-accent text-white shadow-xs",
+             )}
+           >
+             <WorkspaceNavigationIcon
+diff --git a/frontend/src/components/layout/workspace-sidebar.tsx b/frontend/src/components/layout/workspace-sidebar.tsx
+index a6574f6..54fafe8 100644
+--- a/frontend/src/components/layout/workspace-sidebar.tsx
++++ b/frontend/src/components/layout/workspace-sidebar.tsx
+@@ -95,7 +95,7 @@ export function WorkspaceSidebar({
+           <WorkspaceSidebarHint label={t("expandSidebar")} enabled>
+             <Button
+               variant="ghost"
+-              className="group relative size-12 rounded-xl"
++              className="group relative size-12 rounded-xl p-0"
+               aria-label={t("expandSidebar")}
+               aria-expanded={false}
+               onClick={onToggle}
+diff --git a/frontend/src/components/ui/ai-loader.tsx b/frontend/src/components/ui/ai-loader.tsx
+index 745a74c..6480c09 100644
+--- a/frontend/src/components/ui/ai-loader.tsx
++++ b/frontend/src/components/ui/ai-loader.tsx
+@@ -1,5 +1,6 @@
+ "use client";
+ import { useTranslations } from "next-intl";
++import { Cue } from "@/components/cue/cue";
+ import { cn } from "@/lib/utils";
+ 
+ export interface AiLoaderProps {
+@@ -65,14 +66,12 @@ export function AiLoader({
+       <div
+         role="status"
+         aria-live="polite"
+-        className={cn("flex items-start gap-4", className)}
++        className={cn("flex items-center gap-4 sm:gap-6", className)}
+       >
+-        <div
+-          aria-hidden="true"
+-          className="grid size-12 shrink-0 place-items-center rounded-2xl bg-rolecue-brand/10 text-rolecue-brand sm:size-14"
+-        >
+-          {morphShape}
+-        </div>
++        <Cue
++          mood={stage === "evaluating" ? "note" : "think"}
++          className="w-24 shrink-0 sm:w-28"
++        />
+         <div className="min-w-0 space-y-1">
+           <Title className="block text-lg leading-snug font-semibold tracking-tight">
+             {text}
+diff --git a/frontend/src/components/ui/empty-state.tsx b/frontend/src/components/ui/empty-state.tsx
+index 045b685..67a28ce 100644
+--- a/frontend/src/components/ui/empty-state.tsx
++++ b/frontend/src/components/ui/empty-state.tsx
+@@ -10,6 +10,7 @@ import {
+   SearchX,
+   type LucideIcon,
+ } from "lucide-react";
++import { Cue, type CueMood } from "@/components/cue/cue";
+ import { Button } from "@/components/ui/button";
+ import { cn } from "@/lib/utils";
+ 
+@@ -29,6 +30,8 @@ export interface EmptyStateProps {
+   action?: EmptyStateAction;
+   secondaryAction?: EmptyStateAction;
+   variant?: "default" | "dashed" | "card" | "plain";
++  /** Cue stands in for the icons when the empty state is the whole page. False keeps the icons. */
++  cue?: CueMood | false;
+   isSearch?: boolean;
+   searchQuery?: string;
+   onClearSearch?: () => void;
+@@ -48,6 +51,11 @@ export function EmptyState({
+   searchQuery,
+   onClearSearch,
+   onResetFilters,
++  cue = variant === "dashed" || variant === "plain"
++    ? false
++    : isSearch || onClearSearch || onResetFilters
++      ? "think"
++      : "hello",
+   className,
+   children,
+ }: EmptyStateProps) {
+@@ -81,16 +89,19 @@ export function EmptyState({
+         "flex min-h-[16rem] w-full flex-col items-center justify-center p-8 text-center sm:p-12",
+         "animate-in fade-in-50 zoom-in-95 duration-200 motion-reduce:animate-none",
+         variant === "default" &&
+-          "rounded-2xl border-2 border-dashed border-input bg-card/60",
++          "rounded-3xl bg-card shadow-card ring-1 ring-border/70",
+         variant === "dashed" &&
+           "rounded-2xl border border-dashed border-border/80 bg-muted/20",
+-        variant === "card" && "rounded-2xl border bg-card p-8 shadow-sm",
++        variant === "card" &&
++          "rounded-3xl bg-card p-8 shadow-card ring-1 ring-border/70",
+         variant === "plain" && "border-none bg-transparent",
+         className,
+       )}
+     >
+       {/* Icon cluster: stacked layers like in @serafimcloud/empty-state */}
+-      {displayIcons.length > 0 && (
++      {cue ? (
++        <Cue mood={cue} className="mb-4 w-36" />
++      ) : displayIcons.length > 0 ? (
+         <div className="relative mb-5 flex items-center justify-center">
+           {displayIcons.length === 1 && (
+             <div className="flex size-14 items-center justify-center rounded-2xl bg-brand-secondary text-brand-secondary-foreground transition-transform duration-300 hover:scale-105 motion-reduce:transition-none">
+@@ -153,7 +164,7 @@ export function EmptyState({
+             </div>
+           )}
+         </div>
+-      )}
++      ) : null}
+ 
+       {/* Typography */}
+       <div className="max-w-md space-y-2">
+diff --git a/frontend/src/components/ui/not-found-view.tsx b/frontend/src/components/ui/not-found-view.tsx
+index ae42e75..ef9aeb8 100644
+--- a/frontend/src/components/ui/not-found-view.tsx
++++ b/frontend/src/components/ui/not-found-view.tsx
+@@ -4,6 +4,7 @@ import { useState } from "react";
+ import Link from "next/link";
+ import { useTranslations } from "next-intl";
+ import { ArrowRight, Search } from "lucide-react";
++import { Cue } from "@/components/cue/cue";
+ import { Button } from "@/components/ui/button";
+ import { Input } from "@/components/ui/input";
+ import { routes } from "@/config/routes";
+@@ -49,7 +50,8 @@ export function NotFoundView({
+       }
+     >
+       <div className="flex flex-col items-center gap-2">
+-        <span className="text-6xl font-bold tracking-tight tabular-nums sm:text-7xl">
++        <Cue mood="think" className="mb-2 w-44" />
++        <span className="text-sm font-bold text-muted-foreground tabular-nums">
+           404
+         </span>
+         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+diff --git a/frontend/src/features/admin/moderation/components/moderation-queue.tsx b/frontend/src/features/admin/moderation/components/moderation-queue.tsx
+index aa5c95b..3e7f8e6 100644
+--- a/frontend/src/features/admin/moderation/components/moderation-queue.tsx
++++ b/frontend/src/features/admin/moderation/components/moderation-queue.tsx
+@@ -156,6 +156,7 @@ export function ModerationQueue({ filters }: { filters: QueueFilters }) {
+       ) : page && page.items.length === 0 ? (
+         <EmptyState
+           icons={[ClipboardCheck]}
++          cue="happy"
+           title={t(`empty.${filters.status}`)}
+           description={t("emptyHint")}
+           action={
+diff --git a/frontend/src/features/auth/components/login-view.tsx b/frontend/src/features/auth/components/login-view.tsx
+index aa99426..5472985 100644
+--- a/frontend/src/features/auth/components/login-view.tsx
++++ b/frontend/src/features/auth/components/login-view.tsx
+@@ -1,16 +1,26 @@
+ import { useTranslations } from "next-intl";
+-import Image from "next/image";
+ import * as React from "react";
++import { Cue, type CueMood } from "@/components/cue/cue";
+ import { LanguageSwitcher } from "@/components/layout/language-switcher";
+ 
++const moods = {
++  login: "hello",
++  register: "cheer",
++  recover: "think",
++  verify: "wow",
++} as const satisfies Record<string, CueMood>;
++
+ export interface LoginViewProps {
+   children?: React.ReactNode;
++  /** Which step this is: Cue greets, helps or waits accordingly. */
++  scene?: keyof typeof moods;
+ }
+ 
+-export function LoginView({ children }: LoginViewProps) {
++export function LoginView({ children, scene = "login" }: LoginViewProps) {
+   const t = useTranslations("auth.login");
++  const cue = useTranslations("auth.cue");
+   return (
+-    <main className="min-h-screen bg-background text-foreground antialiased">
++    <main className="group/auth min-h-screen bg-background text-foreground antialiased">
+       <div className="flex min-h-screen">
+         {/* Left column: Authentication surface */}
+         <div className="flex min-h-screen w-full flex-col lg:w-1/2">
+@@ -31,15 +41,25 @@ export function LoginView({ children }: LoginViewProps) {
+           aria-hidden="true"
+           className="relative hidden min-h-screen lg:block lg:w-1/2 p-3"
+         >
+-          <div className="relative h-full w-full overflow-hidden rounded-3xl bg-hero">
+-            <Image
+-              src="/images/onboarding-art-blue.webp"
+-              alt=""
+-              fill
+-              loading="eager"
+-              sizes="(min-width: 1024px) 150vw, 1px"
+-              className="object-cover object-[32%_50%] motion-safe:transition-transform motion-safe:duration-700 motion-safe:hover:scale-[1.01]"
+-            />
++          <div className="flex h-full w-full flex-col justify-center overflow-hidden rounded-3xl bg-hero px-12 text-hero-foreground xl:px-20">
++            <div className="grid w-64 *:col-start-1 *:row-start-1 xl:w-80">
++              <Cue
++                mood={moods[scene]}
++                className="group-has-[input[type=password]:focus]/auth:invisible"
++              />
++              {/* Cue does not look while a password is typed. */}
++              <Cue
++                mood={moods[scene]}
++                eyesShut
++                className="invisible group-has-[input[type=password]:focus]/auth:visible"
++              />
++            </div>
++            <p className="mt-8 max-w-[11ch] font-heading text-5xl leading-[1.12] font-extrabold text-balance xl:text-6xl xl:leading-[1.12]">
++              {cue(`title.${scene}`)}
++            </p>
++            <p className="mt-4 max-w-sm text-lg leading-relaxed text-hero-muted">
++              {cue(`text.${scene}`)}
++            </p>
+           </div>
+         </aside>
+       </div>
+diff --git a/frontend/src/features/candidate/applications/components/application-detail.tsx b/frontend/src/features/candidate/applications/components/application-detail.tsx
+index 6987694..cd9fc95 100644
+--- a/frontend/src/features/candidate/applications/components/application-detail.tsx
++++ b/frontend/src/features/candidate/applications/components/application-detail.tsx
+@@ -33,6 +33,7 @@ import { ShortWindowNotice } from "./short-window-notice";
+ import { useFormatters } from "@/lib/i18n/use-formatters";
+ import { useTranslations } from "next-intl";
+ import { PageHeader } from "@/components/layout/page-header";
++import { Cue } from "@/components/cue/cue";
+ import { cn } from "@/lib/utils";
+ 
+ // One Application for the Candidate who submitted it. It never shows a transcript, audio or video.
+@@ -183,12 +184,21 @@ function ApplicationContent({
+                 : "bg-card shadow-card ring-1 ring-border/70",
+             )}
+           >
+-            <StatusMessage
+-              status={status}
+-              passed={passed}
+-              reason={reason}
+-              t={t}
+-            />
++            <div className="flex items-start justify-between gap-6">
++              <StatusMessage
++                status={status}
++                passed={passed}
++                reason={reason}
++                t={t}
++              />
++              {/* Good news only: a rejection is read without a mascot. */}
++              {(canStart || status === "approved") && (
++                <Cue
++                  mood={status === "approved" ? "cheer" : "hello"}
++                  className="-my-3 hidden w-32 shrink-0 sm:block"
++                />
++              )}
++            </div>
+             <ApplicationProgress application={application} onHero={canStart} />
+             {canStart && (
+               <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+diff --git a/frontend/src/features/candidate/applications/components/application-list.tsx b/frontend/src/features/candidate/applications/components/application-list.tsx
+index cd8832c..fcb4145 100644
+--- a/frontend/src/features/candidate/applications/components/application-list.tsx
++++ b/frontend/src/features/candidate/applications/components/application-list.tsx
+@@ -16,7 +16,6 @@ import { Clock, Inbox } from "lucide-react";
+ import { Button } from "@/components/ui/button";
+ import { Skeleton } from "@/components/ui/skeleton";
+ import { routes } from "@/config/routes";
+-import { cn } from "@/lib/utils";
+ import { useSessionUser } from "@/features/auth/components/session-gate";
+ import {
+   candidateApplicationKeys,
+@@ -102,7 +101,7 @@ export function CandidateApplicationList() {
+ 
+   if (items.length === 0 && page > 1)
+     return (
+-      <EmptyState title={t("list.pastEnd")} description="">
++      <EmptyState cue="think" title={t("list.pastEnd")} description="">
+         <ArrowButton
+           variant="outline"
+           href={routes.applications}
+@@ -118,6 +117,7 @@ export function CandidateApplicationList() {
+         <ApplicationFilters filters={filters} onChange={apply} />
+         <EmptyState
+           icons={[Inbox]}
++          cue="think"
+           title={t("list.noMatchTitle")}
+           description={t("list.noMatchBody")}
+         >
+diff --git a/frontend/src/features/dashboard/components/next-step-card.tsx b/frontend/src/features/dashboard/components/next-step-card.tsx
+index 15e760c..3ce6986 100644
+--- a/frontend/src/features/dashboard/components/next-step-card.tsx
++++ b/frontend/src/features/dashboard/components/next-step-card.tsx
+@@ -1,10 +1,12 @@
+ "use client";
+ 
+ import { ArrowButton } from "@/components/ui/arrow-button";
++import { useState } from "react";
+ import Link from "next/link";
+ import { useQuery } from "@tanstack/react-query";
+ import { useTranslations } from "next-intl";
+ import { CalendarClock, PlayCircle, Sparkles } from "lucide-react";
++import { Cue } from "@/components/cue/cue";
+ import { Button } from "@/components/ui/button";
+ import { Badge } from "@/components/ui/badge";
+ import { routes } from "@/config/routes";
+@@ -18,6 +20,8 @@ import type { PracticeQuery } from "../api/dashboard";
+ import { recentPractice } from "../utils/practice-summary";
+ import { DashboardCard, CardError, CardLoading } from "./dashboard-card";
+ 
++const DAY = 24 * 60 * 60 * 1000;
++
+ export function NextStepCard({
+   practice,
+   className,
+@@ -28,6 +32,7 @@ export function NextStepCard({
+   const t = useTranslations("candidate.dashboard.nextStep");
+   const user = useSessionUser();
+   const fmt = useFormatters();
++  const [now] = useState(() => Date.now());
+   const applications = useQuery({
+     queryKey: candidateApplicationKeys.list(user.id, 1),
+     queryFn: ({ signal }) => listCandidateApplications(1, signal),
+@@ -43,6 +48,18 @@ export function NextStepCard({
+   const ongoing = recentPractice(practice.data?.items ?? []).find(
+     (item) => item.status === "in_progress",
+   );
++  // Cue speaks up when the invitation runs out within a day, and nods off when practice has stopped.
++  const last = recentPractice(practice.data?.items ?? [])[0];
++  const mood =
++    ready?.interview_deadline &&
++    Date.parse(ready.interview_deadline) - now < DAY
++      ? "wow"
++      : !ready &&
++          !ongoing &&
++          last &&
++          now - Date.parse(last.started_at) > 7 * DAY
++        ? "sleep"
++        : "hello";
+   return (
+     <DashboardCard
+       isLoading={applications.isPending}
+@@ -119,24 +136,28 @@ export function NextStepCard({
+               })}
+             </p>
+           )}
+-          <ArrowButton
+-            variant="outline"
+-            className="h-11 w-full border-transparent"
+-            href={
+-              ready
+-                ? routes.application(ready.id)
+-                : ongoing
+-                  ? routes.interviews.room(ongoing.id)
+-                  : routes.interviews.root
+-            }
+-            label={
+-              ready
+-                ? t("openApplication")
+-                : ongoing
+-                  ? t("openSession")
+-                  : t("practiceAction")
+-            }
+-          />
++          {/* Cue sits on the edge of the card, beside the one thing to do. */}
++          <div className="-mb-5 flex flex-wrap items-end justify-between gap-x-3 gap-y-2 sm:-mb-6">
++            <ArrowButton
++              variant="outline"
++              className="mb-5 h-11 border-transparent sm:mb-6"
++              href={
++                ready
++                  ? routes.application(ready.id)
++                  : ongoing
++                    ? routes.interviews.room(ongoing.id)
++                    : routes.interviews.root
++              }
++              label={
++                ready
++                  ? t("openApplication")
++                  : ongoing
++                    ? t("openSession")
++                    : t("practiceAction")
++              }
++            />
++            <Cue mood={mood} className="-mr-1 -mb-1 ml-auto w-32" />
++          </div>
+         </div>
+       )}
+     </DashboardCard>
+diff --git a/frontend/src/features/history/components/interview-history.tsx b/frontend/src/features/history/components/interview-history.tsx
+index 6632ebd..7fb1b6d 100644
+--- a/frontend/src/features/history/components/interview-history.tsx
++++ b/frontend/src/features/history/components/interview-history.tsx
+@@ -169,7 +169,12 @@ function HistoryPanel({
+       {loading ? (
+         <TableSkeleton columns={5} label={t("loading")} />
+       ) : pastEnd ? (
+-        <EmptyState variant="plain" title={t("pastEnd")} description="">
++        <EmptyState
++          variant="plain"
++          cue="think"
++          title={t("pastEnd")}
++          description=""
++        >
+           <ArrowButton
+             variant="outline"
+             className="mt-4"
+@@ -181,6 +186,7 @@ function HistoryPanel({
+         <EmptyState
+           variant="plain"
+           icons={[Inbox]}
++          cue="hello"
+           title={
+             filters.type === "practice"
+               ? t("emptyPractice")
+diff --git a/frontend/src/features/interview-setup/components/preflight-check.tsx b/frontend/src/features/interview-setup/components/preflight-check.tsx
+index 573842f..15da834 100644
+--- a/frontend/src/features/interview-setup/components/preflight-check.tsx
++++ b/frontend/src/features/interview-setup/components/preflight-check.tsx
+@@ -11,6 +11,7 @@ import {
+   RefreshCw,
+   TriangleAlert,
+ } from "lucide-react";
++import { Cue } from "@/components/cue/cue";
+ import { Button } from "@/components/ui/button";
+ import { Progress } from "@/components/ui/progress";
+ import { MorphButton, type MorphPhase } from "@/components/ui/morph-button";
+@@ -151,6 +152,7 @@ export function PreflightCheck({
+         >
+           {t("title")}
+         </h2>
++        <Cue mood="listen" className="-my-6 ml-auto w-20 shrink-0" />
+       </div>
+ 
+       <div className="space-y-1.5">
+diff --git a/frontend/src/features/job-board/components/job-board.tsx b/frontend/src/features/job-board/components/job-board.tsx
+index c229531..a740b82 100644
+--- a/frontend/src/features/job-board/components/job-board.tsx
++++ b/frontend/src/features/job-board/components/job-board.tsx
+@@ -235,7 +235,7 @@ export function JobBoard() {
+           isRetrying={query.isFetching}
+         ></ErrorState>
+       ) : page && page.items.length === 0 && total > 0 ? (
+-        <EmptyState title={t("pastEnd")} description="">
++        <EmptyState cue="think" title={t("pastEnd")} description="">
+           <Button
+             asChild
+             variant="outline"
+@@ -249,6 +249,7 @@ export function JobBoard() {
+       ) : page && page.items.length === 0 ? (
+         <EmptyState
+           icons={[BriefcaseBusiness]}
++          cue={filtered ? "think" : "hello"}
+           title={filtered ? t("noMatchTitle") : t("emptyTitle")}
+           description={filtered ? t("noMatchText") : t("emptyText")}
+         >
+diff --git a/frontend/src/features/marketplace/components/admin-marketplace-screen.tsx b/frontend/src/features/marketplace/components/admin-marketplace-screen.tsx
+index 02435d6..682f98b 100644
+--- a/frontend/src/features/marketplace/components/admin-marketplace-screen.tsx
++++ b/frontend/src/features/marketplace/components/admin-marketplace-screen.tsx
+@@ -150,6 +150,7 @@ export function AdminMarketplaceScreen() {
+           {!listings.data.items.length ? (
+             <EmptyState
+               icons={[ClipboardCheck]}
++              cue="happy"
+               title={t("queueEmpty")}
+               description={t("queueEmptyDescription")}
+             />
+diff --git a/frontend/src/features/onboarding/components/onboarding-dialog.tsx b/frontend/src/features/onboarding/components/onboarding-dialog.tsx
+index 2dea74e..22c372c 100644
+--- a/frontend/src/features/onboarding/components/onboarding-dialog.tsx
++++ b/frontend/src/features/onboarding/components/onboarding-dialog.tsx
+@@ -108,7 +108,6 @@ export function OnboardingDialog({ user }: { user: SessionUser }) {
+           className="max-h-[calc(100dvh-1.5rem)] max-w-[calc(100%_-_1.5rem)] gap-0 overflow-y-auto rounded-2xl border-0 bg-transparent p-0 shadow-none sm:max-w-[640px]"
+         >
+           <OnboardingFrame
+-            imageSrc="/images/onboarding-art-blue.webp"
+             topBar={
+               <Button
+                 type="button"
+diff --git a/frontend/src/features/onboarding/components/onboarding-frame.tsx b/frontend/src/features/onboarding/components/onboarding-frame.tsx
+index df6f3fb..77eefcc 100644
+--- a/frontend/src/features/onboarding/components/onboarding-frame.tsx
++++ b/frontend/src/features/onboarding/components/onboarding-frame.tsx
+@@ -1,13 +1,11 @@
+ "use client";
+ 
+ import type { HTMLAttributes, ReactNode } from "react";
+-import Image from "next/image";
+ import { motion, useReducedMotion } from "framer-motion";
++import { Cue } from "@/components/cue/cue";
+ import { cn } from "@/lib/utils";
+ 
+ type OnboardingFrameProps = HTMLAttributes<HTMLDivElement> & {
+-  imageSrc: string;
+-  imageAlt?: string;
+   topBar?: ReactNode;
+   progress?: ReactNode;
+   heading: ReactNode;
+@@ -17,8 +15,6 @@ type OnboardingFrameProps = HTMLAttributes<HTMLDivElement> & {
+ 
+ /** Visual shell only; the feature owns form state, validation, and submission. */
+ export function OnboardingFrame({
+-  imageSrc,
+-  imageAlt = "",
+   topBar,
+   progress,
+   heading,
+@@ -38,16 +34,8 @@ export function OnboardingFrame({
+       )}
+       {...props}
+     >
+-      <div className="relative h-40 overflow-hidden bg-muted sm:h-48">
+-        <Image
+-          src={imageSrc}
+-          alt={imageAlt}
+-          fill
+-          priority
+-          sizes="(max-width: 640px) 100vw, 640px"
+-          className="object-cover object-center dark:brightness-75"
+-        />
+-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-card to-transparent" />
++      <div className="relative flex h-40 items-end justify-center bg-hero sm:h-48">
++        <Cue mood="hello" className="w-36 sm:w-44" />
+         {topBar && (
+           <div className="absolute inset-x-4 top-4 z-10 flex items-center justify-end gap-3 sm:inset-x-6">
+             {topBar}
+@@ -58,7 +46,7 @@ export function OnboardingFrame({
+         initial={reduceMotion ? false : { opacity: 0, y: 10 }}
+         animate={{ opacity: 1, y: 0 }}
+         transition={{ duration: 0.3, ease: [0.2, 0, 0, 1] }}
+-        className="mx-auto max-w-xl px-5 pb-6 sm:px-8 sm:pb-8"
++        className="mx-auto max-w-xl px-5 pt-6 pb-6 sm:px-8 sm:pb-8"
+       >
+         {progress}
+         <div className="mx-auto mb-6 max-w-md space-y-2 text-center sm:mb-7">
+diff --git a/frontend/src/features/recruiter/applications/components/application-list.tsx b/frontend/src/features/recruiter/applications/components/application-list.tsx
+index 91388d1..d816108 100644
+--- a/frontend/src/features/recruiter/applications/components/application-list.tsx
++++ b/frontend/src/features/recruiter/applications/components/application-list.tsx
+@@ -669,7 +669,7 @@ export function ApplicationResults({
+   if (!page) return null;
+   if (page.items.length === 0 && total > 0)
+     return (
+-      <EmptyState title={t("list.pastEnd")} description="">
++      <EmptyState cue="think" title={t("list.pastEnd")} description="">
+         <Button asChild variant="outline" className="mt-4 h-11">
+           <FilterLink href={href({ ...filters, page: 1 })}>
+             {tCommon("actions.firstPage")}
+diff --git a/frontend/src/features/recruiter/dashboard/components/attention-card.tsx b/frontend/src/features/recruiter/dashboard/components/attention-card.tsx
+index 504b57c..a89491b 100644
+--- a/frontend/src/features/recruiter/dashboard/components/attention-card.tsx
++++ b/frontend/src/features/recruiter/dashboard/components/attention-card.tsx
+@@ -3,8 +3,9 @@
+ import { InfoTip } from "@/components/ui/info-tip";
+ import Link from "next/link";
+ import { type UseQueryResult } from "@tanstack/react-query";
+-import { ChevronRight, CircleCheck, BellRing } from "lucide-react";
++import { ChevronRight, BellRing } from "lucide-react";
+ import { useTranslations } from "next-intl";
++import { Cue } from "@/components/cue/cue";
+ import { Button } from "@/components/ui/button";
+ import { CreateButton } from "@/components/ui/create-button";
+ import { ErrorState } from "@/components/ui/error-state";
+@@ -55,7 +56,7 @@ export function AttentionCard({
+           role="status"
+           className="grid justify-items-center gap-3 py-6 text-center"
+         >
+-          <CircleCheck className="size-6 text-muted-foreground" aria-hidden />
++          <Cue mood="happy" className="w-32" />
+           <p className="font-medium">{t("allClear.title")}</p>
+           <p className="max-w-xs text-sm text-muted-foreground">
+             {t("allClear.description")}
+diff --git a/frontend/src/features/recruiter/job-postings/components/job-posting-list.tsx b/frontend/src/features/recruiter/job-postings/components/job-posting-list.tsx
+index 6e1664f..c38a34c 100644
+--- a/frontend/src/features/recruiter/job-postings/components/job-posting-list.tsx
++++ b/frontend/src/features/recruiter/job-postings/components/job-posting-list.tsx
+@@ -229,7 +229,7 @@ export function JobPostingList() {
+           retryLabel={tCommon("actions.tryAgain")}
+         />
+       ) : page && page.items.length === 0 && total > 0 ? (
+-        <EmptyState title={t("pastEnd.title")} description="">
++        <EmptyState cue="think" title={t("pastEnd.title")} description="">
+           <Button asChild variant="outline" className={cn("mt-4", pillClass)}>
+             <FilterLink filters={{ ...filters, page: 1 }}>
+               {tCommon("actions.firstPage")}
+diff --git a/frontend/src/features/report/components/report-body.tsx b/frontend/src/features/report/components/report-body.tsx
+index e27c9ca..3c43099 100644
+--- a/frontend/src/features/report/components/report-body.tsx
++++ b/frontend/src/features/report/components/report-body.tsx
+@@ -1,3 +1,5 @@
++import { useQuery } from "@tanstack/react-query";
++import { getInterviewDelta } from "@/features/analytics/api/analytics";
+ import { AiLoader } from "@/components/ui/ai-loader";
+ import { RotateButton } from "@/components/ui/rotate-button";
+ import { ErrorState } from "@/components/ui/error-state";
+@@ -66,6 +68,14 @@ export function ReportBody({
+   const fmt = useFormatters();
+   const { type, status } = report;
+   const finished = status === "completed";
++  // The same query as the progress card above the score, so this costs no second request.
++  const delta = useQuery({
++    queryKey: ["analytics", "interview-delta", report.interview_id],
++    queryFn: () => getInterviewDelta(report.interview_id),
++    enabled: finished && type === "practice" && !report.injection_flagged,
++    retry: false,
++  });
++  const improved = (delta.data?.score_delta ?? 0) > 0;
+ 
+   return (
+     <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in motion-safe:duration-200">
+@@ -125,7 +135,11 @@ export function ReportBody({
+         <Card className="rounded-3xl py-0">
+           <CardContent className="p-4 sm:p-6">
+             {report.scoring ? (
+-              <ScoringSummary report={report} presentation="candidate" />
++              <ScoringSummary
++                report={report}
++                presentation="candidate"
++                improved={improved}
++              />
+             ) : report.summary ? (
+               <div className="space-y-2">
+                 <h2 className="text-xl leading-tight font-bold">
+diff --git a/frontend/src/features/report/components/report-scoring.tsx b/frontend/src/features/report/components/report-scoring.tsx
+index 26da983..94d00c8 100644
+--- a/frontend/src/features/report/components/report-scoring.tsx
++++ b/frontend/src/features/report/components/report-scoring.tsx
+@@ -17,6 +17,7 @@ import {
+ import { Badge } from "@/components/ui/badge";
+ import { CometCard } from "@/components/ui/comet-card";
+ import { useFormatters } from "@/lib/i18n/use-formatters";
++import { Cue } from "@/components/cue/cue";
+ import { cn } from "@/lib/utils";
+ import type {
+   GradedQuestion,
+@@ -50,9 +51,12 @@ export function ScoringSummary({
+   report,
+   presentation = "standard",
+   interviewFacts,
++  improved = false,
+ }: {
+   report: Scored & Partial<Pick<Report, "summary">>;
+   interviewFacts?: React.ReactNode;
++  /** The score beats the sessions before it, so Cue celebrates beside the summary. */
++  improved?: boolean;
+   presentation?: "standard" | "candidate";
+ }) {
+   const t = useTranslations("candidate.report.scoring");
+@@ -225,13 +229,18 @@ export function ScoringSummary({
+       ) : candidate && report.summary ? (
+         <div className="grid items-start gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-6">
+           {score}
+-          <div className="min-w-0 space-y-2 md:py-4">
+-            <h2 className="text-xl leading-tight font-bold">
+-              {reportT("summary")}
+-            </h2>
+-            <p className="max-w-prose text-sm leading-relaxed wrap-anywhere whitespace-pre-line text-muted-foreground">
+-              {report.summary}
+-            </p>
++          <div className="flex min-w-0 items-start justify-between gap-6">
++            <div className="min-w-0 space-y-2 md:py-4">
++              <h2 className="text-xl leading-tight font-bold">
++                {reportT("summary")}
++              </h2>
++              <p className="max-w-prose text-sm leading-relaxed wrap-anywhere whitespace-pre-line text-muted-foreground">
++                {report.summary}
++              </p>
++            </div>
++            {improved && scoring.outcome === "complete" && (
++              <Cue mood="cheer" className="hidden w-36 shrink-0 sm:block" />
++            )}
+           </div>
+         </div>
+       ) : (
+diff --git a/frontend/src/features/role-profile/components/role-profile-library.tsx b/frontend/src/features/role-profile/components/role-profile-library.tsx
+index aaac466..9b8467a 100644
+--- a/frontend/src/features/role-profile/components/role-profile-library.tsx
++++ b/frontend/src/features/role-profile/components/role-profile-library.tsx
+@@ -283,6 +283,7 @@ export function RoleProfileLibrary() {
+           filtered ? (
+             <EmptyState
+               icons={[Search]}
++              cue="think"
+               title={t("library.noMatches.title")}
+               description={t("library.noMatches.description")}
+             >
+diff --git a/frontend/src/lib/i18n/messages/en/auth.json b/frontend/src/lib/i18n/messages/en/auth.json
+index 5718b9c..4b04844 100644
+--- a/frontend/src/lib/i18n/messages/en/auth.json
++++ b/frontend/src/lib/i18n/messages/en/auth.json
+@@ -429,5 +429,19 @@
+       "currentPassword": "Current password",
+       "closeWithoutSaving": "Close without saving"
+     }
++  },
++  "cue": {
++    "title": {
++      "login": "Good to see you again!",
++      "register": "Hi, I'm Cue!",
++      "recover": "It happens to everyone.",
++      "verify": "Almost there!"
++    },
++    "text": {
++      "login": "Your next interview gets easier with every practice.",
++      "register": "I'll sit with you through every practice interview.",
++      "recover": "We'll get you back in within a minute.",
++      "verify": "One code and you're in."
++    }
+   }
+ }
+diff --git a/frontend/src/lib/i18n/messages/vi/auth.json b/frontend/src/lib/i18n/messages/vi/auth.json
+index fe41cab..182ba8b 100644
+--- a/frontend/src/lib/i18n/messages/vi/auth.json
++++ b/frontend/src/lib/i18n/messages/vi/auth.json
+@@ -429,5 +429,19 @@
+       "currentPassword": "Mật khẩu hiện tại",
+       "closeWithoutSaving": "Đóng mà không lưu"
+     }
++  },
++  "cue": {
++    "title": {
++      "login": "Chào mừng bạn quay lại!",
++      "register": "Chào bạn, mình là Cue!",
++      "recover": "Ai cũng có lúc quên mà.",
++      "verify": "Sắp xong rồi!"
++    },
++    "text": {
++      "login": "Mỗi lần luyện, buổi phỏng vấn thật lại dễ hơn một chút.",
++      "register": "Mình sẽ ở bên bạn trong từng buổi luyện phỏng vấn.",
++      "recover": "Khoảng một phút là bạn vào lại được.",
++      "verify": "Nhập mã là vào được ngay."
++    }
+   }
+ }
+diff --git a/frontend/tests/e2e/sidebar.spec.ts b/frontend/tests/e2e/sidebar.spec.ts
+index 6283ec2..cf410ad 100644
+--- a/frontend/tests/e2e/sidebar.spec.ts
++++ b/frontend/tests/e2e/sidebar.spec.ts
+@@ -406,7 +406,7 @@ test("System defaults to OS appearance, while explicit themes persist independen
+   await expectTheme(page, "System");
+   await expect(page.locator('[data-slot="workspace-shell"]')).toHaveCSS(
+     "background-color",
+-    "rgb(243, 249, 255)",
++    "rgb(253, 254, 255)",
+   );
+   await page.emulateMedia({ colorScheme: "dark" });
+   await expect(page.locator("html")).toHaveClass(/dark/);
