@@ -46,7 +46,7 @@ This file is generated from [\`screens/screens.json\`](./screens/screens.json). 
 
 - Desktop pictures are 1440 px wide at 2x. Mobile pictures are 390 px wide. Very long pages are cut at the bottom.
 - The data is the app's demo seed. Every avatar uses one stand-in model.
-- The pictures come from a trial build of the app that is not merged yet. Its code is in [\`handoff/\`](./handoff/README.md).
+- The pictures come from the app's branch \`feature/pastel-ui-cue-mascot\`, which is not merged yet. [\`handoff/\`](./handoff/README.md) says where things live in its code.
 - The interview room pictures come from a scripted test session. In the CV pictures the file is drawn in place of the browser's PDF viewer.
 - An ID with a letter at the end (\`CAN-12-A\`) is a dialog or a state of the page before it.
 - These IDs follow the current app. They do not match the IDs of the September 2026 contract, which is kept in [\`archive/2026-09-contract/\`](./archive/2026-09-contract/).

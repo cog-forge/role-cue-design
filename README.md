@@ -11,7 +11,7 @@ The design of RoleCue: the design system, the product and UX contract, and a pic
 5. [`flows/NOTES.md`](./flows/NOTES.md) describes how the screens connect.
 6. [`brand/`](./brand/) holds the logo files. `rolecue-cue.png` is the logo in use; the Split Halo vectors are historical.
 
-7. [`handoff/`](./handoff/) is for whoever brings this design into the app: the code behind the pictures and the order to work in.
+7. [`handoff/`](./handoff/) says where the design lives in the app's code and what is left to do.
 
 ## Changing things
 

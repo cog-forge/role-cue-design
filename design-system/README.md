@@ -113,4 +113,5 @@ Mười ba component chạy trực tiếp ở mục Components (`window.RoleCue`
 
 - Các component shadcn khác (accordion, alert, checkbox, command, dialog, dropdown-menu, popover, radio-group, sheet, switch, tooltip…) đã theo token mới trong code, nhưng chưa có preview ở đây.
 - Màu nhãn và chủ đề do người dùng tự chọn trong ngân hàng câu hỏi vẫn là bảng màu riêng, để các lựa chọn khác hẳn nhau.
-- Cue và sidebar pastel mới chạy trên bản dựng thử, chưa vào repo app. Mã nguồn nằm ở [`handoff/`](../handoff/README.md).
+- Bản code đang ở nhánh `feature/pastel-ui-cue-mascot` của repo app, chưa vào `main`. Xem [`handoff/`](../handoff/README.md).
+- Phòng phỏng vấn giữ giao diện cũ và được thiết kế riêng.

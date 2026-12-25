@@ -6,7 +6,7 @@ This file is generated from [`screens/screens.json`](./screens/screens.json). Ed
 
 - Desktop pictures are 1440 px wide at 2x. Mobile pictures are 390 px wide. Very long pages are cut at the bottom.
 - The data is the app's demo seed. Every avatar uses one stand-in model.
-- The pictures come from a trial build of the app that is not merged yet. Its code is in [`handoff/`](./handoff/README.md).
+- The pictures come from the app's branch `feature/pastel-ui-cue-mascot`, which is not merged yet. [`handoff/`](./handoff/README.md) says where things live in its code.
 - The interview room pictures come from a scripted test session. In the CV pictures the file is drawn in place of the browser's PDF viewer.
 - An ID with a letter at the end (`CAN-12-A`) is a dialog or a state of the page before it.
 - These IDs follow the current app. They do not match the IDs of the September 2026 contract, which is kept in [`archive/2026-09-contract/`](./archive/2026-09-contract/).
@@ -61,7 +61,7 @@ Design notes:
 Design notes:
 
 - **Account security** (`ACC-02`): A four-cell summary first, then one row per topic. The dangerous action is last and tinted, not outlined in red.
-- **Toast, done** (`ACC-02-C`): Cue looks over the edge of the toast.
+- **Toast, done** (`ACC-02-C`): Cue looks over the edge. A short title, one friendly line, and a bar that runs out with the time left.
 
 ## Candidate workspace
 
@@ -104,11 +104,11 @@ Design notes:
 
 - **Dashboard** (`CAN-01`): Cue sits in the next-step card: surprised when the invitation runs out within a day, asleep after seven days without practice.
 - **Role Profiles, empty** (`CAN-03-A`): An empty page uses Cue. An empty card inside a page keeps its icon.
-- **Confirmed Role Profile** (`CAN-05-A`): Requirements sit in two columns inside one card; figures use quiet tiles.
+- **Confirmed Role Profile** (`CAN-05-A`): The practice goal is four figures and at most three next steps. Scores and charts are folded below them.
 - **Learning roadmaps** (`CAN-06`): The suggested topic is the hero. It replaces a gradient header and a card with a coloured left bar.
 - **Interview practice roadmap** (`CAN-07`): Progress as one large figure in the hero; the selected topic keeps its detail in the side rail.
 - **Setup 3: check and start** (`CAN-10`): Cue wears its headphones beside the microphone check.
-- **Interview room** (`CAN-11`): Still a dark stage without the workspace chrome. In the light theme the dark is navy, not grey.
+- **Interview room** (`CAN-11`): Unchanged. The room keeps its current look and is being redesigned on its own.
 - **Interview report** (`CAN-12`): Cue celebrates a complete score that beats the earlier sessions. Otherwise it stays away.
 - **Interview report, being graded** (`CAN-12-B`): Cue takes notes.
 - **Job board** (`CAN-14`): The selected row is tinted; it no longer has a bar on its edge.

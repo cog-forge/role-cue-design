@@ -76,7 +76,7 @@ RoleCue is calm and friendly, like someone who sits down to rehearse with you be
 - **Meaning:** each subject has one pastel (`tone-*`) on every screen. Status uses a badge with an icon and words.
 - **Type:** Baloo 2 for headings and large figures, Albert Sans for everything else.
 
-Unchanged by this direction: the landing, pricing and legal pages, the logo, and the structure of the workspace sidebar (its items, order, groups, search, and account menu). The interview room stays a dark stage; in the light theme its dark is navy (`rolecue-surface-dark`) instead of grey.
+Unchanged by this direction: the landing, pricing and legal pages, the logo, and the structure of the workspace sidebar (its items, order, groups, search, and account menu). The interview room keeps its current look and is being redesigned on its own.
 
 Avoid: blue-purple AI gradients, neon glow, glass effects, coloured bars on cards, colours picked without a meaning, white text on a pastel ground, floating cards nested inside floating cards, and more than one Cue on a screen. Do not recolour third-party provider brands.
 
@@ -114,7 +114,7 @@ On a phone the side rail moves under the main column, except on a job posting, w
 | Primary mode | Guided individual practice | Posting/application operations | Platform governance |
 | Density | Low to medium | Medium | Medium to high |
 | Information shape | Clear next action and progress | Lists, filters, detail dossiers | Dense records, controls, and audit context |
-| Page help | A sentence under the title | Behind the (i) beside the title | Behind the (i) beside the title |
+| Page help | None when the title says it, otherwise one sentence | Behind the (i) beside the title | Behind the (i) beside the title |
 
 The interview room is a rehearsal space:
 

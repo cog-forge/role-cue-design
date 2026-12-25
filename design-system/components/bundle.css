@@ -111,6 +111,11 @@
 .rc-toast__cue { position: relative; flex: none; width: 48px; height: 22px; }
 .rc-toast__cue .rc-cue { position: absolute; left: -4px; bottom: -8px; max-width: none; }
 .rc-toast p { margin: var(--space-3) 0 0; padding-left: 6px; color: var(--muted-foreground); }
+.rc-toast__time { display: block; height: 6px; margin: var(--space-3) 0 0 6px; border-radius: 99px; background: var(--muted); overflow: hidden; }
+.rc-toast__time i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--brand-primary-ink), var(--primary)); transform-origin: left; animation: rc-toast-time 5s linear infinite; }
+.rc-toast[role="alert"] .rc-toast__time i { background: var(--tone-rose); }
+@keyframes rc-toast-time { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) { .rc-toast__time i { animation: none; } }
 
 .rc-side { --gutter: var(--space-3); --notch: 18px; width: 264px; box-sizing: border-box; padding: var(--gutter); border-radius: var(--radius-3xl); background: var(--sidebar); color: var(--sidebar-foreground); font: 500 14px/20px var(--font-sans); }
 .rc-side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }

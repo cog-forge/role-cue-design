@@ -1,53 +1,28 @@
-# Bringing the design into the app
+# The design in the app
 
-For the person or agent who implements this design in [`cog-forge/rolecue`](https://github.com/cog-forge/rolecue). Start only when the owner says so.
+For the person or agent who works on this design in [`cog-forge/rolecue`](https://github.com/cog-forge/rolecue).
 
-## What already exists
+All of it is on one branch, `feature/pastel-ui-cue-mascot`, on top of `main`. The pictures in [`screens/`](../screens/) come from that branch.
 
-| Step | Where | State |
-| --- | --- | --- |
-| 1. Pastel blue redesign of every workspace screen | rolecue branch `claude/pastel-blue-redesign` at `4991621` | Pushed, no pull request |
-| 2. Pastel sidebar, white page, Cue, toasts | [`cue-and-pastel-sidebar.patch`](./cue-and-pastel-sidebar.patch) in this folder | Trial code, never pushed to rolecue |
+## What the branch does
 
-The pictures in [`screens/`](../screens/) show step 1 and step 2 together.
-
-## How to apply
-
-From the root of a rolecue checkout:
-
-```bash
-git switch claude/pastel-blue-redesign
-```
-
-```bash
-git apply --index ../role-cue-design/handoff/cue-and-pastel-sidebar.patch
-```
-
-The branch was cut from `main` at `50882c8`, and `main` has moved since. Merge or rebase first, then apply.
-
-## What the patch does
-
-- **`globals.css`:** the page turns white, the sidebar gets its own pastel tokens in both themes, `.sidebar-notch` cuts out the current page, and toasts follow the theme with Cue on their edge.
+- **`globals.css`:** pastel tokens for the workspace, a pastel sidebar, a white page, `.sidebar-notch` for the current page, and the look of the toasts. Public pages (`data-rolecue-theme="light"`) and the interview room (`"room"`) keep the original palette.
 - **`components/cue/cue.tsx`:** the mascot. Ten moods, one component, no dependency. `public/cue/*.svg` are the still versions that the toasts load.
-- **`EmptyState`:** uses Cue when the empty state is the page (`default`, `card`) and keeps icons inside cards and tables (`plain`, `dashed`). `cue` overrides that.
-- **`LoginView`:** takes a `scene` (`login`, `register`, `recover`, `verify`) that picks the mood and the greeting. Cue shuts its eyes while a password field is in use. New words are in `auth.cue` in both languages.
+- **`components/ui/goey-toaster.tsx`:** wraps `goey-toast`. Every toast gets a short title, one line, Cue on its edge and a timer bar. Import `gooeyToast` from here, not from the library.
+- **`EmptyState`:** uses Cue when the empty state is the page (`default`, `card`) and keeps icons inside cards and tables (`plain`, `dashed`). `cue` overrides that. `description={null}` leaves the line out.
+- **`LoginView`:** takes a `scene` (`login`, `register`, `recover`, `verify`) that picks the mood and the greeting. Cue shuts its eyes while a password field is in use.
 - **`NextStepCard`:** Cue is surprised when an invitation runs out within a day, and asleep after seven days without practice.
-- **Report:** Cue celebrates only a complete score above the earlier sessions. It takes notes while a report is being graded.
-- **Also:** onboarding, the microphone check, a ready or accepted application, the recruiter's "all done" card, two empty review queues, and the 404 page.
-- **A fix for step 1:** the logo in the collapsed sidebar had shrunk to a dot.
-- **`tests/e2e/sidebar.spec.ts`:** expects the new page colour.
+- **Report:** Cue celebrates only a complete score above the earlier sessions. It takes notes while a report is being graded. The change of each metric sits beside that metric.
+- **Practice goal** (Role Profile): four figures, at most three next steps, and the charts folded under "Scores in detail".
+- **Role Profile:** no "Refresh status". The page follows the analysis by itself.
 
-## Checks run on the trial code
+## Words
 
-- Unit tests: all 3135 pass.
-- Browser tests on a production build: 359 of 360 passed and 5 were skipped. The one failure had the old page colour written into it (`sidebar.spec.ts`). The patch updates that value, and the file passes.
-- Type check, ESLint and Prettier are clean.
-- Pricing and the legal pages look the same as before the patch.
+A line stays only if it says something the screen does not. Cut what repeats the title, describes what is visible, or teaches the interface. Keep cost, deadlines, limits, what cannot be undone, who can see something, and what to do after an error. The rule is also in `frontend/UI-RULES.md`.
 
-## Still to do
+## Not in the branch
 
-- Update `frontend/UI-RULES.md`: the sidebar is pastel now, and Cue has rules ([`design-system/mascot.md`](../design-system/mascot.md)).
-- Add tests for the Cue component, the four sign-in scenes, and the moods of the next-step card.
-- Delete `public/images/login-art.webp` and `public/images/onboarding-art-blue.webp` once nothing uses them.
-- Use `proud` on the learning roadmap when a topic is achieved. The mood is drawn but no screen shows it.
-- Emails: use `cue/hello.svg` as a PNG in the header, because many mail clients do not show SVG.
+- **The interview room.** Its owner redesigns it separately. Only the shared buttons and dialogs look new there.
+- **`proud` on the learning roadmap** when a topic is achieved. The mood is drawn but no screen shows it.
+- **Emails.** Use `cue/hello.svg` as a PNG in the header, because many mail clients do not show SVG.
+- **`public/images/login-art.webp` and `onboarding-art-blue.webp`:** nothing uses them any more. They can be deleted.

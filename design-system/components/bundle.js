@@ -116,7 +116,7 @@
   function Toast(p) {
     return h('div', { className: 'rc-toast', role: p.kind === 'error' ? 'alert' : 'status' },
       h('div', { className: 'rc-toast__title' }, h('span', { className: 'rc-toast__cue' }, h(Cue, { mood: p.mood || TOAST_MOOD[p.kind] || 'happy', size: 56 })), h('strong', null, p.title)),
-      h('p', null, p.description));
+      h('p', null, p.description), h('span', { className: 'rc-toast__time', 'aria-hidden': true }, h('i', { style: { animationDuration: (p.duration || 5) + 's' } })));
   }
   function SidebarNav(p) {
     var st = R().useState(p.defaultValue || p.items[0].value), v = p.value !== undefined ? p.value : st[0];

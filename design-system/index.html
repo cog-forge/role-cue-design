@@ -68,7 +68,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(h('ul', null, [
 ].map(function (m) { return h('li', { key: m[0] }, h(RC.Cue, { mood: m[0], size: 120 }), h('b', null, m[1]), h('small', null, m[2])); })));
 </script></body></html>
 "></iframe></section>
-<section><h2>Toast <a href="./components/Toast/README.md">README</a></h2><iframe title="Toast" height="250" srcdoc="<!-- @dsCard group=&quot;Mascot&quot; height=250 subtitle=&quot;Cue thò đầu qua mép, nét mặt theo nội dung&quot; -->
+<section><h2>Toast <a href="./components/Toast/README.md">README</a></h2><iframe title="Toast" height="310" srcdoc="<!-- @dsCard group=&quot;Mascot&quot; height=310 subtitle=&quot;Cue thò đầu qua mép, nét mặt theo nội dung&quot; -->
 <!doctype html>
 <html lang=&quot;vi&quot;><head><link rel=&quot;stylesheet&quot; href=&quot;./tokens.css&quot;><link rel=&quot;stylesheet&quot; href=&quot;./components/bundle.css&quot;><script src=&quot;./components/lib/react.production.min.js&quot;></script><script src=&quot;./components/lib/react-dom.production.min.js&quot;></script><script src=&quot;./components/bundle.js&quot;></script><meta charset=&quot;utf-8&quot;><style>
 body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
@@ -77,7 +77,7 @@ body { margin: 0; padding: 24px; background: var(--background); color: var(--for
 <script>
 var h = React.createElement, RC = window.RoleCue;
 ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
-  h(RC.Toast, { kind: 'success', title: 'Đã gửi đơn', description: 'Nhà tuyển dụng sẽ đọc CV của bạn trước.' }),
+  h(RC.Toast, { kind: 'success', title: 'Đăng nhập thành công', description: 'Mừng bạn quay lại. Mình luyện tiếp nhé!' }),
   h(RC.Toast, { kind: 'info', title: 'Còn 2 giờ', description: 'Buổi phỏng vấn sắp hết hạn, vào ngay nhé.' }),
   h(RC.Toast, { kind: 'error', title: 'Chưa lưu được', description: 'Mạng đang chập chờn, bạn thử lại nhé.' })));
 </script></body></html>
