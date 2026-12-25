@@ -109,5 +109,5 @@ Mười component chạy trực tiếp ở mục Components (`window.RoleCue`, R
 ## Chưa đồng bộ
 
 - Các component shadcn khác (accordion, alert, checkbox, command, dialog, dropdown-menu, popover, radio-group, sheet, switch, tooltip…) đã theo token mới trong code, nhưng chưa có preview ở đây.
-- Nhiều badge trạng thái trong từng tính năng vẫn dùng màu Tailwind trực tiếp (`amber-500`, `emerald-500`, `sky-500`…). Chúng hợp với nền mới, nhưng nên chuyển dần sang `tone-*`.
+- Màu nhãn và chủ đề do người dùng tự chọn trong ngân hàng câu hỏi vẫn là bảng màu riêng, để các lựa chọn khác hẳn nhau.
 - Thông báo toast vẫn là nền đen của `goey-toast`.
