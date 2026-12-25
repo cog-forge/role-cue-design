@@ -1,0 +1,12 @@
+<!-- @dsCard group="Nền tảng" height=120 subtitle="Icon, chữ và nền pastel" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', null, h('div', { className: 'row' },
+  h(RC.StatusBadge, { kind: 'waiting' }, 'Đang chờ xét duyệt CV'), h(RC.StatusBadge, { kind: 'action' }, 'Đủ điều kiện phỏng vấn'), h(RC.StatusBadge, { kind: 'info', icon: 'mic' }, 'Đã phỏng vấn'), h(RC.StatusBadge, { kind: 'positive' }, 'Đã duyệt'), h(RC.StatusBadge, { kind: 'negative' }, 'Không được chọn')),
+  h('div', { className: 'row' }, h(RC.StatusBadge, { kind: 'neutral' }, 'Bản nháp'), h(RC.StatusBadge, { kind: 'positive' }, 'Đã có phản hồi'))));
+</script></body></html>

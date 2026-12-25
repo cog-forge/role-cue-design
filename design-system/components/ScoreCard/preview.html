@@ -1,0 +1,10 @@
+<!-- @dsCard group="Báo cáo" height=272 subtitle="Điểm trong mảng hero, tiêu chí bên phải" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h(RC.ScoreCard, { score: 72, outcome: 'Một phần', outcomeKind: 'neutral', note: 'Tính trên 1 trong 2 câu hỏi. Câu bỏ qua được tính 0 điểm.', metrics: [{ name: 'Giao tiếp', score: 80 }, { name: 'Chiều sâu kỹ thuật', score: 60 }, { name: 'Giải quyết vấn đề', score: 74 }] }));
+</script></body></html>

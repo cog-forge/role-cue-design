@@ -1,0 +1,12 @@
+<!-- @dsCard group="Nền tảng" height=160 subtitle="Mỗi chủ đề một màu pastel" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+.g { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+.t { display: flex; align-items: center; gap: 12px; font: 600 14px/20px var(--font-sans); }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'g' }, [['mic','brand','Luyện tập'],['briefcase','lilac','Vị trí'],['file','peach','Đơn ứng tuyển'],['gauge','mint','Điểm số'],['coins','sun','Tiền'],['users','sky','Con người'],['user','teal','Avatar'],['target','rose','Cần chú ý']].map(function (x) { return h('div', { key: x[1], className: 't' }, h(RC.IconTile, { icon: x[0], tone: x[1], size: 'lg' }), h('span', null, x[2])); })));
+</script></body></html>

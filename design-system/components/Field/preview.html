@@ -1,0 +1,11 @@
+<!-- @dsCard group="Điều khiển" height=150 subtitle="Ô nhập trắng, viền xanh nhạt, lỗi nói cách sửa" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+.g { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'g' }, h(RC.Field, { id: 'f1', label: 'Tên vị trí', placeholder: 'Backend Engineer', hint: 'Dùng tên trong mô tả công việc.' }), h(RC.Field, { id: 'f2', label: 'Số câu hỏi', defaultValue: '120', error: 'Nhập số từ 1 đến 100.' }), h(RC.Field, { id: 'f3', label: 'Email', defaultValue: 'mai@example.com', disabled: true, hint: 'Không đổi được sau khi xác minh.' })));
+</script></body></html>

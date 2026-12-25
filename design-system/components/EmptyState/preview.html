@@ -1,0 +1,10 @@
+<!-- @dsCard group="Dữ liệu" height=330 subtitle="Icon pastel, một câu, một nút" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h(RC.EmptyState, { icon: 'history', title: 'Chưa có buổi luyện tập nào', description: 'Bạn chưa có buổi luyện tập nào. Hãy bắt đầu để xem phản hồi tại đây.', action: { label: 'Bắt đầu buổi đầu tiên' } }));
+</script></body></html>

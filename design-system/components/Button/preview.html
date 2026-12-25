@@ -1,0 +1,21 @@
+<!-- @dsCard group="Hành động" height=150 subtitle="Pill, nút chính là một phím bấm" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+  h('div', { className: 'row' },
+    h(RC.Button, { size: 'lg' }, 'Bắt đầu phỏng vấn luyện tập'),
+    h(RC.Button, { size: 'lg', variant: 'outline' }, 'Xem lộ trình'),
+    h(RC.Button, { size: 'lg', variant: 'secondary' }, 'Lưu nháp'),
+    h(RC.Button, { size: 'lg', variant: 'ghost', iconEnd: 'up' }, 'Xem lịch sử')),
+  h('div', { className: 'row' },
+    h(RC.Button, { icon: 'plus' }, 'Thêm hồ sơ vị trí'),
+    h(RC.Button, { variant: 'destructive', icon: 'trash' }, 'Xoá'),
+    h(RC.Button, { size: 'sm' }, 'Duyệt CV'),
+    h(RC.Button, { size: 'sm', variant: 'outline' }, 'Mở'),
+    h(RC.Button, { disabled: true }, 'Đang gửi…'))));
+</script></body></html>

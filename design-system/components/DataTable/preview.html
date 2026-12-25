@@ -1,0 +1,14 @@
+<!-- @dsCard group="Dữ liệu" height=290 subtitle="Đầu bảng pastel, hàng trắng, số canh phải" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h(RC.DataTable, { label: 'Đơn ứng tuyển', columns: [
+  { id: 'who', header: 'Ứng viên', cell: function (r) { return h('div', null, h('strong', null, r.who), h('small', null, r.role)); } },
+  { id: 'status', header: 'Trạng thái', cell: function (r) { return h(RC.StatusBadge, { kind: r.kind }, r.status); } },
+  { id: 'date', header: 'Ngày nộp' }, { id: 'score', header: 'Điểm', numeric: true } ],
+  rows: [ { who: 'Mai Phạm', role: 'Backend Engineer', kind: 'action', status: 'Đủ điều kiện phỏng vấn', date: '13/10/2026', score: '–' }, { who: 'Linh Trần', role: 'Backend Engineer', kind: 'info', status: 'Đã phỏng vấn', date: '12/10/2026', score: '82,00' }, { who: 'Bảo Tô', role: 'Platform Engineer', kind: 'waiting', status: 'Đang chờ xét duyệt CV', date: '11/10/2026', score: '–' } ] }));
+</script></body></html>

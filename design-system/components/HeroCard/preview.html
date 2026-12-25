@@ -1,0 +1,13 @@
+<!-- @dsCard group="Dashboard" height=400 subtitle="Mảng xanh pastel, mỗi trang một thẻ" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; align-items: start; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'pair' },
+  h(RC.HeroCard, { heading: 'Bước tiếp theo', icon: 'calendar', chip: 'Có thể phỏng vấn', title: 'Backend Engineer', description: 'Xem lại đơn ứng tuyển và hoàn thành buổi phỏng vấn trước hạn.', deadline: 'Hoàn thành trước 08:00, 01/01/2027', action: { label: 'Xem đơn ứng tuyển' } }),
+  h(RC.HeroCard, { heading: 'Bước tiếp theo', icon: 'mic', chip: 'Luyện tập', title: 'Luyện cho vị trí bạn nhắm tới', description: 'Chọn một hồ sơ vị trí rồi tập trả lời đúng những kỹ năng vị trí đó cần.', action: { label: 'Chọn hồ sơ vị trí' } })));
+</script></body></html>

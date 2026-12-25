@@ -1,0 +1,15 @@
+<!-- @dsCard group="Dashboard" height=222 subtitle="Số to, màu ô icon theo chủ đề" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+.g { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'g' },
+  h(RC.StatCard, { icon: 'file', tone: 'peach', label: 'Đơn đã nhận', value: '12', direction: 'up', change: 'Tăng 50%', comparison: '30 ngày trước: 8' }),
+  h(RC.StatCard, { icon: 'mic', label: 'Phỏng vấn hoàn tất', value: '5', direction: 'same', change: 'Không đổi', comparison: '30 ngày trước: 5' }),
+  h(RC.StatCard, { icon: 'gauge', tone: 'mint', label: 'Điểm phỏng vấn trung bình', value: '72,5', direction: 'down', change: 'Giảm 1,5 điểm', comparison: '30 ngày trước: 74,0' }),
+  h(RC.StatCard, { icon: 'briefcase', tone: 'lilac', label: 'Tin đang mở', value: null, comparison: 'Chưa có dữ liệu' })));
+</script></body></html>

@@ -1,0 +1,10 @@
+<!-- @dsCard group="Điều khiển" height=90 subtitle="Rãnh pastel, mục đang chọn là pill trắng" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><style>
+body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .row + .row { margin-top: 16px; }
+</style></head><body><div id="root"></div>
+<script>
+var h = React.createElement, RC = window.RoleCue;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'row' }, h(RC.SegmentedTabs, { label: 'Loại phỏng vấn', tabs: [{ value: 'all', label: 'Tất cả' }, { value: 'practice', label: 'Luyện tập' }, { value: 'recruitment', label: 'Tuyển dụng' }] })));
+</script></body></html>

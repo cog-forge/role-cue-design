@@ -1,6 +1,6 @@
 # RoleCue Design System & Product Contract
 
-This is the current RoleCue design contract for people designing, reviewing, or implementing RoleCue. It synchronizes product and UX scope and defines the current visual authority model. Where older assets or references conflict with this contract, this contract governs RoleCue's visual direction.
+This is the current RoleCue design contract for people designing, reviewing, or implementing RoleCue. It records product and UX scope and names the visual authority, [`design-system/`](./design-system/). Where older assets or references conflict with it, this contract governs.
 
 ## 1. Canonical authority hierarchy
 
@@ -20,38 +20,20 @@ The finalized formal use-case count is **57**. [`SCREEN-INVENTORY.md`](./SCREEN-
 
 ### Visual authority
 
-Visual authority has two complementary layers. OpenDesign is the structural, interaction, and editorial reference for how an interface is constructed. RoleCue's approved brand assets and this current brand contract define whose interface it is and how RoleCue is visually expressed. OpenDesign's own branding and source colors are not RoleCue brand tokens.
+[`design-system/`](./design-system/) is the single visual authority for RoleCue. It defines colour, type, spacing, radius, shadow, components, voice, and logo use, and its token names are the shadcn variable names used by the frontend.
 
-#### Structural / interaction / editorial authority
+| Need | Source |
+|---|---|
+| Principles, voice, colour meaning, layout | [`design-system/README.md`](./design-system/README.md) |
+| Exact values for the `light`, `dark`, and `public` themes | [`design-system/tokens.json`](./design-system/tokens.json), compiled to [`tokens.css`](./design-system/tokens.css) |
+| Components, their states, and the code file each one mirrors | [`design-system/components/`](./design-system/components/), rendered by [`design-system/index.html`](./design-system/index.html) |
+| Logo | [`design-system/logo.md`](./design-system/logo.md), [`brand/rolecue-cue.png`](./brand/rolecue-cue.png) |
 
-The frozen [`references/open-design/source-system/`](./references/open-design/source-system/) material is the primary reference for:
+### Provenance and historical references
 
-- composition and layout geometry
-- typography hierarchy and spacing rhythm
-- surface treatment, border/elevation discipline, and information density
-- responsive behavior and interaction patterns
-- motion restraint and editorial presentation grammar
-
-The source files are read-only reference evidence. Their original green/lime branding and tokens are intentionally preserved there, but do not define RoleCue's brand color.
-
-- [`SOURCE-DESIGN.md`](./references/open-design/source-system/SOURCE-DESIGN.md) — design-construction thesis, layout, surface, and interaction grammar.
-- [`SOURCE-TOKENS.md`](./references/open-design/source-system/SOURCE-TOKENS.md) — source colors, typography, spacing, radii, elevation, and borders.
-- [`SOURCE-PATTERNS.md`](./references/open-design/source-system/SOURCE-PATTERNS.md) — architectural layout and presentation patterns.
-- [`SOURCE-COMPONENTS.md`](./references/open-design/source-system/SOURCE-COMPONENTS.md) — component appearance, interaction physics, controls, and states.
-
-#### RoleCue brand authority
-
-RoleCue's canonical approved brand assets and this current brand contract define product identity, logo/mark, wordmark, brand color, brand accent usage, and product-specific visual expression. The approved team RoleCue logo/mark is authoritative. OpenDesign branding itself is not RoleCue branding, and RoleCue is not required to preserve OpenDesign's Signal Lime.
-
-### Provenance and frozen references
-
-- [`SOURCE-AUDIT.md`](./references/open-design/source-system/SOURCE-AUDIT.md) records the source extraction audit.
-- [`references/open-design/*.webp`](./references/open-design/) are frozen visual-memory references.
-- [`brand/`](./brand/) contains historical approved RoleCue vector assets; its blue identity assets still require synchronization with the current direction below.
-- Existing PNGs in [`screens/`](./screens/) and [`flows/`](./flows/) are preserved visual artifacts. Their current product status is explicitly classified in [`SCREEN-INVENTORY.md`](./SCREEN-INVENTORY.md) and [`flows/NOTES.md`](./flows/NOTES.md).
-
-> [!important]
-> Product wording and navigation may change as canonical RoleCue scope changes. RoleCue's brand layer is applied to the construction grammar in the frozen OpenDesign reference. This contract supersedes older RoleCue color direction in historical assets; canonical blue brand assets must be synchronized. OpenDesign source files remain frozen and must not be recolored.
+- [`references/open-design/`](./references/open-design/) is the frozen OpenDesign material that shaped the previous editorial direction. It is kept for provenance and no longer directs the workspace.
+- The landing and other public pages still carry that earlier look on purpose. Their palette is the `public` theme.
+- The Split Halo vectors in [`brand/`](./brand/) are historical. The logo in use is `rolecue-cue.png`.
 
 ## 2. Product definition and boundaries
 
@@ -83,21 +65,19 @@ RoleCue is an AI-supported technical interview practice platform with a lightwei
 
 ## 3. Brand identity and visual thesis
 
-The canonical RoleCue identity is BLUE. The approved team RoleCue logo/mark is authoritative. Blue is a restrained, intentional product identity/accent color, not a mandate for a blue-heavy interface. Near-black remains the primary action and text authority. Neutral near-white/white surfaces remain the primary canvas and material system. Rich imagery and media may carry more chroma than interface chrome.
+> Pastel blue is the ground. Deeper blue is for pressing. Navy ink is for reading.
 
-> Blue identifies RoleCue. Black drives action. Media carries emotion.
+RoleCue is calm and friendly, like someone who sits down to rehearse with you before the real interview.
 
-Keep the interface bright, editorial, professional, modern, restrained, and high-craft. Use blue purposefully for brand recognition and selected accents; preserve clear action hierarchy through near-black. Maintain generous neutral surfaces, disciplined borders/elevation, and readable typography.
+- **Ground:** a pale sky page (`background`) with white cards that float on a blue-tinted shadow. Grey outlines no longer carry the layout.
+- **Action:** one primary button per screen, in `primary`, shaped as a pill with a solid lower edge that shortens when pressed.
+- **Hero surface:** at most one large pastel area per screen (`hero`), for the next step or the overall score. It carries the landing's pastel into the app.
+- **Meaning:** each subject has one pastel (`tone-*`) on every screen. Status uses a badge with an icon and words.
+- **Type:** Baloo 2 for headings and large figures, Albert Sans for everything else.
 
-Explicitly reject blue-purple AI gradients, neon blue glow, cyberpunk styling, glassmorphism, generic AI blobs, excessive pill UI, dense card soup, and arbitrary decorative blue everywhere. Do not recolor third-party provider brands into RoleCue blue.
+Unchanged by this direction: the landing and public pages, the workspace sidebar, the logo, and the dark interview room.
 
-Canonical approved brand assets belong in [`brand/`](./brand/). The current directory still contains the historical Split Halo assets [`rolecue-logo.svg`](./brand/rolecue-logo.svg), [`rolecue-icon.svg`](./brand/rolecue-icon.svg), and [`rolecue-wordmark.svg`](./brand/rolecue-wordmark.svg); they are preserved, but their green accent does not supersede this contract. Canonical blue brand assets must be synchronized by the team. Do not fabricate or recolor those assets, and do not typeset a custom wordmark with a substitute font.
-
-### OpenDesign adaptation rule
-
-OpenDesign implementation and reference material may be studied and decomposed for design intent. Production RoleCue UI must be re-authored through the RoleCue brand layer. Reuse construction grammar such as navbar geometry, hero composition, spacing, typography hierarchy, motion behavior, interaction physics, and responsive logic. Do not literally copy OpenDesign branding, its green/lime accent, logos, product wording, or proprietary identity.
-
-**Reuse the grammar, not the branding.**
+Avoid: blue-purple AI gradients, neon glow, glass effects, coloured bars on cards, colours picked without a meaning, white text on a pastel ground, and floating cards nested inside floating cards. Do not recolour third-party provider brands.
 
 ## 4. Core product shells
 
