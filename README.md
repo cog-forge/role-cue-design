@@ -14,7 +14,7 @@ The design of RoleCue: the design system, the product and UX contract, and a pic
 ## Changing things
 
 - Design system: edit `design-system/tokens.json` or `design-system/components/`, then run `node design-system/build.mjs`. `tokens.css` and `index.html` are generated.
-- Screens: put the picture in `screens/`, edit `screens/screens.json`, then run `node screens/build.mjs`. `SCREEN-INVENTORY.md` and `screens/index.html` are generated.
+- Screens: put the picture in `screens/` and an 800 px wide 16:10 crop of its top in `screens/thumbs/`, edit `screens/screens.json`, then run `node screens/build.mjs`. `SCREEN-INVENTORY.md` and `screens/index.html` are generated; `screens/gallery.html` is the page's template.
 
 ## Kept for provenance
 

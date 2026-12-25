@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Màn hình RoleCue</title>
+<meta name="claude:search" content="Thư viện ảnh mọi màn hình của RoleCue sau khi design lại theo màu xanh pastel. Lọc theo nhóm, tìm theo tên hoặc mã, bấm một ảnh để xem lớn, chuyển qua lại bằng phím mũi tên và đổi giữa máy tính, điện thoại, chế độ tối. Screen inventory, UI gallery.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Baloo+2:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f9ff,#191a1c);--card:light-dark(#fff,#232529);--ink:light-dark(#182846,#f2f3f5);--dim:light-dark(#4d6080,#b9bec6);--hero:light-dark(#c8e4fd,#12324a);--soft:light-dark(#e3f1fe,#2c2f34);--line:light-dark(#d5e4f3,#3a3e45);--blue:light-dark(#3671c5,#8ab4f8);--deep:#2256ad;--on:light-dark(#fff,#10203d);--lift:light-dark(0 1px 2px rgb(34 86 173/.06),0 0 0 1px #3a3e45),light-dark(0 12px 26px -14px rgb(34 86 173/.3),0 0 0 0 #0000);--float:0 1px 2px rgb(34 86 173/.06),0 12px 26px -14px rgb(34 86 173/.3)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:"Baloo 2","Albert Sans",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1400px;margin:0 auto;padding-inline:max(16px,3vw)}
+header{padding-block:clamp(28px,4vw,52px) 20px}
+header p{max-width:62ch;margin-top:8px;color:var(--dim)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+.bar .wrap{display:grid;gap:10px}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+#q{flex:1 1 220px;height:46px;padding-inline:18px;font-size:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+#q::placeholder{color:var(--dim)}
+.seg{display:flex;padding:4px;gap:2px;border-radius:99px;background:var(--soft)}
+.seg button{min-height:38px;padding-inline:16px;border:0;border-radius:99px;background:none;font-weight:600;font-size:15px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--blue);box-shadow:0 1px 3px rgb(24 40 70/.16)}
+.seg button:disabled{opacity:.4;cursor:not-allowed}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-4px;padding:4px}
+.chips a{flex:none;display:flex;align-items:center;gap:8px;min-height:42px;padding-inline:16px;border-radius:99px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}
+.chips a:hover{background:var(--soft)}
+.chips span{color:var(--dim);font-weight:500}
+section{padding-top:clamp(32px,4vw,52px)}
+section>p{color:var(--dim);margin-top:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;margin-top:18px}
+.phone .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.shot{display:flex;flex-direction:column;overflow:hidden;border-radius:20px;background:var(--card);box-shadow:var(--float);color:inherit;text-decoration:none;transition:transform .18s cubic-bezier(.22,1,.36,1)}
+.shot:hover{transform:translateY(-3px)}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--soft)}
+.phone .shot img{aspect-ratio:390/700}
+.shot div{padding:14px 18px 18px}
+.shot p{font-size:15px;line-height:1.45;color:var(--dim)}
+.shot small{display:block;margin-top:8px;font-size:14px;font-weight:600;color:var(--blue)}
+#none{padding-block:80px;text-align:center;color:var(--dim)}
+footer{padding-block:64px 40px;color:var(--dim);font-size:15px}
+footer p{max-width:70ch}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px max(16px,2vw);background:var(--card);border-bottom:1px solid var(--line)}
+.head>div:first-child{flex:1 1 260px}
+.head h2{font-size:22px;font-weight:700}
+.head p{font-size:15px;color:var(--dim)}
+.head p b{color:var(--blue);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{display:grid;place-items:center;min-width:46px;height:46px;padding-inline:16px;border:0;border-radius:99px;background:var(--soft);font-weight:600;font-size:15px}
+.btn:hover{background:var(--hero)}
+.btn svg{width:20px;height:20px}
+.ico{padding:0}
+.view{overflow:auto;padding:24px max(16px,2vw) 48px;overscroll-behavior:contain}
+.view img{display:block;margin:0 auto;width:100%;max-width:1440px;height:auto;border-radius:16px;box-shadow:var(--float)}
+.view.m img{max-width:390px}
+.view.big img{width:max(1440px,150vw);max-width:none;margin:0}
+.view.m.big img{width:780px;margin:0 auto}
+@media(max-width:600px){html{scroll-padding-top:200px}.seg{flex:1 1 100%}.seg button{flex:1;padding-inline:8px}.acts{width:100%}.acts .seg{order:2}}
+@media(prefers-reduced-motion:reduce){.shot{transition:none}.shot:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Màn hình RoleCue</h1>
+  <p id="sum"></p>
+</header>
+<div class="bar">
+  <div class="wrap">
+    <div class="tools">
+      <input id="q" type="search" placeholder="Tìm theo tên hoặc mã, ví dụ: báo cáo, REC-04" aria-label="Tìm màn hình">
+      <div class="seg" id="mode" role="group" aria-label="Kiểu xem">
+        <button type="button" data-m="desktop" aria-pressed="true">Máy tính</button>
+        <button type="button" data-m="mobile" aria-pressed="false">Điện thoại</button>
+        <button type="button" data-m="dark" aria-pressed="false">Chế độ tối</button>
+      </div>
+    </div>
+    <nav class="chips" id="nav" aria-label="Nhóm màn hình"></nav>
+  </div>
+</div>
+<main class="wrap" id="main"></main>
+<p class="wrap" id="none" hidden>Không có màn nào khớp. Thử từ khác hoặc đổi kiểu xem.</p>
+<footer class="wrap"><p>Ảnh chụp từ app đang chạy với dữ liệu mẫu. Mọi avatar dùng chung một mẫu 3D tạm. Trang rất dài được cắt ở phần cuối. Phòng phỏng vấn chạy bằng kịch bản thử, còn CV được vẽ thay cho khung xem PDF của trình duyệt.</p></footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="head">
+    <div><h2 id="dt"></h2><p id="dp"></p></div>
+    <div class="acts">
+      <div class="seg" id="vars" role="group" aria-label="Phiên bản của màn này">
+        <button type="button" data-m="desktop">Máy tính</button>
+        <button type="button" data-m="mobile">Điện thoại</button>
+        <button type="button" data-m="dark">Tối</button>
+      </div>
+      <button type="button" class="btn" id="zoom" aria-pressed="false">Phóng to</button>
+      <button type="button" class="btn ico" id="prev" aria-label="Màn trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="btn ico" id="next" aria-label="Màn sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" class="btn ico" id="close" aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="view" id="view" tabindex="0"><img id="pic" alt=""></div>
+</dialog>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const { groups, screens } = JSON.parse($("data").textContent);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const plain = (t) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replaceAll("đ", "d");
+const kinds = { dialog: "Hộp thoại", state: "Trạng thái" };
+let mode = "desktop", shown = [], open = null, variant = "desktop";
+
+const card = (s) => `<a class="shot" href="#${s.id}">
+  <img src="${esc(mode === "desktop" ? s.thumb : s[mode])}" alt="" loading="lazy">
+  <div><h3>${esc(s.name)}</h3><p>${esc(s.purpose)}</p><small>${s.id}${s.kind ? ` · ${kinds[s.kind]}` : ""}</small></div></a>`;
+
+function draw() {
+  const q = plain($("q").value.trim());
+  shown = screens.filter((s) => s[mode] && (!q || plain(`${s.id} ${s.name} ${s.purpose} ${s.en} ${s.route}`).includes(q)));
+  const by = groups.map((g) => [g, shown.filter((s) => s.group === g.dir)]).filter(([, l]) => l.length);
+  $("main").className = `wrap${mode === "mobile" ? " phone" : ""}`;
+  $("main").innerHTML = by.map(([g, l]) => `<section id="${g.dir}"><h2>${esc(g.title)}</h2><p>${esc(g.note)}</p><div class="grid">${l.map(card).join("")}</div></section>`).join("");
+  $("nav").innerHTML = by.map(([g, l]) => `<a href="#${g.dir}">${esc(g.title)} <span>${l.length}</span></a>`).join("");
+  $("none").hidden = shown.length > 0;
+  for (const b of $("mode").children) b.setAttribute("aria-pressed", b.dataset.m === mode);
+}
+
+function paint() {
+  const s = open;
+  $("dt").textContent = s.name;
+  $("dp").innerHTML = `<b>${s.id}</b> · ${esc(s.purpose)}${s.route.startsWith("/") ? ` · ${esc(s.route)}` : ""}`;
+  $("pic").src = s[variant];
+  $("pic").alt = s.name;
+  $("view").classList.toggle("m", variant === "mobile");
+  $("view").scrollTo(0, 0);
+  for (const b of $("vars").children) {
+    b.disabled = !s[b.dataset.m];
+    b.setAttribute("aria-pressed", b.dataset.m === variant);
+  }
+}
+function route() {
+  const s = screens.find((x) => x.id === decodeURIComponent(location.hash.slice(1)));
+  if (!s) { if ($("dlg").open) $("dlg").close(); return; }
+  open = s;
+  variant = s[variant] ? variant : s[mode] ? mode : "desktop";
+  paint();
+  if (!$("dlg").open) { $("dlg").showModal(); $("view").focus(); }
+}
+function step(d) {
+  const list = shown.some((s) => s.id === open.id) ? shown : screens;
+  const at = list.findIndex((s) => s.id === open.id);
+  location.hash = list[(at + d + list.length) % list.length].id;
+}
+
+$("sum").textContent = `${screens.filter((s) => !s.kind).length} trang và ${screens.filter((s) => s.kind).length} hộp thoại, trạng thái theo bộ xanh pastel. Bấm một ảnh để xem lớn, dùng phím ← → để chuyển màn. Mỗi màn có một mã để tiện góp ý.`;
+$("q").addEventListener("input", draw);
+$("mode").addEventListener("click", (e) => { const m = e.target.dataset.m; if (m) { mode = variant = m; draw(); } });
+$("vars").addEventListener("click", (e) => { const m = e.target.dataset.m; if (m && open[m]) { variant = m; paint(); } });
+$("zoom").addEventListener("click", () => {
+  const big = $("view").classList.toggle("big");
+  $("zoom").setAttribute("aria-pressed", big);
+  $("zoom").textContent = big ? "Vừa khung" : "Phóng to";
+});
+$("prev").addEventListener("click", () => step(-1));
+$("next").addEventListener("click", () => step(1));
+$("close").addEventListener("click", () => $("dlg").close());
+$("dlg").addEventListener("close", () => {
+  if (!screens.some((s) => `#${s.id}` === location.hash)) return;
+  try { history.replaceState(null, "", "#"); } catch { location.hash = ""; }
+});
+$("dlg").addEventListener("keydown", (e) => {
+  if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+    if ($("view").classList.contains("big") && e.target === $("view")) return;
+    e.preventDefault();
+    step(e.key === "ArrowLeft" ? -1 : 1);
+  }
+});
+addEventListener("hashchange", route);
+draw();
+route();
+}
+</script>
+</body>
+</html>
