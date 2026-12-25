@@ -14,7 +14,12 @@ All of it is on one branch, `feature/pastel-ui-cue-mascot`, on top of `main`. Th
 - **`NextStepCard`:** Cue is surprised when an invitation runs out within a day, and asleep after seven days without practice.
 - **Report:** the score and the feedback come first, with a button for the topic to practise next. The comparison with earlier sessions follows. Cue celebrates only a complete score above the earlier sessions, and takes notes while a report is being graded.
 - **Practice goal** (Role Profile): four figures, at most three next steps, and the charts folded under "Scores in detail".
-- **Role Profile:** no "Refresh status". The page follows the analysis by itself.
+- **Role Profile:** no "Refresh status". The page follows the analysis by itself. Each requirement takes one line.
+- **`FilterBar`, `FilterSelect`, `FilterMenu`** (`components/data-table/filter-bar.tsx`): the bar above every list. `useTypedFilter` makes the list follow the typing. The question bank keeps its own builder.
+- **`StepBar`** (`components/ui/step-bar.tsx`): role profile, interview setup, job posting, avatar and onboarding. Leave out `href` when going back would lose work.
+- **`ShellSkeleton` and `PageSkeleton`:** the frame and the page while the account or the page loads.
+- **`CountUp`, `TitleGlide`, `MOTION_*`:** the only motion helpers. Lengths come from `--duration-quick`, `--duration-fast` and `--duration-slow`.
+- **Recruiter dashboard:** what needs attention is the first card, before the figures.
 
 ## Words
 

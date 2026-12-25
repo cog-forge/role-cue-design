@@ -97,6 +97,12 @@ Every workspace page is built from the same parts, in this order:
 
 Inside a card, a figure sits on a quiet tile (`muted` ground, no outline). A selected row is tinted with `accent`. A table's header row is tinted with `muted`.
 
+**Lists** share one bar above the rows: the search, the filters as pills, and the list's own actions on the far side. A filter in use is a tinted pill with its own ×, so nothing else moves. Under them stand how many results there are, "Clear filters", and the order. Results follow the typing.
+
+**Flows** with steps share one bar: a check on what is done, one solid circle on the step you are on, and a link back to a finished step. On a phone only the current step keeps its name.
+
+**Motion** has three lengths (150, 250, 400 ms) and one curve. A title moves from its row to the page it opens, and a practice score counts up the first time. Nothing moves under reduced motion.
+
 On a phone the side rail moves under the main column, except on a job posting, where the facts and the apply button come first.
 
 ### Where Cue appears
