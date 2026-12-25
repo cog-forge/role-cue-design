@@ -1,137 +1,178 @@
-# RoleCue Canonical Screen Inventory
+# RoleCue screens
 
-This is the repository manifest synchronized to the finalized navigation/screen contract at `/home/dorriss/Documents/SEP490/99_Inbox/2026-09-27-navigation-screen-contract-pruned.md`.
+Every screen of the current app in the pastel blue design: **74 pages** and **20 dialogs and states**. Open [`screens/index.html`](./screens/index.html) in a browser to look through them, or follow the links below.
 
-## Contract scope and status legend
+This file is generated from [`screens/screens.json`](./screens/screens.json). Edit that file, then run `node screens/build.mjs`.
 
-- **Canonical screen count: 70** retained user-facing screens and subviews: **48 `DRAW`** and **22 `DOC-ONLY`**.
-- `DRAW` records are navigation-flow nodes. `DOC-ONLY` records are user-facing panels, modals, drawers, or confirmations excluded from the flow drawing for clarity.
-- Automated AI extraction, hidden Blueprint generation, payment callbacks, GLB-to-VRM processing, and runtime orchestration are `NON-SCREEN`; they have no visual deliverable.
-- A target PNG path is a future production handoff location. It is not a request to generate an image during this contract sync.
+- Desktop pictures are 1440 px wide at 2x. Mobile pictures are 390 px wide. Very long pages are cut at the bottom.
+- The data is the app's demo seed. Every avatar uses one stand-in model.
+- The interview room pictures come from a scripted test session. In the CV pictures the file is drawn in place of the browser's PDF viewer.
+- An ID with a letter at the end (`CAN-12-A`) is a dialog or a state of the page before it.
+- These IDs follow the current app. They do not match the IDs of the September 2026 contract, which is kept in [`archive/2026-09-contract/`](./archive/2026-09-contract/).
 
-| Design status | Meaning |
-|---|---|
-| `EXISTING / NEEDS CONTENT SYNC` | A preserved PNG is conceptually compatible but may carry stale product copy or scope. It remains untouched in this phase. |
-| `TO DESIGN` | Retained canonical target with no current approved PNG. The path is reserved for the later screen-design production phase. |
-| `HISTORICAL / STALE` | Preserved artifact contradicted by scope or no longer a canonical standalone deliverable. It is not counted above. |
+## Public
 
-## Canonical retained screen manifest
+**Who:** Anyone. Unchanged by the pastel direction: these pages keep the `public` theme. The product pictures inside the landing still show the previous workspace look.
 
-| ID | Classification | Section / canonical frame | Role | Route or product mapping | Concise purpose | Target PNG path | Status |
-|---|---|---|---|---|---|---|---|
-| `PUB-01` | `DRAW` | Public / Public Landing Page | Guest | `/` | Introduce RoleCue and provide permitted account entry. | `screens/shared/marketing/landing-desktop-1440.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `AUTH-01` | `DRAW` | Authentication / Account Registration | Guest | `/register` | Register a Candidate or Recruiter account. | `screens/shared/auth/register-desktop.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `AUTH-01-SUB1` | `DOC-ONLY` | Authentication / Email Verification Notice | Guest | Registration journey | Confirm verification dispatch and support resend. | `screens/shared/auth/verify-email.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `AUTH-02` | `DRAW` | Authentication / Account Login | Registered user | `/login` | Authenticate and resolve the user to the appropriate workspace. | `screens/shared/auth/login-desktop.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `AUTH-03` | `DRAW` | Authentication / Forgot Password Request | Registered user | `/forgot-password` | Initiate the single password-recovery journey. | `screens/shared/auth/forgot-password.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `AUTH-03-SUB1` | `DOC-ONLY` | Authentication / Password Reset Link Dispatched Notice | Registered user | Forgot Password journey | Confirm recovery-link dispatch without exposing account existence. | `screens/shared/auth/forgot-password-dispatched.png` | `TO DESIGN` |
-| `AUTH-04` | `DRAW` | Authentication / Set New Password | Registered user | `/reset-password` | Set a replacement password through the recovery journey. | `screens/shared/auth/reset-password.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `SHARED-01` | `DRAW` | Account / User Profile | Registered user | `/profile` | View and update personal profile and role metadata. | `screens/shared/account/user-profile.png` | `TO DESIGN` |
-| `SHARED-02` | `DRAW` | Account / Account Security & Password | Registered user | `/settings` | Manage security settings, password, and eligible 2FA. | `screens/shared/account/account-security.png` | `TO DESIGN` |
-| `SHARED-02-SUB1` | `DOC-ONLY` | Account / Change Password Modal | Registered user | Within account security | Replace a known password. | `screens/shared/account/change-password-modal.png` | `TO DESIGN` |
-| `SHARED-02-SUB2` | `DOC-ONLY` | Account / Two-Factor Authentication Setup Modal | Registered user | Within account security | Set up 2FA where enabled by the canonical contract. | `screens/shared/account/two-factor-setup-modal.png` | `TO DESIGN` |
-| `CAN-01` | `DRAW` | Candidate Workspace / Candidate Dashboard | Candidate | `/dashboard` | Launch practice, review recent work, and surface application status. | `screens/candidate/dashboard.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `CAN-02` | `DRAW` | Target JD / Target JD Library | Candidate | Candidate Target JD workspace | Manage private, reviewed Target JDs for practice. | `screens/candidate/jd-empty-state.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `CAN-03` | `DRAW` | Target JD / Add Target JD | Candidate | `/interviews/new/job-description` | Paste raw JD text or upload a PDF for extraction. | `screens/candidate/jd-add-job-description.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `CAN-04` | `DRAW` | Target JD / Review & Refine Extracted JD | Candidate | `/interviews/new/skills` | Review extracted technical information, refine it, and confirm it. | `screens/candidate/jd-review-and-edit-skills.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `CAN-04-SUB1` | `DOC-ONLY` | Target JD / Refinement Notes Panel | Candidate | Within extracted-JD review | Add natural-language instructions that influence hidden preparation. | `screens/candidate/jd-refinement-notes-panel.png` | `TO DESIGN` |
-| `CAN-05` | `DRAW` | Personal 3D Avatar / Personal 3D Avatar Studio | Candidate | Candidate avatar workspace | Launch creation and manage Candidate-owned persisted avatars. | `screens/candidate/personal-avatar-studio.png` | `TO DESIGN` |
-| `CAN-05-SUB1` | `DRAW` | Personal 3D Avatar / Avaturn Embedded Experience | Candidate | Within avatar studio | Host the free Avaturn experience for its owned creation steps. | `screens/candidate/avaturn-embedded-experience.png` | `TO DESIGN` |
-| `CAN-05-SUB2` | `DOC-ONLY` | Personal 3D Avatar / Personal Avatar Confirmation & Preview | Candidate | Post-Avaturn handoff | Confirm a successfully converted, Candidate-owned VRM avatar. | `screens/candidate/personal-avatar-confirmation.png` | `TO DESIGN` |
-| `CAN-06` | `DRAW` | Interview Configuration / Configure Interview Session | Candidate | Candidate interview setup | Configure available interviewer, Voice Profile, environment, difficulty, and duration/question budget in one composite experience. | `screens/candidate/configure-interview-session.png` | `TO DESIGN` |
-| `CAN-07` | `DRAW` | Interview Simulation / Test Audio & Interview Readiness | Candidate | `/interviews/new/preflight` | Verify microphone, audio, and rendering readiness before the runtime. | `screens/candidate/preflight-ready.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `CAN-07-SUB1` | `DOC-ONLY` | Interview Simulation / Readiness Device Error Dialog | Candidate | Within readiness | Give recovery guidance for microphone, permission, or device failure. | `screens/candidate/preflight-permission-required.png` | `EXISTING / NEEDS CONTENT SYNC` |
-| `CAN-08` | `DRAW` | Interview Runtime / Live 3D Interview Room | Candidate | `/interviews/[id]/room` | Conduct the real-time spoken interview using the generic Question loop. | `screens/candidate/live-3d-interview-room.png` | `TO DESIGN` |
-| `CAN-08-SUB1` | `DRAW` | Interview Runtime / Interview Session Pause / Exit Modal | Candidate | Within live room | Pause, resume, or explicitly end an active session. | `screens/candidate/interview-pause-exit-modal.png` | `TO DESIGN` |
-| `CAN-08-SUB2` | `DOC-ONLY` | Interview Runtime / 2D Waveform Fallback View | Candidate | Within live room | Continue spoken interaction when 3D/WebGL is unavailable. | `screens/candidate/interview-2d-waveform-fallback.png` | `TO DESIGN` |
-| `CAN-09` | `DRAW` | Evaluation / Interview Performance Report | Candidate | `/reports/[id]` | Review stored scores, feedback, and learning roadmap. | `screens/candidate/interview-performance-report.png` | `TO DESIGN` |
-| `CAN-09-SUB1` | `DOC-ONLY` | Evaluation / Turn Critiques & Model Answers | Candidate | Within performance report | Inspect turn-level critique and benchmark guidance. | `screens/candidate/turn-critiques-model-answers.png` | `TO DESIGN` |
-| `CAN-09-SUB2` | `DOC-ONLY` | Evaluation / Actionable Learning Roadmap | Candidate | Within performance report | Review prioritized learning recommendations and practice actions. | `screens/candidate/actionable-learning-roadmap.png` | `TO DESIGN` |
-| `CAN-09-SUB3` | `DRAW` | Evaluation / Export Report Dialog | Candidate | Within performance report | Select an export and download a stored report. | `screens/candidate/export-report-dialog.png` | `TO DESIGN` |
-| `CAN-10` | `DRAW` | History / Interview History | Candidate | `/history` | Browse previous interview sessions and reopen reports. | `screens/candidate/interview-history.png` | `TO DESIGN` |
-| `CAN-11` | `DRAW` | Job Board / Job Board (Browse Postings) | Candidate | Candidate job board | Search and filter approved Recruiter Job Postings. | `screens/candidate/job-board.png` | `TO DESIGN` |
-| `CAN-12` | `DRAW` | Job Board / Job Posting Detail | Candidate | Selected approved Job Posting | Inspect requirements, company-defined interviewer/voice, and application entry. | `screens/candidate/job-posting-detail.png` | `TO DESIGN` |
-| `CAN-13` | `DRAW` | Applications / Job Application & CV Upload | Candidate | Approved Job Posting application | Provide application information and CV before the required locked interview. | `screens/candidate/job-application-cv-upload.png` | `TO DESIGN` |
-| `CAN-13-SUB1` | `DOC-ONLY` | Applications / Application Submitted Confirmation | Candidate | After completed application | Confirm CV and Interview Result submission to the Recruiter. | `screens/candidate/application-submitted-confirmation.png` | `TO DESIGN` |
-| `CAN-14` | `DRAW` | Applications / My Applications Tracking | Candidate | Candidate applications | Track pending, approved, or rejected submitted applications. | `screens/candidate/my-applications-tracking.png` | `TO DESIGN` |
-| `CAN-14-SUB1` | `DOC-ONLY` | Applications / Application Dossier & Result Viewer | Candidate | Within application tracking | View own submitted details and the attached Interview Result. | `screens/candidate/application-dossier-result-viewer.png` | `TO DESIGN` |
-| `CAN-15` | `DRAW` | Membership / Membership & Billing | Candidate | `/billing` | View membership status, renewal, and available subscription options. | `screens/candidate/membership-billing.png` | `TO DESIGN` |
-| `CAN-15-SUB1` | `DOC-ONLY` | Membership / Payment Gateway Checkout Redirect | Candidate | Membership checkout | Hand off checkout to the external payment gateway. | `screens/candidate/payment-gateway-checkout-redirect.png` | `TO DESIGN` |
-| `CAN-15-SUB2` | `DRAW` | Membership / Unsubscribe Confirmation Dialog | Candidate | Within membership | Confirm cancellation of recurring membership renewal. | `screens/candidate/unsubscribe-confirmation-dialog.png` | `TO DESIGN` |
-| `CAN-15-SUB3` | `DOC-ONLY` | Membership / Payment Transaction History | Candidate | Within membership | View own membership-payment transaction history. | `screens/candidate/payment-transaction-history.png` | `TO DESIGN` |
-| `REC-01` | `DRAW` | Recruiter Workspace / Recruiter Dashboard | Recruiter | Recruiter workspace | View own posting/application summary and primary actions. | `screens/recruiter/recruiter-dashboard.png` | `TO DESIGN` |
-| `REC-02` | `DRAW` | Job Posting Management / My Job Postings Management | Recruiter | Recruiter Job Postings | Search and manage own postings across their allowed statuses. | `screens/recruiter/my-job-postings-management.png` | `TO DESIGN` |
-| `REC-02-SUB1` | `DOC-ONLY` | Job Posting Management / Archive Job Posting Dialog | Recruiter | Within own postings | Confirm archival of an inactive or filled own posting. | `screens/recruiter/archive-job-posting-dialog.png` | `TO DESIGN` |
-| `REC-03` | `DRAW` | Job Posting Management / Create Job Posting | Recruiter | Recruiter Job Postings | Draft a Job Posting from JD-like content and prepare it for approval. | `screens/recruiter/create-job-posting.png` | `TO DESIGN` |
-| `REC-03-SUB1` | `DOC-ONLY` | Job Posting Management / AI Extraction Review & Confirmation | Recruiter | Within create posting | Review and confirm extracted technical information before submission. | `screens/recruiter/job-posting-ai-extraction-review.png` | `TO DESIGN` |
-| `REC-03-SUB2` | `DOC-ONLY` | Job Posting Management / Configure Company 3D Interviewer & Voice | Recruiter | Within create posting | Select the company interviewer model and Voice Profile required for applicants. | `screens/recruiter/configure-company-interviewer-voice.png` | `TO DESIGN` |
-| `REC-04` | `DRAW` | Job Posting Management / Edit Job Posting | Recruiter | Own Job Posting | Update an own Job Posting's requirements or metadata. | `screens/recruiter/edit-job-posting.png` | `TO DESIGN` |
-| `REC-05` | `DRAW` | Application Review / Received Applications List | Recruiter | Recruiter applications | Search and filter completed applications to own postings. | `screens/recruiter/received-applications-list.png` | `TO DESIGN` |
-| `REC-06` | `DRAW` | Application Review / Application Detail & Review | Recruiter | Selected own-posting application | Inspect candidate information, CV, and attached Interview Result. | `screens/recruiter/application-detail-review.png` | `TO DESIGN` |
-| `REC-06-SUB1` | `DRAW` | Application Review / Attached Interview Result Viewer | Recruiter | Within application detail | Inspect attached Performance Report and session transcript. | `screens/recruiter/attached-interview-result-viewer.png` | `TO DESIGN` |
-| `REC-06-SUB2` | `DOC-ONLY` | Application Review / Application Adjudication Dialog | Recruiter | Within application detail | Record the final binary Approve or Reject decision. | `screens/recruiter/application-adjudication-dialog.png` | `TO DESIGN` |
-| `ADM-01` | `DRAW` | Administration / Admin Governance Console | Administrator | `/admin` | Enter platform governance across permitted operations. | `screens/admin/admin-governance-console.png` | `TO DESIGN` |
-| `ADM-02` | `DRAW` | Account Governance / Account Governance (User List) | Administrator | `/admin/users` | Search and inspect Candidate and Recruiter accounts. | `screens/admin/account-governance-user-list.png` | `TO DESIGN` |
-| `ADM-03` | `DRAW` | Account Governance / Account Detail & Lock/Unlock | Administrator | Selected account | Inspect an account and lock or unlock it. | `screens/admin/account-detail-lock-unlock.png` | `TO DESIGN` |
-| `ADM-04` | `DRAW` | Content Moderation / Job Posting Moderation Queue | Administrator | Admin Job Posting moderation | Review Recruiter postings awaiting publication moderation. | `screens/admin/job-posting-moderation-queue.png` | `TO DESIGN` |
-| `ADM-05` | `DRAW` | Content Moderation / Job Posting Review & Approval | Administrator | Selected pending Job Posting | Inspect and approve or reject a submitted Job Posting. | `screens/admin/job-posting-review-approval.png` | `TO DESIGN` |
-| `ADM-05-SUB1` | `DOC-ONLY` | Content Moderation / Moderation Decision Dialog | Administrator | Within Job Posting review | Record approval or rejection with the required reason note. | `screens/admin/moderation-decision-dialog.png` | `TO DESIGN` |
-| `ADM-06` | `DRAW` | Session Oversight / Interview Sessions Oversight | Administrator | `/admin/interviews` | Search, filter, and monitor platform interview sessions. | `screens/admin/interview-sessions-oversight.png` | `TO DESIGN` |
-| `ADM-07` | `DRAW` | Session Oversight / Interview Session Detail | Administrator | Selected interview session | Inspect operational session metadata and error flags. | `screens/admin/interview-session-detail.png` | `TO DESIGN` |
-| `ADM-08` | `DRAW` | Configuration / Interview Feature Configuration | Administrator | Admin interview configuration | Configure permitted platform-wide interview parameters and toggles. | `screens/admin/interview-feature-configuration.png` | `TO DESIGN` |
-| `ADM-09` | `DRAW` | AI Calibration / AI Behaviour Management | Administrator | Admin AI configuration | Manage system prompt templates and generic Question guidance. | `screens/admin/ai-behaviour-management.png` | `TO DESIGN` |
-| `ADM-09-SUB1` | `DOC-ONLY` | AI Calibration / Prompt Template Editor Drawer | Administrator | Within AI behaviour management | Edit a conversational system prompt template. | `screens/admin/prompt-template-editor-drawer.png` | `TO DESIGN` |
-| `ADM-10` | `DRAW` | AI Calibration / Evaluation Criteria Calibration | Administrator | Admin evaluation configuration | Calibrate evaluation criteria, rubric templates, and weights. | `screens/admin/evaluation-criteria-calibration.png` | `TO DESIGN` |
-| `ADM-10-SUB1` | `DOC-ONLY` | AI Calibration / Rubric Template Editor Drawer | Administrator | Within evaluation calibration | Edit a technical rubric template and scoring weights. | `screens/admin/rubric-template-editor-drawer.png` | `TO DESIGN` |
-| `ADM-11` | `DRAW` | Voice Management / Voice Profile Catalog | Administrator | `/admin/voices` | Curate supported provider-sourced TTS Voice Profiles. | `screens/admin/voice-profile-catalog.png` | `TO DESIGN` |
-| `ADM-11-SUB1` | `DOC-ONLY` | Voice Management / Delete Voice Profile Dialog | Administrator | Within Voice Profile Catalog | Confirm deactivation or deletion of an obsolete profile. | `screens/admin/delete-voice-profile-dialog.png` | `TO DESIGN` |
-| `ADM-12` | `DRAW` | Voice Management / Fetch Voice Profiles Modal | Administrator | Within Voice Profile Catalog | Fetch supported profiles from TTS providers for curation. | `screens/admin/fetch-voice-profiles-modal.png` | `TO DESIGN` |
-| `ADM-13` | `DRAW` | Financial Governance / Payment Transactions Ledger | Administrator | `/admin/billing` | Inspect recorded Candidate membership payment transactions. | `screens/admin/payment-transactions-ledger.png` | `TO DESIGN` |
-| `ADM-14` | `DRAW` | Financial Governance / Revenue Report Generator | Administrator | Admin financial governance | Generate aggregate membership-revenue reports. | `screens/admin/revenue-report-generator.png` | `TO DESIGN` |
-| `ADM-15` | `DRAW` | Financial Governance / Update Membership Price Modal | Administrator | Admin financial governance | Update the active Candidate membership price. | `screens/admin/update-membership-price-modal.png` | `TO DESIGN` |
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `PUB-01` | [Landing](./screens/public/PUB-01-landing.webp) | `/` | Introduce RoleCue and lead to registration. |  |  |
+| `PUB-02` | [Pricing](./screens/public/PUB-02-pricing.webp) | `/pricing` | Explain coins and what each use costs. |  |  |
+| `PUB-03` | [Privacy policy](./screens/public/PUB-03-privacy.webp) | `/privacy` | Legal text. |  |  |
+| `PUB-04` | [Terms of service](./screens/public/PUB-04-terms.webp) | `/terms` | Legal text. |  |  |
 
-## Preserved visual artifacts that remain semantically compatible
+## Sign-in and onboarding
 
-The 19 paths below support retained current screens. The two candidate-shell references remain useful visual scaffolding but are not an extra canonical screen. None are modified by this pass.
+**Who:** Anyone. One form on the left, one quiet picture on the right. Labels are sentence case and always visible.
 
-| Current contract mapping | Preserved compatible artifact(s) | Treatment |
-|---|---|---|
-| `PUB-01` | `screens/shared/marketing/landing-desktop-1440.png`, `screens/shared/marketing/landing-mobile-390.png` | Existing target/viewport variant; content sync later. |
-| `AUTH-01` | `screens/shared/auth/register-desktop.png`, `screens/shared/auth/register-mobile.png` | Existing target/viewport variant; content sync later. |
-| `AUTH-01-SUB1` | `screens/shared/auth/verify-email.png`, `screens/shared/auth/email-verified.png` | Existing verification-journey states; content sync later. |
-| `AUTH-02` | `screens/shared/auth/login-desktop.png`, `screens/shared/auth/login-mobile.png` | Existing target/viewport variant; content sync later. |
-| `AUTH-03` | `screens/shared/auth/forgot-password.png` | Existing target; content sync later. |
-| `AUTH-04` | `screens/shared/auth/reset-password.png` | Existing target; content sync later. |
-| `CAN-01` | `screens/candidate/dashboard.png`, `screens/candidate/dashboard-empty-new-user.png`, `screens/candidate/dashboard-returning-user.png` | Existing dashboard and compatible state variants; content sync later. |
-| `CAN-02` | `screens/candidate/jd-empty-state.png` | Existing compatible library-empty state; content sync later. |
-| `CAN-03` | `screens/candidate/jd-add-job-description.png` | Existing target; content sync later. |
-| `CAN-04` | `screens/candidate/jd-review-and-edit-skills.png` | Existing target; content sync later to include refinement-note semantics. |
-| `CAN-07` | `screens/candidate/preflight-ready.png` | Existing target; content sync later. |
-| `CAN-07-SUB1` | `screens/candidate/preflight-permission-required.png`, `screens/candidate/preflight-failed-check.png` | Existing compatible error variants; content sync later. |
-| Workspace visual scaffolding, not an additional screen ID | `screens/candidate/shell-desktop-1440.png`, `screens/candidate/shell-laptop-1280.png` | Retained visual references for the Candidate workspace shell. |
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `AUTH-01` | [Register](./screens/auth/AUTH-01-register.webp) | `/register` | Create an account. | Create account |  |
+| `AUTH-02` | [Sign in](./screens/auth/AUTH-02-login.webp) | `/login` | Return to the workspace of your role. | Sign in | [mobile](./screens/mobile/AUTH-02-login.webp) |
+| `AUTH-03` | [Forgot password](./screens/auth/AUTH-03-forgot-password.webp) | `/forgot-password` | Ask for a reset link without revealing whether the account exists. | Send reset link |  |
+| `AUTH-04` | [Set a new password](./screens/auth/AUTH-04-reset-password.webp) | `/reset-password` | Finish the reset from the emailed link. | Update password |  |
+| `AUTH-05` | [Two-factor code](./screens/auth/AUTH-05-two-factor.webp) | `/two-factor` | Second step of sign-in, with a backup-code path. | Verify and sign in |  |
+| `AUTH-06` | [Onboarding](./screens/auth/AUTH-06-onboarding.webp) | after the first sign-in | Choose Candidate or Recruiter, then fill in the profile. | Open my workspace |  |
 
-## Historical / stale artifacts kept for provenance
+## Account
 
-These 14 preserved artifacts are not current design targets and are excluded from the 70-screen count.
+**Who:** Every signed-in user. Outside the sidebar's sections, so these pages name their own icon tile.
 
-| Preserved artifact | Why it is historical / stale |
-|---|---|
-| `screens/shared/marketing/pricing-desktop.png` | Public pricing and credit-package scope are removed. |
-| `screens/shared/marketing/pricing-mobile.png` | Public pricing and credit-package scope are removed. |
-| `screens/candidate/jd-analyzing.png` | AI extraction processing is not a retained standalone screen. |
-| `screens/candidate/jd-analysis-result.png` | Replaced by the retained Candidate review/refinement contract; not a standalone screen. |
-| `screens/candidate/setup-general.png` | Former fragmented setup; superseded by composite `CAN-06` Configure Interview Session. |
-| `screens/candidate/setup-interviewer.png` | Former fragmented setup; superseded by composite `CAN-06` Configure Interview Session. |
-| `screens/candidate/setup-voice.png` | Former fragmented setup; superseded by composite `CAN-06` Configure Interview Session. |
-| `screens/candidate/setup-credits-gate.png` | Credit-gate model is removed. |
-| `screens/candidate/blueprint-generation.png` | Blueprint generation is internal/non-screen. |
-| `screens/candidate/blueprint-preview-confirmation.png` | Candidates never view, edit, or confirm a Blueprint. |
-| `screens/candidate/preflight-checking.png` | Readiness processing is not a retained standalone screen. |
-| `flows/00-system-overview.png` | Shows former Candidate/Admin-only topology and stale credits/admin domains. |
-| `flows/01-candidate-flow.png` | Shows exposed Blueprint generation/preview. |
-| `flows/02-admin-flow.png` | Shows obsolete avatar-related administration and lacks current moderation/recruiter topology. |
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `ACC-01` | [Your profile](./screens/account/ACC-01-profile.webp) | `/profile` | Edit name, photo and, for Recruiters, the company. | Save changes |  |
+| `ACC-02` | [Account security](./screens/account/ACC-02-security.webp) | `/settings` | Password, two-factor, sign-in methods, sessions, data export and account deletion. |  | [mobile](./screens/mobile/ACC-02-security.webp) |
+| `ACC-02-A` | [Change password](./screens/account/ACC-02-A-change-password-dialog.webp) | `/settings` | Replace a known password. |  | Dialog |
+| `ACC-02-B` | [Enable authenticator](./screens/account/ACC-02-B-enable-authenticator-dialog.webp) | `/settings` | Set up two-factor sign-in. |  | Dialog |
+| `ACC-03` | [Search pages](./screens/account/ACC-03-command-palette.webp) | Ctrl K, any workspace page | Jump to a page by name. |  | Dialog |
 
-## Explicit non-screen and removed boundaries
+Design notes:
 
-- **Non-screen:** raw JD normalization, AI extraction orchestration, internal Interview Blueprint generation, GLB-to-VRM conversion/persistence, payment callbacks, generic Question selection, evaluation processing, and abandoned-session cleanup.
-- **Removed from canonical UX:** Candidate Blueprint Builder/Preview/Confirmation; credit wallet, credit packs, credit gates, and public pricing; Administrator 3D Avatar Catalog and Interview Background/Environment Catalog; separate Corporate JD; organizations/tenants; full ATS workflows.
+- **Account security** (`ACC-02`): A four-cell summary first, then one row per topic. The dangerous action is last and tinted, not outlined in red.
+
+## Candidate workspace
+
+**Who:** Candidate. Low to medium density. Each screen answers one question: what do I do next?
+
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `CAN-01` | [Dashboard](./screens/candidate/CAN-01-dashboard.webp) | `/dashboard` | The next step, practice progress and applications. |  | [mobile](./screens/mobile/CAN-01-dashboard.webp), [dark](./screens/dark/CAN-01-dashboard.webp) |
+| `CAN-01-A` | [Dashboard, first run](./screens/candidate/CAN-01-A-dashboard-first-run.webp) | `/dashboard` | What a new Candidate sees before any practice. |  | State |
+| `CAN-02` | [Interviews](./screens/candidate/CAN-02-interviews.webp) | `/interviews` | Start from a confirmed role, resume, or open a recent report. | New interview | [mobile](./screens/mobile/CAN-02-interviews.webp) |
+| `CAN-03` | [Role Profiles](./screens/candidate/CAN-03-role-profiles.webp) | `/role-profiles` | Private job descriptions the Candidate practises against. | Add Role Profile |  |
+| `CAN-04` | [Add a Role Profile](./screens/candidate/CAN-04-role-profile-new.webp) | `/role-profiles/new` | Paste a job description or upload its PDF. | Analyze role |  |
+| `CAN-05` | [Review a Role Profile](./screens/candidate/CAN-05-role-profile-review.webp) | `/role-profiles/[id]` | Check the extracted requirements before practising. | Confirm role |  |
+| `CAN-05-A` | [Confirmed Role Profile](./screens/candidate/CAN-05-A-role-profile-confirmed.webp) | `/role-profiles/[id]` | Requirements, practice goal and personal insights. | Continue to interviewer | State, [mobile](./screens/mobile/CAN-05-A-role-profile-confirmed.webp) |
+| `CAN-06` | [Learning roadmaps](./screens/candidate/CAN-06-learning-roadmaps.webp) | `/roadmaps` | The next topic to practise, then every roadmap. | Practice this topic | [mobile](./screens/mobile/CAN-06-learning-roadmaps.webp) |
+| `CAN-07` | [Interview practice roadmap](./screens/candidate/CAN-07-roadmap.webp) | `/role-profiles/[id]/roadmap` | Progress per topic against the target score. |  | [mobile](./screens/mobile/CAN-07-roadmap.webp), [dark](./screens/dark/CAN-07-roadmap.webp) |
+| `CAN-08` | [Setup 1: role and topic](./screens/candidate/CAN-08-setup-role-and-topic.webp) | `/interviews/new/setup` | Pick the confirmed Role Profile to be asked about. | Continue to interviewer |  |
+| `CAN-08-A` | [Setup: requirements check](./screens/candidate/CAN-08-A-setup-requirements-check.webp) | `/interviews/new/skills` | Read the requirements beside the first step. |  | State |
+| `CAN-09` | [Setup 2: interviewer and room](./screens/candidate/CAN-09-setup-interviewer-and-room.webp) | `/interviews/new/interviewer` | Choose avatar, voice and room. | Continue to preflight |  |
+| `CAN-10` | [Setup 3: check and start](./screens/candidate/CAN-10-setup-check-and-start.webp) | `/interviews/new/preflight` | Test the microphone, see the price, start. | Start interview | [mobile](./screens/mobile/CAN-10-setup-check-and-start.webp) |
+| `CAN-11` | [Interview room](./screens/candidate/CAN-11-interview-room.webp) | `/interviews/[id]/room` | The spoken interview with the 3D interviewer. |  |  |
+| `CAN-11-A` | [Interview room, typed answer](./screens/candidate/CAN-11-A-interview-room-typing.webp) | `/interviews/[id]/room` | Answer by typing instead of speaking. |  | State |
+| `CAN-11-B` | [Leave the interview](./screens/candidate/CAN-11-B-leave-interview-dialog.webp) | `/interviews/[id]/room` | Confirm before a session ends early. |  | Dialog |
+| `CAN-12` | [Interview report](./screens/candidate/CAN-12-report.webp) | `/reports/[id]` | Score, progress since earlier sessions, metrics and feedback per question. | Export PDF | [mobile](./screens/mobile/CAN-12-report.webp), [dark](./screens/dark/CAN-12-report.webp) |
+| `CAN-12-A` | [Interview report, partial](./screens/candidate/CAN-12-A-report-partial.webp) | `/reports/[id]` | A session that ended before every question was graded. |  | State |
+| `CAN-13` | [Interview history](./screens/candidate/CAN-13-interview-history.webp) | `/history` | Every past session and its report. |  |  |
+| `CAN-14` | [Job board](./screens/candidate/CAN-14-job-board.webp) | `/jobs` | Search approved postings with the selected one open beside the list. |  | [mobile](./screens/mobile/CAN-14-job-board.webp), [dark](./screens/dark/CAN-14-job-board.webp) |
+| `CAN-15` | [Job posting](./screens/candidate/CAN-15-job-posting.webp) | `/jobs/[id]` | Read a posting and apply. | Apply with your CV | [mobile](./screens/mobile/CAN-15-job-posting.webp) |
+| `CAN-15-A` | [Apply](./screens/candidate/CAN-15-A-apply-dialog.webp) | `/jobs/[id]` | Attach a CV and send the application. |  | Dialog |
+| `CAN-16` | [My applications](./screens/candidate/CAN-16-my-applications.webp) | `/applications` | Where each application stands and what it needs. |  | [mobile](./screens/mobile/CAN-16-my-applications.webp) |
+| `CAN-17` | [Application, ready to interview](./screens/candidate/CAN-17-application-ready-to-interview.webp) | `/applications/[id]` | The CV was approved; the interview has a deadline. | Start interview | [mobile](./screens/mobile/CAN-17-application-ready-to-interview.webp), [dark](./screens/dark/CAN-17-application-ready-to-interview.webp) |
+| `CAN-17-A` | [Application, decided](./screens/candidate/CAN-17-A-application-approved.webp) | `/applications/[id]` | The final outcome. No hero, because nothing is left to do. |  | State |
+| `CAN-18` | [Transactions](./screens/candidate/CAN-18-transactions.webp) | `/billing` | Coin balance and every movement. | Add coins | [mobile](./screens/mobile/CAN-18-transactions.webp), [dark](./screens/dark/CAN-18-transactions.webp) |
+| `CAN-18-A` | [Add coins](./screens/candidate/CAN-18-A-add-coins-dialog.webp) | `/billing` | Pick a pack and pay through PayOS. |  | Dialog |
+
+Design notes:
+
+- **Dashboard** (`CAN-01`): The hero holds the single most urgent step.
+- **Confirmed Role Profile** (`CAN-05-A`): Requirements sit in two columns inside one card; figures use quiet tiles.
+- **Learning roadmaps** (`CAN-06`): The suggested topic is the hero. It replaces a gradient header and a card with a coloured left bar.
+- **Interview practice roadmap** (`CAN-07`): Progress as one large figure in the hero; the selected topic keeps its detail in the side rail.
+- **Interview room** (`CAN-11`): Still a dark stage without the workspace chrome. In the light theme the dark is navy, not grey.
+- **Job board** (`CAN-14`): The selected row is tinted; it no longer has a bar on its edge.
+- **Job posting** (`CAN-15`): Facts and the apply button stay in view in the side rail.
+- **Application, ready to interview** (`CAN-17`): The status sentence, the four steps and the button are one hero. Dates and the company interviewer sit in the rail.
+- **Transactions** (`CAN-18`): The balance is the hero.
+
+## Avatars and marketplace
+
+**Who:** Candidate and Recruiter. Teal is the avatar tone. A picture always shows the avatar in the studio room, never on a bare ground.
+
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `AVA-01` | [Personal Avatar Studio](./screens/avatars/AVA-01-avatar-studio.webp) | `/avatar-studio` | The avatars you own and the slots you have left. | Create avatar or buy slots |  |
+| `AVA-02` | [Create an avatar](./screens/avatars/AVA-02-create-avatar.webp) | `/avatar-studio/new` | Name and personality first, then the look in Avaturn. | Open Avaturn creator |  |
+| `AVA-03` | [Upload a VRM](./screens/avatars/AVA-03-upload-vrm.webp) | `/avatar-studio/upload` | Bring a ready-made VRM 1.0 model. |  |  |
+| `MKT-01` | [Avatar marketplace](./screens/avatars/MKT-01-marketplace.webp) | `/marketplace` | Browse avatars other people sell for coins. |  | [mobile](./screens/mobile/MKT-01-marketplace.webp) |
+| `MKT-02` | [Marketplace listing](./screens/avatars/MKT-02-marketplace-listing.webp) | `/marketplace/[id]` | See an avatar in 2D or 3D and buy it. | Buy | [dark](./screens/dark/MKT-02-marketplace-listing.webp) |
+| `MKT-02-A` | [Buy an avatar](./screens/avatars/MKT-02-A-buy-avatar-dialog.webp) | `/marketplace/[id]` | Confirm the price and the balance left. |  | Dialog |
+| `MKT-03` | [My listings](./screens/avatars/MKT-03-my-listings.webp) | `/marketplace/my-listings` | Avatars you sell and their review status. | Sell an avatar |  |
+| `MKT-04` | [Create a listing](./screens/avatars/MKT-04-new-listing.webp) | `/marketplace/my-listings/new` | Describe an avatar, declare the rights and set a price. | Save draft |  |
+| `MKT-05` | [Your listing](./screens/avatars/MKT-05-my-listing.webp) | `/marketplace/my-listings/[id]` | Edit a draft or manage a live listing. |  |  |
+
+## Recruiter workspace
+
+**Who:** Recruiter. Medium density. Page explanations sit behind the (i) beside the title.
+
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `REC-01` | [Dashboard](./screens/recruiter/REC-01-dashboard.webp) | `/recruiter/dashboard` | What needs attention, activity and the hiring pipeline. |  | [mobile](./screens/mobile/REC-01-dashboard.webp), [dark](./screens/dark/REC-01-dashboard.webp) |
+| `REC-02` | [Postings](./screens/recruiter/REC-02-postings.webp) | `/recruiter/job-postings` | Every posting with its state and next action. | Create job posting | [mobile](./screens/mobile/REC-02-postings.webp) |
+| `REC-03` | [New job posting](./screens/recruiter/REC-03-posting-new.webp) | `/recruiter/job-postings/new` | Job description, requirements, details and interviewer. | Save and set up questions |  |
+| `REC-04` | [Posting, live](./screens/recruiter/REC-04-posting-live.webp) | `/recruiter/job-postings/[id]` | Slots, applications and the posting's content. | Review awaiting CVs | [mobile](./screens/mobile/REC-04-posting-live.webp), [dark](./screens/dark/REC-04-posting-live.webp) |
+| `REC-04-A` | [Posting, needs funding](./screens/recruiter/REC-04-A-posting-fund-slots.webp) | `/recruiter/job-postings/[id]` | Buy interview slots to publish an approved posting. |  | State |
+| `REC-04-B` | [Posting, needs revision](./screens/recruiter/REC-04-B-posting-needs-revision.webp) | `/recruiter/job-postings/[id]` | Read the reviewer's reason, fix and resubmit. |  | State |
+| `REC-05` | [Posting questions](./screens/recruiter/REC-05-posting-questions.webp) | `/recruiter/job-postings/[id]/questions` | The posting's interview questions and how each is scored. |  |  |
+| `REC-06` | [Posting evaluation](./screens/recruiter/REC-06-posting-evaluation.webp) | `/recruiter/job-postings/[id]/evaluation` | Weights of the scoring metrics. |  |  |
+| `REC-07` | [CV inbox](./screens/recruiter/REC-07-cv-inbox.webp) | `/recruiter/applications` | Read CVs and approve or reject them beside the list. |  | [mobile](./screens/mobile/REC-07-cv-inbox.webp) |
+| `REC-08` | [Application](./screens/recruiter/REC-08-application.webp) | `/recruiter/job-postings/[id]/applications/[id]` | One candidate's CV, dates and status. |  |  |
+| `REC-09` | [Interview results](./screens/recruiter/REC-09-interview-results.webp) | `/recruiter/interview-results` | Candidates who finished the interview. |  |  |
+| `REC-10` | [Interview result](./screens/recruiter/REC-10-interview-result.webp) | `/recruiter/interview-results/[posting]/[application]` | Score, metrics and grading per question. |  | [mobile](./screens/mobile/REC-10-interview-result.webp), [dark](./screens/dark/REC-10-interview-result.webp) |
+| `REC-10-A` | [Interview result, decision open](./screens/recruiter/REC-10-A-final-decision.webp) | `/recruiter/interview-results/[posting]/[application]` | The final approve or reject. | Approve application | State |
+| `REC-11` | [Question bank](./screens/recruiter/REC-11-question-bank.webp) | `/recruiter/question-bank` | Reusable questions with search, filters and saved views. | New question |  |
+| `REC-12` | [New question](./screens/recruiter/REC-12-question-new.webp) | `/recruiter/question-bank/new` | Write a question, its answer and its labels. | Save as draft |  |
+| `REC-13` | [Question](./screens/recruiter/REC-13-question.webp) | `/recruiter/question-bank/[key]` | Edit in place; details stay in the side rail. |  |  |
+| `REC-14` | [Question bank settings](./screens/recruiter/REC-14-question-bank-settings.webp) | `/recruiter/question-bank/settings` | Topics, labels, fields, values and defaults. |  |  |
+| `REC-15` | [Scoring rubrics](./screens/recruiter/REC-15-scoring-rubrics.webp) | `/recruiter/rubrics` | The rubrics that grade answers. | Create rubric |  |
+| `REC-15-A` | [Create a rubric](./screens/recruiter/REC-15-A-rubric-form.webp) | `/recruiter/rubrics` | Criteria, points and metric for each. |  | State |
+| `REC-16` | [Transactions](./screens/recruiter/REC-16-transactions.webp) | `/recruiter/billing` | Coin balance and spending on slots. | Add coins |  |
+
+Design notes:
+
+- **Posting, live** (`REC-04`): Slot figures come first; closing intake is a quiet row below them.
+
+## Administrator workspace
+
+**Who:** Administrator. Highest density. Tables and records first, explanations behind the (i).
+
+| ID | Screen | Route | What it is for | Main action | Also |
+|---|---|---|---|---|---|
+| `ADM-01` | [Admin dashboard](./screens/admin/ADM-01-dashboard.webp) | `/admin/dashboard` | Activity, what needs attention and key metrics. |  | [mobile](./screens/mobile/ADM-01-dashboard.webp), [dark](./screens/dark/ADM-01-dashboard.webp) |
+| `ADM-02` | [Accounts](./screens/admin/ADM-02-accounts.webp) | `/admin/users` | Find an account, configure or lock it. |  | [mobile](./screens/mobile/ADM-02-accounts.webp) |
+| `ADM-03` | [Account](./screens/admin/ADM-03-account.webp) | `/admin/users/[id]` | One account's status, usage, coins and history. |  |  |
+| `ADM-03-A` | [Account configuration](./screens/admin/ADM-03-A-account-configuration.webp) | `/admin/users/[id]` | Per-account prices, limits and feature switches. |  | State |
+| `ADM-04` | [Job posting moderation](./screens/admin/ADM-04-job-posting-moderation.webp) | `/admin/job-postings` | The queue of postings to review. |  |  |
+| `ADM-05` | [Posting review](./screens/admin/ADM-05-posting-review.webp) | `/admin/job-postings/[id]` | Read requirements, criteria and questions, then decide. | Approve | [mobile](./screens/mobile/ADM-05-posting-review.webp) |
+| `ADM-05-A` | [Reject a posting](./screens/admin/ADM-05-A-reject-posting-dialog.webp) | `/admin/job-postings/[id]` | Give the Recruiter a reason they can act on. |  | Dialog |
+| `ADM-06` | [Marketplace review](./screens/admin/ADM-06-marketplace-review.webp) | `/admin/marketplace` | The queue of avatar listings. |  |  |
+| `ADM-07` | [Listing review](./screens/admin/ADM-07-listing-review.webp) | `/admin/marketplace/[id]` | Check rights and content, then decide. | Approve listing |  |
+| `ADM-08` | [Access audit](./screens/admin/ADM-08-access-audit.webp) | `/admin/access-audit` | Who opened which transcript or recording. |  |  |
+| `ADM-09` | [Interview sessions](./screens/admin/ADM-09-interview-sessions.webp) | `/admin/interviews` | Every session with its report and recording state. |  |  |
+| `ADM-10` | [Interview session](./screens/admin/ADM-10-interview-session.webp) | `/admin/interviews/[id]` | Setup and status of one session, without its content. |  |  |
+| `ADM-11` | [Voice profiles](./screens/admin/ADM-11-voice-profiles.webp) | `/admin/voices` | Voices from the provider and where each is used. | Sync from provider |  |
+| `ADM-12` | [Interview behaviour guidelines](./screens/admin/ADM-12-interview-guidelines.webp) | `/admin/interview-guidelines` | Tone, follow-ups and topics to avoid. | Save changes |  |
+| `ADM-13` | [Business settings](./screens/admin/ADM-13-business-settings.webp) | `/admin/business-settings` | Prices, limits and session rules. | Save changes |  |
+| `ADM-14` | [Scoring rubrics](./screens/admin/ADM-14-scoring-rubrics.webp) | `/admin/rubrics` | System templates every Recruiter can use. | Create rubric |  |
+| `ADM-15` | [Question taxonomy](./screens/admin/ADM-15-question-taxonomy.webp) | `/admin/question-taxonomy` | The shared topic tree and the classification frameworks. |  |  |
+| `ADM-16` | [Question bank setup](./screens/admin/ADM-16-question-bank-setup.webp) | `/admin/question-bank` | Labels and fields shared by all Recruiters. |  |  |
+| `ADM-17` | [Plans and limits](./screens/admin/ADM-17-plans-and-limits.webp) | `/admin/entitlements` | System defaults and the limits of each plan. |  |  |
+| `ADM-18` | [Payment transactions](./screens/admin/ADM-18-payment-transactions.webp) | `/admin/billing` | All money and coin movements. | Export CSV |  |
+| `ADM-19` | [Revenue](./screens/admin/ADM-19-revenue.webp) | `/admin/revenue` | Revenue, payers and where the money came from. | Export CSV | [dark](./screens/dark/ADM-19-revenue.webp) |
+| `ADM-20` | [AI costs](./screens/admin/ADM-20-ai-costs.webp) | `/admin/ai-costs` | Spend, forecast and the alert threshold. |  |  |
+| `ADM-20-A` | [AI costs, analysis](./screens/admin/ADM-20-A-ai-costs-analysis.webp) | `/admin/ai-costs` | Spend by feature and model, down to single calls. |  | State |
+
+Design notes:
+
+- **Account configuration** (`ADM-03-A`): An overridden value tints its whole tile yellow; a switched-off feature tints red. Both also say so in words.

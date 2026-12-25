@@ -18,10 +18,10 @@ Token giữ đúng tên biến shadcn mà frontend đang dùng (`background`, `p
 ## Năm nguyên tắc
 
 1. **Pastel làm nền, xanh đậm để bấm.** Mảng lớn dùng `background`, `secondary`, `hero`. Màu đậm `primary` chỉ dành cho nút chính, mục đang chọn và thanh tiến độ. Chữ trắng không bao giờ nằm trên nền pastel.
-2. **Một việc tiếp theo.** Mỗi màn hình có một nút `primary` và tối đa một mảng `hero`. Nếu cả hai cùng có, nút trong mảng `hero` là nút trắng.
+2. **Một việc tiếp theo.** Mỗi màn hình có một nút `primary` và tối đa một mảng `hero`. Nếu đầu trang đã có nút `primary` thì nút trong mảng `hero` là nút trắng.
 3. **Màu phải có nghĩa.** Mỗi chủ đề có một màu `tone-*` cố định trên mọi trang. Trạng thái dùng badge có icon và chữ. Không tô viền thẻ cho vui.
 4. **Điểm của AI đi kèm bằng chứng.** Điểm luôn có "/ 100", phạm vi chấm và câu trả lời làm căn cứ. Điểm thấp không đổi sang màu đỏ.
-5. **Vui ở ngoài, tĩnh trong phòng phỏng vấn.** Phòng phỏng vấn giữ giao diện tối riêng, không dùng nút phím bấm hay ô icon pastel. Người dùng cần nhìn người phỏng vấn, không nhìn giao diện.
+5. **Vui ở ngoài, tĩnh trong phòng phỏng vấn.** Phòng phỏng vấn giữ giao diện tối riêng, không dùng ô icon pastel. Theme sáng dùng nền navy `rolecue-surface-dark` thay cho xám. Người dùng cần nhìn người phỏng vấn, không nhìn giao diện.
 
 ## Giọng văn
 
@@ -90,13 +90,17 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 
 ## Bố cục màn hình
 
-- **Khung chung:** sidebar trắng nổi bên trái, thanh đầu trang có đường dẫn, số coin và ngôn ngữ. Nội dung rộng tối đa 1280px.
+- **Khung chung:** sidebar trắng nổi bên trái, thanh đầu trang có đường dẫn, số coin và ngôn ngữ. Nội dung rộng tối đa 1280px và luôn lấp hết bề ngang khung, để tiêu đề và thẻ thẳng một mép trái.
+- **Đầu trang:** trang mục lớn có IconTile cỡ `xl` mang icon của sidebar và màu chủ đề. Trang chi tiết có link quay lại thay cho ô icon. Sau đó là tiêu đề, trạng thái và ngày, một câu mô tả, nút ở bên phải. Không đặt nhãn nhỏ phía trên tiêu đề, không kẻ đường dưới tiêu đề.
+- **Trang chi tiết:** cột chính và cột phụ 320 đến 336px cho thông tin nhanh, trạng thái và quyết định. Trên điện thoại cột phụ xuống dưới, trừ tin tuyển dụng, vì nút ứng tuyển nằm ở đó.
+- **Trong một thẻ:** con số nằm trên ô nền `muted` không viền. Hàng đang chọn dùng nền `accent`. Hàng tiêu đề của bảng dùng nền `muted`.
+- **Thông báo trong trang:** một mảng màu nhạt không viền, có icon và chữ.
 - **Dashboard ứng viên:** tiêu đề và nút "Bắt đầu phỏng vấn luyện tập", thẻ Tiến bộ luyện tập với `score`, mảng `hero` Bước tiếp theo, rồi các thẻ hoạt động, cần cải thiện, hồ sơ vị trí, đơn ứng tuyển.
 - **Dashboard nhà tuyển dụng và quản trị:** một hàng StatCard, biểu đồ hoạt động, thẻ Cần chú ý ở cột phải.
 - **Danh sách:** số lượng và bộ lọc phía trên, DataTable, phân trang phía dưới.
 - **Báo cáo:** ScoreCard ở đầu, sau đó từng câu hỏi với câu trả lời, nhận xét và cách chấm.
 
-Thiết kế từng màn hình nằm ở [`screens/`](../screens/).
+Ảnh của mọi màn hình nằm ở [`screens/index.html`](../screens/index.html), danh sách ở [`SCREEN-INVENTORY.md`](../SCREEN-INVENTORY.md).
 
 ## Component
 
