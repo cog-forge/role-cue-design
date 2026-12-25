@@ -18,13 +18,14 @@ When sources conflict, use the following order:
 
 ### Visual authority
 
-[`design-system/`](./design-system/) is the single visual authority for RoleCue. It defines colour, type, spacing, radius, shadow, components, voice, and logo use, and its token names are the shadcn variable names used by the frontend.
+[`design-system/`](./design-system/) is the single visual authority for RoleCue. It defines colour, type, spacing, radius, shadow, components, voice, the mascot, and logo use, and its token names are the shadcn variable names used by the frontend.
 
 | Need | Source |
 |---|---|
 | Principles, voice, colour meaning, layout | [`design-system/README.md`](./design-system/README.md) |
 | Exact values for the `light`, `dark`, and `public` themes | [`design-system/tokens.json`](./design-system/tokens.json), compiled to [`tokens.css`](./design-system/tokens.css) |
 | Components, their states, and the code file each one mirrors | [`design-system/components/`](./design-system/components/), rendered by [`design-system/index.html`](./design-system/index.html) |
+| Mascot | [`design-system/mascot.md`](./design-system/mascot.md), [`design-system/assets/cue/`](./design-system/assets/cue/) |
 | Logo | [`design-system/logo.md`](./design-system/logo.md), [`brand/rolecue-cue.png`](./brand/rolecue-cue.png) |
 
 ### Provenance and historical references
@@ -63,25 +64,27 @@ RoleCue is an AI-supported technical interview practice platform with a moderate
 
 ## 3. Brand identity and visual thesis
 
-> Pastel blue is the ground. Deeper blue is for pressing. Navy ink is for reading.
+> Pastel blue is the frame. White is the page. Deeper blue is for pressing. Navy ink is for reading.
 
-RoleCue is calm and friendly, like someone who sits down to rehearse with you before the real interview.
+RoleCue is calm and friendly, like someone who sits down to rehearse with you before the real interview. That someone is **Cue**, a small whale.
 
-- **Ground:** a pale sky page (`background`) with white cards that float on a blue-tinted shadow. Grey outlines no longer carry the layout.
+- **Frame and page:** the sidebar is one pastel panel (`sidebar`). The page beside it is white (`background`), and cards sit on it with a thin blue-grey line and a soft blue shadow.
+- **Current page:** its sidebar row is cut out of the panel in the colour of the page, with rounded inner corners, so the panel opens onto what you are reading.
+- **Cue:** the mascot greets, waits, cheers, and looks over the edge of toasts. Its spout is its voice and turns into the speech bubble of the logo.
 - **Action:** one primary button per screen, in `primary`, shaped as a pill with a solid lower edge that shortens when pressed.
 - **Hero surface:** at most one large pastel area per screen (`hero`), for the next step or the overall score. It carries the landing's pastel into the app.
 - **Meaning:** each subject has one pastel (`tone-*`) on every screen. Status uses a badge with an icon and words.
 - **Type:** Baloo 2 for headings and large figures, Albert Sans for everything else.
 
-Unchanged by this direction: the landing and public pages, the workspace sidebar, and the logo. The interview room stays a dark stage; in the light theme its dark is navy (`rolecue-surface-dark`) instead of grey.
+Unchanged by this direction: the landing, pricing and legal pages, the logo, and the structure of the workspace sidebar (its items, order, groups, search, and account menu). The interview room stays a dark stage; in the light theme its dark is navy (`rolecue-surface-dark`) instead of grey.
 
-Avoid: blue-purple AI gradients, neon glow, glass effects, coloured bars on cards, colours picked without a meaning, white text on a pastel ground, and floating cards nested inside floating cards. Do not recolour third-party provider brands.
+Avoid: blue-purple AI gradients, neon glow, glass effects, coloured bars on cards, colours picked without a meaning, white text on a pastel ground, floating cards nested inside floating cards, and more than one Cue on a screen. Do not recolour third-party provider brands.
 
 ## 4. Core product shells
 
 1. **Public pages:** landing, pricing, privacy, terms. They keep the `public` theme.
-2. **Sign-in and onboarding:** one form beside one picture.
-3. **Workspace:** the same frame for Candidate, Recruiter, and Administrator. A white sidebar floats on the left; the top bar holds the path, the coin balance, and the language.
+2. **Sign-in and onboarding:** one form beside one pastel panel with Cue and a line for the step.
+3. **Workspace:** the same frame for Candidate, Recruiter, and Administrator. A pastel sidebar floats on the left; the top bar holds the path, the coin balance, and the language.
 4. **Interview room:** full screen, dark, without the workspace frame.
 
 ### Page anatomy
@@ -95,6 +98,14 @@ Every workspace page is built from the same parts, in this order:
 Inside a card, a figure sits on a quiet tile (`muted` ground, no outline). A selected row is tinted with `accent`. A table's header row is tinted with `muted`.
 
 On a phone the side rail moves under the main column, except on a job posting, where the facts and the apply button come first.
+
+### Where Cue appears
+
+[`design-system/mascot.md`](./design-system/mascot.md) has the ten moods and the rules. In short:
+
+- **Yes:** sign-in, onboarding, the next-step card, a page that is empty, the microphone check, the wait for a report, a complete score that beats the earlier ones, an accepted application, the 404 page, and every toast.
+- **No:** the interview room, the public pages, a score that did not rise, a rejected application, a failed load inside a page, and the tables and forms of Recruiters and Administrators.
+- One Cue per screen, always beside a sentence that says the same thing without it.
 
 ## 5. Density and runtime principles
 

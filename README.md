@@ -7,9 +7,11 @@ The design of RoleCue: the design system, the product and UX contract, and a pic
 1. [`screens/index.html`](./screens/index.html) shows every screen. Open it in a browser.
 2. [`SCREEN-INVENTORY.md`](./SCREEN-INVENTORY.md) is the same list with routes, purpose, and design notes.
 3. [`DESIGN.md`](./DESIGN.md) is the design contract: product boundaries, brand, page anatomy, density, and accessibility.
-4. [`design-system/`](./design-system/) is the pastel blue design system: tokens, components, voice, and logo rules. Open `design-system/index.html` in a browser.
+4. [`design-system/`](./design-system/) is the pastel blue design system: tokens, components, voice, logo rules, and [Cue the mascot](./design-system/mascot.md). Open `design-system/index.html` in a browser.
 5. [`flows/NOTES.md`](./flows/NOTES.md) describes how the screens connect.
 6. [`brand/`](./brand/) holds the logo files. `rolecue-cue.png` is the logo in use; the Split Halo vectors are historical.
+
+7. [`handoff/`](./handoff/) is for whoever brings this design into the app: the code behind the pictures and the order to work in.
 
 ## Changing things
 

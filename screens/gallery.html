@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Màn hình RoleCue</title>
-<meta name="claude:search" content="Thư viện ảnh mọi màn hình của RoleCue sau khi design lại theo màu xanh pastel. Lọc theo nhóm, tìm theo tên hoặc mã, bấm một ảnh để xem lớn, chuyển qua lại bằng phím mũi tên và đổi giữa máy tính, điện thoại, chế độ tối. Screen inventory, UI gallery.">
+<meta name="claude:search" content="Thư viện ảnh mọi màn hình của RoleCue sau khi design lại: sidebar xanh pastel, trang trắng và mascot cá voi Cue. Lọc theo nhóm, tìm theo tên hoặc mã, bấm một ảnh để xem lớn, chuyển qua lại bằng phím mũi tên và đổi giữa máy tính, điện thoại, chế độ tối. Screen inventory, UI gallery.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Baloo+2:wght@700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f3f9ff,#191a1c);--card:light-dark(#fff,#232529);--ink:light-dark(#182846,#f2f3f5);--dim:light-dark(#4d6080,#b9bec6);--hero:light-dark(#c8e4fd,#12324a);--soft:light-dark(#e3f1fe,#2c2f34);--line:light-dark(#d5e4f3,#3a3e45);--blue:light-dark(#3671c5,#8ab4f8);--deep:#2256ad;--on:light-dark(#fff,#10203d);--lift:light-dark(0 1px 2px rgb(34 86 173/.06),0 0 0 1px #3a3e45),light-dark(0 12px 26px -14px rgb(34 86 173/.3),0 0 0 0 #0000);--float:0 1px 2px rgb(34 86 173/.06),0 12px 26px -14px rgb(34 86 173/.3)}
+:root{color-scheme:light dark;--bg:light-dark(#fdfeff,#191a1c);--card:light-dark(#fff,#232529);--ink:light-dark(#182846,#f2f3f5);--dim:light-dark(#4d6080,#b9bec6);--hero:light-dark(#c8e4fd,#12324a);--soft:light-dark(#e3f1fe,#2c2f34);--line:light-dark(#d5e4f3,#3a3e45);--blue:light-dark(#3671c5,#8ab4f8);--deep:#2256ad;--on:light-dark(#fff,#10203d);--lift:light-dark(0 1px 2px rgb(34 86 173/.06),0 0 0 1px #3a3e45),light-dark(0 12px 26px -14px rgb(34 86 173/.3),0 0 0 0 #0000);--float:0 0 0 1px var(--line),0 1px 2px rgb(34 86 173/.06),0 12px 26px -14px rgb(34 86 173/.3)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -23,8 +23,11 @@ button,input{font:inherit;color:inherit}
 button{cursor:pointer}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .wrap{max-width:1400px;margin:0 auto;padding-inline:max(16px,3vw)}
-header{padding-block:clamp(28px,4vw,52px) 20px}
-header p{max-width:62ch;margin-top:8px;color:var(--dim)}
+header{padding-top:16px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) clamp(120px,20vw,220px);align-items:end;gap:16px;padding:clamp(20px,3vw,36px) clamp(20px,4vw,56px) 0;border-radius:28px;background:var(--hero)}
+.top>div{padding-bottom:clamp(24px,3.4vw,44px)}
+.cue{display:block;width:100%;overflow:visible}
+header p{max-width:62ch;margin-top:8px;color:light-dark(#3d4f6d,#c6d6e6)}
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
 .bar .wrap{display:grid;gap:10px}
 .tools{display:flex;flex-wrap:wrap;gap:10px}
@@ -49,7 +52,8 @@ section>p{color:var(--dim);margin-top:2px}
 .shot div{padding:14px 18px 18px}
 .shot p{font-size:15px;line-height:1.45;color:var(--dim)}
 .shot small{display:block;margin-top:8px;font-size:14px;font-weight:600;color:var(--blue)}
-#none{padding-block:80px;text-align:center;color:var(--dim)}
+#none{padding-block:56px;text-align:center;color:var(--dim)}
+#none .cue{width:150px;margin:0 auto 12px}
 footer{padding-block:64px 40px;color:var(--dim);font-size:15px}
 footer p{max-width:70ch}
 dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
@@ -74,10 +78,13 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <h1>Màn hình RoleCue</h1>
-  <p id="sum"></p>
-</header>
+<header class="wrap"><div class="top">
+  <div>
+    <h1>Màn hình RoleCue</h1>
+    <p id="sum"></p>
+  </div>
+  <svg class="cue" aria-hidden="true" viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-hello"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><g fill="#fff"><circle cx="110" cy="44" r="7"/><circle cx="133" cy="44" r="7"/><circle cx="156" cy="44" r="7"/></g></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-62 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-hello)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="107" cy="151" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="163" cy="151" r="3.6" fill="#fff"/></g><path d="M120 182Q132 194 144 182" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+</div></header>
 <div class="bar">
   <div class="wrap">
     <div class="tools">
@@ -92,7 +99,7 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
   </div>
 </div>
 <main class="wrap" id="main"></main>
-<p class="wrap" id="none" hidden>Không có màn nào khớp. Thử từ khác hoặc đổi kiểu xem.</p>
+<div class="wrap" id="none" hidden><svg class="cue" aria-hidden="true" viewBox="0 0 264 256" xmlns="http://www.w3.org/2000/svg"><clipPath id="cue-think"><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z"/></clipPath><g><g><path d="M198 134Q218 122 218 98 194 94 190 72 216 66 226 84 234 64 260 68 258 92 238 98 240 128 218 148Z" fill="#5d9fe6" stroke="#182846" stroke-width="9" stroke-linejoin="round"/></g><g transform="translate(-14 0)"><path d="M121 72 134 94 145 70Z" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><rect x="84" y="14" width="98" height="60" rx="28" fill="#3671c5" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M125 68 134 88 143 68Z" fill="#3671c5"/><g fill="#fff"><circle cx="110" cy="44" r="7"/><circle cx="133" cy="44" r="7"/><circle cx="156" cy="44" r="7"/></g></g><ellipse cx="26" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(-26 40 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="238" cy="178" rx="25" ry="15" fill="#5d9fe6" transform="rotate(26 224 176)" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="#a8d2fb"/><g clip-path="url(#cue-think)"><ellipse cx="132" cy="250" rx="92" ry="48" fill="#eef7ff"/><path d="M96 214v26M120 208v32M144 208v32M168 214v26" stroke="#c3def8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M38 166C38 112 78 92 132 92s94 20 94 74c0 50-38 72-94 72s-94-22-94-72Z" fill="none" stroke="#182846" stroke-width="9" stroke-linejoin="round"/><ellipse cx="74" cy="180" rx="13" ry="8" fill="#f6a6bd"/><ellipse cx="190" cy="180" rx="13" ry="8" fill="#f6a6bd"/><g><ellipse cx="104" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="108" cy="149" r="3.6" fill="#fff"/></g><g><ellipse cx="160" cy="156" rx="9" ry="12" fill="#182846"/><circle cx="164" cy="149" r="3.6" fill="#fff"/></g><path d="M120 188Q128 180 134 186T145 183" stroke="#182846" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg><p>Không có màn nào khớp. Thử từ khác hoặc đổi kiểu xem.</p></div>
 <footer class="wrap"><p>Ảnh chụp từ app đang chạy với dữ liệu mẫu. Mọi avatar dùng chung một mẫu 3D tạm. Trang rất dài được cắt ở phần cuối. Phòng phỏng vấn chạy bằng kịch bản thử, còn CV được vẽ thay cho khung xem PDF của trình duyệt.</p></footer>
 
 <dialog id="dlg" aria-labelledby="dt">
