@@ -1,12 +1,12 @@
-<!-- @dsCard group="Khung" height=300 subtitle="Mục đang mở khoét liền sang trang" -->
+<!-- @dsCard group="Khung" height=380 subtitle="Tên trang đậm, tên nhóm lùi lại, màu dồn vào mục đang mở" -->
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><style>
 body { margin: 0; padding: 24px; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
-.frame { display: flex; gap: 0; } .page { flex: 1; padding: 12px 32px; } .page h3 { margin: 0 0 6px; font: 800 28px/1.25 var(--font-heading); } .page p { margin: 0; color: var(--muted-foreground); font-size: 14px; line-height: 20px; }
+.frame { display: flex; gap: 24px; } .page { flex: 1; padding: 12px 32px; } .page h3 { margin: 0 0 6px; font: 800 28px/1.25 var(--font-heading); } .page p { margin: 0; color: var(--muted-foreground); font-size: 14px; line-height: 20px; }
 </style></head><body><div id="root"></div>
 <script>
 var h = React.createElement, RC = window.RoleCue;
 ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'frame' }, h(RC.SidebarNav, { label: 'Ứng viên', defaultValue: 'jobs', items: [
-  { value: 'home', label: 'Bảng điều khiển', icon: 'gauge' }, { value: 'practice', label: 'Luyện phỏng vấn', icon: 'mic' }, { value: 'jobs', label: 'Việc làm', icon: 'briefcase' }, { value: 'history', label: 'Lịch sử', icon: 'history' }, { value: 'coins', label: 'Giao dịch', icon: 'coins' }] }),
-  h('div', { className: 'page' }, h('h3', null, 'Trang bạn đang xem'), h('p', null, 'Bấm vào các mục bên trái để xem phần khoét.'))));
+  { value: 'home', label: 'Bảng điều khiển', icon: 'gauge' }, { value: 'practice', label: 'Phỏng vấn', icon: 'mic', group: 'Luyện phỏng vấn' }, { value: 'history', label: 'Lịch sử', icon: 'history', group: 'Luyện phỏng vấn' }, { value: 'jobs', label: 'Bảng việc làm', icon: 'briefcase', group: 'Việc làm' }, { value: 'coins', label: 'Giao dịch', icon: 'coins' }] }),
+  h('div', { className: 'page' }, h('h3', null, 'Trang bạn đang xem'), h('p', null, 'Bấm vào các mục bên trái để đổi trang.'))));
 </script></body></html>

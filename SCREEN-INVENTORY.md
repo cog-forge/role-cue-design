@@ -1,6 +1,6 @@
 # RoleCue screens
 
-Every screen of the current app in the pastel blue design, with the pastel sidebar and Cue the whale: **75 pages** and **25 dialogs and states**. Open [`screens/index.html`](./screens/index.html) in a browser to look through them, or follow the links below.
+Every screen of the current app in the pastel blue design, with Cue the whale: **75 pages** and **25 dialogs and states**. Open [`screens/index.html`](./screens/index.html) in a browser to look through them, or follow the links below.
 
 This file is generated from [`screens/screens.json`](./screens/screens.json). Edit that file, then run `node screens/build.mjs`.
 
@@ -109,9 +109,9 @@ Design notes:
 - **Interview practice roadmap** (`CAN-07`): Progress as one large figure in the hero; the selected topic keeps its detail in the side rail.
 - **Setup 3: check and start** (`CAN-10`): Cue wears its headphones beside the microphone check.
 - **Interview room** (`CAN-11`): Unchanged. The room keeps its current look and is being redesigned on its own.
-- **Interview report** (`CAN-12`): Cue celebrates a complete score that beats the earlier sessions. Otherwise it stays away.
+- **Interview report** (`CAN-12`): The score, the feedback and the next topic to practise come first. Cue celebrates a complete score that beats the earlier sessions.
 - **Interview report, being graded** (`CAN-12-B`): Cue takes notes.
-- **Job board** (`CAN-14`): The selected row is tinted; it no longer has a bar on its edge.
+- **Job board** (`CAN-14`): The number of results sits beside the filters and the sort order on the far side. Results follow the typing.
 - **Job posting** (`CAN-15`): Facts and the apply button stay in view in the side rail.
 - **Application, ready to interview** (`CAN-17`): Cue brings good news only. A rejection is shown without it.
 - **Transactions** (`CAN-18`): The balance is the hero.

@@ -16,7 +16,7 @@ export interface DataTableProps { label: string; columns: { id: string; header: 
 export type CueMood = 'hello' | 'happy' | 'cheer' | 'proud' | 'think' | 'wow' | 'sad' | 'sleep' | 'listen' | 'note';
 export interface CueProps { mood?: CueMood; /** Width in px, 144 if left out. */ size?: number; /** Only when no text beside it says the same. */ label?: string; className?: string }
 export interface ToastProps { kind?: 'success' | 'error' | 'info' | 'warning'; title: string; description: string; mood?: CueMood }
-export interface SidebarNavProps { label: string; items: { value: string; label: string; icon: IconProp; href?: string }[]; value?: string; defaultValue?: string; onChange?: (value: string) => void }
+export interface SidebarNavProps { label: string; items: { value: string; label: string; icon: IconProp; group?: string; href?: string }[]; value?: string; defaultValue?: string; onChange?: (value: string) => void }
 export interface EmptyStateProps { title: string; description?: string; /** Cue, for a whole page. */ cue?: CueMood; /** An icon instead of Cue, inside a card. */ icon?: IconProp; action?: Action }
 export declare function Button(props: ButtonProps): JSX.Element;
 export declare function HeroCard(props: HeroCardProps): JSX.Element;

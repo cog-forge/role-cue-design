@@ -119,10 +119,11 @@
       h('p', null, p.description), h('span', { className: 'rc-toast__time', 'aria-hidden': true }, h('i', { style: { animationDuration: (p.duration || 5) + 's' } })));
   }
   function SidebarNav(p) {
-    var st = R().useState(p.defaultValue || p.items[0].value), v = p.value !== undefined ? p.value : st[0];
+    var st = R().useState(p.defaultValue || p.items[0].value), v = p.value !== undefined ? p.value : st[0], group;
     return h('nav', { className: 'rc-side', 'aria-label': p.label }, h('ul', null, p.items.map(function (t) {
-      return h('li', { key: t.value }, h('a', { href: t.href || '#', 'aria-current': t.value === v ? 'page' : undefined, onClick: function (e) { if (!t.href) e.preventDefault(); st[1](t.value); if (p.onChange) p.onChange(t.value); } },
-        t.value === v && h('span', { className: 'rc-side__notch', 'aria-hidden': true }), h('i', null, icon(t.icon)), h('span', null, t.label)));
+      var head = t.group && t.group !== group ? h('h4', null, t.group) : null; group = t.group;
+      return h('li', { key: t.value }, head, h('a', { href: t.href || '#', 'aria-current': t.value === v ? 'page' : undefined, onClick: function (e) { if (!t.href) e.preventDefault(); st[1](t.value); if (p.onChange) p.onChange(t.value); } },
+        h('i', null, icon(t.icon)), h('span', null, t.label)));
     })));
   }
   function EmptyState(p) {

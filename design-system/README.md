@@ -11,13 +11,13 @@ Token giữ đúng tên biến shadcn mà frontend đang dùng (`background`, `p
 ## Phần giữ nguyên
 
 - **Landing và các trang công khai** (`/`, `/pricing`, `/terms`, `/privacy`) giữ nguyên bảng màu và font. Các trang này gắn `data-rolecue-theme="light"`, và bảng màu của chúng là theme `public` ở đây.
-- **Sidebar** giữ nguyên bố cục, thứ tự mục và font. Màu thì đã đổi sang pastel từ bản 2.
+- **Sidebar** giữ nguyên thứ tự mục, nhóm và font. Từ bản 3, nền nhạt hẳn đi và thứ bậc chữ được đổi lại.
 - **Logo và icon ứng dụng** giữ nguyên. Xem mục **Logo**.
 - **Thư viện:** shadcn/ui trên Radix, Tailwind v4, Lucide, Motion, Recharts, TanStack Query.
 
 ## Năm nguyên tắc
 
-1. **Khung pastel, trang trắng, xanh đậm để bấm.** Sidebar là mảng pastel lớn nhất, trang bên cạnh màu trắng để nội dung sáng nhất. Trong trang, mảng pastel chỉ có `hero` và các ô `muted`. Màu đậm `primary` chỉ dành cho nút chính, mục đang chọn và thanh tiến độ. Chữ trắng không bao giờ nằm trên nền pastel.
+1. **Khung nhạt, trang trắng, xanh đậm để bấm.** Sidebar chỉ hơi xanh để nội dung sáng nhất. Mảng pastel dành cho mục đang mở, `hero` và các ô `muted`. Màu đậm `primary` chỉ dành cho nút chính, mục đang chọn và thanh tiến độ. Chữ trắng không bao giờ nằm trên nền pastel.
 2. **Một việc tiếp theo.** Mỗi màn hình có một nút `primary` và tối đa một mảng `hero`. Nếu đầu trang đã có nút `primary` thì nút trong mảng `hero` là nút trắng.
 3. **Màu phải có nghĩa.** Mỗi chủ đề có một màu `tone-*` cố định trên mọi trang. Trạng thái dùng badge có icon và chữ. Không tô viền thẻ cho vui.
 4. **Điểm của AI đi kèm bằng chứng.** Điểm luôn có "/ 100", phạm vi chấm và câu trả lời làm căn cứ. Điểm thấp không đổi sang màu đỏ.
@@ -44,7 +44,7 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 ## Màu
 
 - **Nền và mực:** `background` gần như trắng, chỉ ngả xanh một chút. Thẻ `card` tách ra bằng một đường viền mảnh và bóng ánh xanh. Chữ dùng `foreground` (14.5:1), chữ phụ dùng `muted-foreground` (6.6:1).
-- **Sidebar:** `sidebar` là mảng pastel. Nhóm đang mở nằm trên lớp trắng mờ `sidebar-accent`. Mục đang mở được khoét bằng màu `background`, chữ `brand-primary-ink`, icon trong ô tròn `sidebar-primary`. Chữ phụ trong sidebar là `#445a7e` (5.8:1).
+- **Sidebar:** `sidebar` là nền hơi xanh. Tên trang màu `sidebar-foreground` (11.71:1). Tên nhóm nhỏ và nhạt hơn (5.48:1), không có khung và không có icon. Mục đang mở nằm trên viên `sidebar-current`, chữ và icon màu `brand-primary-ink`.
 - **Xanh RoleCue:** `primary` cho nút chính, chữ trắng đạt 4.9:1. `brand-deep` là cạnh dưới của nút và màu khi rê chuột. Khi xanh làm chữ hoặc link, dùng `brand-primary-ink`.
 - **Mảng hero:** `hero` nối tiếp mảng xanh pastel của landing vào trong app. Chữ dùng `hero-foreground`, chữ phụ dùng `hero-muted`.
 - **Màu theo chủ đề:** mỗi `tone-*` có một nền `-soft`. Dùng qua IconTile.
@@ -62,7 +62,7 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 
 - **Trạng thái:** tốt là `rolecue-status-on-ink` trên `rolecue-status-on-bg`. Lỗi và xoá là `destructive`.
 - **Biểu đồ:** `chart-1` là kỳ hiện tại, đường nét đứt `muted-foreground` là kỳ trước. Từ hai chuỗi trở lên luôn có chú giải.
-- **Theme:** `light` là bản mới. `dark` giữ nền xám đậm cũ, sidebar xanh navy, thêm bảng màu chủ đề và nút phím bấm. `public` là bảng màu gốc cho landing.
+- **Theme:** `light` là bản mới. `dark` giữ nền xám đậm cũ, sidebar xám xanh, thêm bảng màu chủ đề và nút phím bấm. `public` là bảng màu gốc cho landing.
 
 ## Chữ
 
@@ -93,7 +93,7 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 
 ## Bố cục màn hình
 
-- **Khung chung:** sidebar pastel nổi bên trái, mục đang mở khoét liền sang trang trắng, thanh đầu trang có đường dẫn, số coin và ngôn ngữ. Nội dung rộng tối đa 1280px và luôn lấp hết bề ngang khung, để tiêu đề và thẻ thẳng một mép trái.
+- **Khung chung:** sidebar nhạt nổi bên trái, mục đang mở là một viên pastel, thanh đầu trang có đường dẫn, số coin và ngôn ngữ. Nội dung rộng tối đa 1280px và luôn lấp hết bề ngang khung, để tiêu đề và thẻ thẳng một mép trái.
 - **Đầu trang:** trang mục lớn có IconTile cỡ `xl` mang icon của sidebar và màu chủ đề. Trang chi tiết có link quay lại thay cho ô icon. Sau đó là tiêu đề, trạng thái và ngày, một câu mô tả, nút ở bên phải. Không đặt nhãn nhỏ phía trên tiêu đề, không kẻ đường dưới tiêu đề.
 - **Trang chi tiết:** cột chính và cột phụ 320 đến 336px cho thông tin nhanh, trạng thái và quyết định. Trên điện thoại cột phụ xuống dưới, trừ tin tuyển dụng, vì nút ứng tuyển nằm ở đó.
 - **Trong một thẻ:** con số nằm trên ô nền `muted` không viền. Hàng đang chọn dùng nền `accent`. Hàng tiêu đề của bảng dùng nền `muted`.

@@ -68,8 +68,8 @@ RoleCue is an AI-supported technical interview practice platform with a moderate
 
 RoleCue is calm and friendly, like someone who sits down to rehearse with you before the real interview. That someone is **Cue**, a small whale.
 
-- **Frame and page:** the sidebar is one pastel panel (`sidebar`). The page beside it is white (`background`), and cards sit on it with a thin blue-grey line and a soft blue shadow.
-- **Current page:** its sidebar row is cut out of the panel in the colour of the page, with rounded inner corners, so the panel opens onto what you are reading.
+- **Frame and page:** the sidebar is a pale mist (`sidebar`). The page beside it is white (`background`), and cards sit on it with a thin blue-grey line and a soft blue shadow.
+- **Current page:** the one pastel pill in the sidebar. Page names are ink; group names are small and muted, because they only fold their pages.
 - **Cue:** the mascot greets, waits, cheers, and looks over the edge of toasts. Its spout is its voice and turns into the speech bubble of the logo.
 - **Action:** one primary button per screen, in `primary`, shaped as a pill with a solid lower edge that shortens when pressed.
 - **Hero surface:** at most one large pastel area per screen (`hero`), for the next step or the overall score. It carries the landing's pastel into the app.
@@ -84,7 +84,7 @@ Avoid: blue-purple AI gradients, neon glow, glass effects, coloured bars on card
 
 1. **Public pages:** landing, pricing, privacy, terms. They keep the `public` theme.
 2. **Sign-in and onboarding:** one form beside one pastel panel with Cue and a line for the step.
-3. **Workspace:** the same frame for Candidate, Recruiter, and Administrator. A pastel sidebar floats on the left; the top bar holds the path, the coin balance, and the language.
+3. **Workspace:** the same frame for Candidate, Recruiter, and Administrator. A pale sidebar floats on the left; the top bar holds the path, the coin balance, and the language.
 4. **Interview room:** full screen, dark, without the workspace frame.
 
 ### Page anatomy

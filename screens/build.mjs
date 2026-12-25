@@ -40,7 +40,7 @@ const cell = (text) => (text ?? "").replaceAll("|", "\\|");
 
 let md = `# RoleCue screens
 
-Every screen of the current app in the pastel blue design, with the pastel sidebar and Cue the whale: **${pages} pages** and **${screens.length - pages} dialogs and states**. Open [\`screens/index.html\`](./screens/index.html) in a browser to look through them, or follow the links below.
+Every screen of the current app in the pastel blue design, with Cue the whale: **${pages} pages** and **${screens.length - pages} dialogs and states**. Open [\`screens/index.html\`](./screens/index.html) in a browser to look through them, or follow the links below.
 
 This file is generated from [\`screens/screens.json\`](./screens/screens.json). Edit that file, then run \`node screens/build.mjs\`.
 
