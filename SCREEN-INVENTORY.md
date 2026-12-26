@@ -1,18 +1,19 @@
 # RoleCue screens
 
-Every screen of the current app in the pastel blue design: **74 pages** and **20 dialogs and states**. Open [`screens/index.html`](./screens/index.html) in a browser to look through them, or follow the links below.
+Every screen of the current app in the pastel blue design, with Cue the whale: **75 pages** and **25 dialogs and states**. Open [`screens/index.html`](./screens/index.html) in a browser to look through them, or follow the links below.
 
 This file is generated from [`screens/screens.json`](./screens/screens.json). Edit that file, then run `node screens/build.mjs`.
 
 - Desktop pictures are 1440 px wide at 2x. Mobile pictures are 390 px wide. Very long pages are cut at the bottom.
 - The data is the app's demo seed. Every avatar uses one stand-in model.
+- The pictures come from the app's branch `feature/pastel-ui-cue-mascot`, which is not merged yet. [`handoff/`](./handoff/README.md) says where things live in its code.
 - The interview room pictures come from a scripted test session. In the CV pictures the file is drawn in place of the browser's PDF viewer.
 - An ID with a letter at the end (`CAN-12-A`) is a dialog or a state of the page before it.
 - These IDs follow the current app. They do not match the IDs of the September 2026 contract, which is kept in [`archive/2026-09-contract/`](./archive/2026-09-contract/).
 
 ## Public
 
-**Who:** Anyone. Unchanged by the pastel direction: these pages keep the `public` theme. The product pictures inside the landing still show the previous workspace look.
+**Who:** Anyone. The landing, pricing and legal pages keep the `public` theme. The product pictures inside the landing still show the previous workspace look.
 
 | ID | Screen | Route | What it is for | Main action | Also |
 |---|---|---|---|---|---|
@@ -20,10 +21,15 @@ This file is generated from [`screens/screens.json`](./screens/screens.json). Ed
 | `PUB-02` | [Pricing](./screens/public/PUB-02-pricing.webp) | `/pricing` | Explain coins and what each use costs. |  |  |
 | `PUB-03` | [Privacy policy](./screens/public/PUB-03-privacy.webp) | `/privacy` | Legal text. |  |  |
 | `PUB-04` | [Terms of service](./screens/public/PUB-04-terms.webp) | `/terms` | Legal text. |  |  |
+| `PUB-05` | [Page not found](./screens/public/PUB-05-not-found.webp) | any unknown address | Say the page is missing and offer the way on. | Search |  |
+
+Design notes:
+
+- **Page not found** (`PUB-05`): Cue thinks it over.
 
 ## Sign-in and onboarding
 
-**Who:** Anyone. One form on the left, one quiet picture on the right. Labels are sentence case and always visible.
+**Who:** Anyone. One form on the left, Cue on the pastel panel on the right with one line for the step. Labels are sentence case and always visible.
 
 | ID | Screen | Route | What it is for | Main action | Also |
 |---|---|---|---|---|---|
@@ -33,6 +39,10 @@ This file is generated from [`screens/screens.json`](./screens/screens.json). Ed
 | `AUTH-04` | [Set a new password](./screens/auth/AUTH-04-reset-password.webp) | `/reset-password` | Finish the reset from the emailed link. | Update password |  |
 | `AUTH-05` | [Two-factor code](./screens/auth/AUTH-05-two-factor.webp) | `/two-factor` | Second step of sign-in, with a backup-code path. | Verify and sign in |  |
 | `AUTH-06` | [Onboarding](./screens/auth/AUTH-06-onboarding.webp) | after the first sign-in | Choose Candidate or Recruiter, then fill in the profile. | Open my workspace |  |
+
+Design notes:
+
+- **Sign in** (`AUTH-02`): Cue greets you, and shuts its eyes while the password field is in use.
 
 ## Account
 
@@ -44,11 +54,14 @@ This file is generated from [`screens/screens.json`](./screens/screens.json). Ed
 | `ACC-02` | [Account security](./screens/account/ACC-02-security.webp) | `/settings` | Password, two-factor, sign-in methods, sessions, data export and account deletion. |  | [mobile](./screens/mobile/ACC-02-security.webp) |
 | `ACC-02-A` | [Change password](./screens/account/ACC-02-A-change-password-dialog.webp) | `/settings` | Replace a known password. |  | Dialog |
 | `ACC-02-B` | [Enable authenticator](./screens/account/ACC-02-B-enable-authenticator-dialog.webp) | `/settings` | Set up two-factor sign-in. |  | Dialog |
+| `ACC-02-C` | [Toast, done](./screens/account/ACC-02-C-toast-success.webp) | `/settings` | Something worked. Every success message in the app looks like this. |  | State |
+| `ACC-02-D` | [Toast, not done](./screens/account/ACC-02-D-toast-error.webp) | `/settings` | Something did not work, and what to do next. |  | State |
 | `ACC-03` | [Search pages](./screens/account/ACC-03-command-palette.webp) | Ctrl K, any workspace page | Jump to a page by name. |  | Dialog |
 
 Design notes:
 
 - **Account security** (`ACC-02`): A four-cell summary first, then one row per topic. The dangerous action is last and tinted, not outlined in red.
+- **Toast, done** (`ACC-02-C`): Cue looks over the edge. A short title, one friendly line, and a bar that runs out with the time left.
 
 ## Candidate workspace
 
@@ -60,6 +73,7 @@ Design notes:
 | `CAN-01-A` | [Dashboard, first run](./screens/candidate/CAN-01-A-dashboard-first-run.webp) | `/dashboard` | What a new Candidate sees before any practice. |  | State |
 | `CAN-02` | [Interviews](./screens/candidate/CAN-02-interviews.webp) | `/interviews` | Start from a confirmed role, resume, or open a recent report. | New interview | [mobile](./screens/mobile/CAN-02-interviews.webp) |
 | `CAN-03` | [Role Profiles](./screens/candidate/CAN-03-role-profiles.webp) | `/role-profiles` | Private job descriptions the Candidate practises against. | Add Role Profile |  |
+| `CAN-03-A` | [Role Profiles, empty](./screens/candidate/CAN-03-A-role-profiles-empty.webp) | `/role-profiles` | The first visit, before any profile exists. |  | State |
 | `CAN-04` | [Add a Role Profile](./screens/candidate/CAN-04-role-profile-new.webp) | `/role-profiles/new` | Paste a job description or upload its PDF. | Analyze role |  |
 | `CAN-05` | [Review a Role Profile](./screens/candidate/CAN-05-role-profile-review.webp) | `/role-profiles/[id]` | Check the extracted requirements before practising. | Confirm role |  |
 | `CAN-05-A` | [Confirmed Role Profile](./screens/candidate/CAN-05-A-role-profile-confirmed.webp) | `/role-profiles/[id]` | Requirements, practice goal and personal insights. | Continue to interviewer | State, [mobile](./screens/mobile/CAN-05-A-role-profile-confirmed.webp) |
@@ -74,8 +88,10 @@ Design notes:
 | `CAN-11-B` | [Leave the interview](./screens/candidate/CAN-11-B-leave-interview-dialog.webp) | `/interviews/[id]/room` | Confirm before a session ends early. |  | Dialog |
 | `CAN-12` | [Interview report](./screens/candidate/CAN-12-report.webp) | `/reports/[id]` | Score, progress since earlier sessions, metrics and feedback per question. | Export PDF | [mobile](./screens/mobile/CAN-12-report.webp), [dark](./screens/dark/CAN-12-report.webp) |
 | `CAN-12-A` | [Interview report, partial](./screens/candidate/CAN-12-A-report-partial.webp) | `/reports/[id]` | A session that ended before every question was graded. |  | State |
+| `CAN-12-B` | [Interview report, being graded](./screens/candidate/CAN-12-B-report-being-graded.webp) | `/reports/[id]` | The wait between the interview and its report. |  | State |
 | `CAN-13` | [Interview history](./screens/candidate/CAN-13-interview-history.webp) | `/history` | Every past session and its report. |  |  |
 | `CAN-14` | [Job board](./screens/candidate/CAN-14-job-board.webp) | `/jobs` | Search approved postings with the selected one open beside the list. |  | [mobile](./screens/mobile/CAN-14-job-board.webp), [dark](./screens/dark/CAN-14-job-board.webp) |
+| `CAN-14-A` | [Job board, no match](./screens/candidate/CAN-14-A-job-board-no-match.webp) | `/jobs` | A search without a result. |  | State |
 | `CAN-15` | [Job posting](./screens/candidate/CAN-15-job-posting.webp) | `/jobs/[id]` | Read a posting and apply. | Apply with your CV | [mobile](./screens/mobile/CAN-15-job-posting.webp) |
 | `CAN-15-A` | [Apply](./screens/candidate/CAN-15-A-apply-dialog.webp) | `/jobs/[id]` | Attach a CV and send the application. |  | Dialog |
 | `CAN-16` | [My applications](./screens/candidate/CAN-16-my-applications.webp) | `/applications` | Where each application stands and what it needs. |  | [mobile](./screens/mobile/CAN-16-my-applications.webp) |
@@ -86,14 +102,18 @@ Design notes:
 
 Design notes:
 
-- **Dashboard** (`CAN-01`): The hero holds the single most urgent step.
-- **Confirmed Role Profile** (`CAN-05-A`): Requirements sit in two columns inside one card; figures use quiet tiles.
+- **Dashboard** (`CAN-01`): Cue sits in the next-step card: surprised when the invitation runs out within a day, asleep after seven days without practice.
+- **Role Profiles, empty** (`CAN-03-A`): An empty page uses Cue. An empty card inside a page keeps its icon.
+- **Confirmed Role Profile** (`CAN-05-A`): The practice goal is four figures and at most three next steps. Scores and charts are folded below them.
 - **Learning roadmaps** (`CAN-06`): The suggested topic is the hero. It replaces a gradient header and a card with a coloured left bar.
 - **Interview practice roadmap** (`CAN-07`): Progress as one large figure in the hero; the selected topic keeps its detail in the side rail.
-- **Interview room** (`CAN-11`): Still a dark stage without the workspace chrome. In the light theme the dark is navy, not grey.
-- **Job board** (`CAN-14`): The selected row is tinted; it no longer has a bar on its edge.
+- **Setup 3: check and start** (`CAN-10`): Cue wears its headphones beside the microphone check.
+- **Interview room** (`CAN-11`): Unchanged. The room keeps its current look and is being redesigned on its own.
+- **Interview report** (`CAN-12`): The score, the feedback and the next topic to practise come first. Cue celebrates a complete score that beats the earlier sessions.
+- **Interview report, being graded** (`CAN-12-B`): Cue takes notes.
+- **Job board** (`CAN-14`): The number of results sits beside the filters and the sort order on the far side. Results follow the typing.
 - **Job posting** (`CAN-15`): Facts and the apply button stay in view in the side rail.
-- **Application, ready to interview** (`CAN-17`): The status sentence, the four steps and the button are one hero. Dates and the company interviewer sit in the rail.
+- **Application, ready to interview** (`CAN-17`): Cue brings good news only. A rejection is shown without it.
 - **Transactions** (`CAN-18`): The balance is the hero.
 
 ## Avatars and marketplace

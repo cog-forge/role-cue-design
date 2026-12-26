@@ -15,7 +15,7 @@
 
 :root,
 [data-theme="light"] {
-  --background: #f3f9ff;
+  --background: #fdfeff;
   --foreground: #182846;
   --card: #ffffff;
   --card-foreground: #182846;
@@ -50,14 +50,15 @@
   --chart-3: #c97718;
   --chart-4: #8a63c7;
   --chart-5: #d1557a;
-  --sidebar: #ffffff;
-  --sidebar-foreground: #262626;
-  --sidebar-primary: #2b59c3;
+  --sidebar: #f3f8fe;
+  --sidebar-foreground: #24344f;
+  --sidebar-primary: #3671c5;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #f5f4f2;
-  --sidebar-accent-foreground: #262626;
-  --sidebar-border: #d9d9d9;
-  --sidebar-ring: #185cc0;
+  --sidebar-current: #d9ebfe;
+  --sidebar-accent: rgba(34, 86, 173, 0.07);
+  --sidebar-accent-foreground: #182846;
+  --sidebar-border: rgba(34, 86, 173, 0.14);
+  --sidebar-ring: #4a87d6;
   --tone-sky: #06658e;
   --tone-sky-soft: #daf1fe;
   --tone-mint: #176e4a;
@@ -117,13 +118,14 @@
   --chart-3: #f0a955;
   --chart-4: #b494ee;
   --chart-5: #f08aa6;
-  --sidebar: #1a1c20;
+  --sidebar: #1e2229;
   --sidebar-foreground: #f2f3f5;
-  --sidebar-primary: #f2f3f5;
-  --sidebar-primary-foreground: #111214;
-  --sidebar-accent: #24272c;
+  --sidebar-primary: #5b8def;
+  --sidebar-primary-foreground: #0b1b3a;
+  --sidebar-current: rgba(138, 180, 248, 0.16);
+  --sidebar-accent: rgba(255, 255, 255, 0.07);
   --sidebar-accent-foreground: #f2f3f5;
-  --sidebar-border: rgba(255, 255, 255, 0.14);
+  --sidebar-border: rgba(255, 255, 255, 0.12);
   --sidebar-ring: #8ab4f8;
   --tone-sky: #8fd0f5;
   --tone-sky-soft: rgba(143, 208, 245, 0.16);
@@ -188,6 +190,7 @@
   --sidebar-foreground: #262626;
   --sidebar-primary: #2b59c3;
   --sidebar-primary-foreground: #ffffff;
+  --sidebar-current: #f5f4f2;
   --sidebar-accent: #f5f4f2;
   --sidebar-accent-foreground: #262626;
   --sidebar-border: #d9d9d9;

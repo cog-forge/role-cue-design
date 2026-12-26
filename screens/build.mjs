@@ -1,4 +1,5 @@
-// Builds SCREEN-INVENTORY.md and screens/index.html from screens.json and the pictures on disk.
+// Builds SCREEN-INVENTORY.md and screens/index.html (from the gallery.html template) from screens.json and the
+// pictures on disk. thumbs/ holds an 800 px wide crop of each desktop picture.
 // Run: node screens/build.mjs
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -22,7 +23,11 @@ const variants = (dir) =>
 const mobile = variants("mobile");
 const dark = variants("dark");
 
-const missing = screens.filter((s) => !existsSync(join(here, `${s.file}.webp`)));
+const missing = screens.filter(
+  (s) =>
+    !existsSync(join(here, `${s.file}.webp`)) ||
+    !existsSync(join(here, `thumbs/${s.file.split("/")[1]}.webp`)),
+);
 if (missing.length) {
   console.error(`No picture for: ${missing.map((s) => s.id).join(", ")}`);
   process.exitCode = 1;
@@ -35,12 +40,13 @@ const cell = (text) => (text ?? "").replaceAll("|", "\\|");
 
 let md = `# RoleCue screens
 
-Every screen of the current app in the pastel blue design: **${pages} pages** and **${screens.length - pages} dialogs and states**. Open [\`screens/index.html\`](./screens/index.html) in a browser to look through them, or follow the links below.
+Every screen of the current app in the pastel blue design, with Cue the whale: **${pages} pages** and **${screens.length - pages} dialogs and states**. Open [\`screens/index.html\`](./screens/index.html) in a browser to look through them, or follow the links below.
 
 This file is generated from [\`screens/screens.json\`](./screens/screens.json). Edit that file, then run \`node screens/build.mjs\`.
 
 - Desktop pictures are 1440 px wide at 2x. Mobile pictures are 390 px wide. Very long pages are cut at the bottom.
 - The data is the app's demo seed. Every avatar uses one stand-in model.
+- The pictures come from the app's branch \`feature/pastel-ui-cue-mascot\`, which is not merged yet. [\`handoff/\`](./handoff/README.md) says where things live in its code.
 - The interview room pictures come from a scripted test session. In the CV pictures the file is drawn in place of the browser's PDF viewer.
 - An ID with a letter at the end (\`CAN-12-A\`) is a dialog or a state of the page before it.
 - These IDs follow the current app. They do not match the IDs of the September 2026 contract, which is kept in [\`archive/2026-09-contract/\`](./archive/2026-09-contract/).
@@ -48,7 +54,8 @@ This file is generated from [\`screens/screens.json\`](./screens/screens.json). 
 for (const group of groups) {
   const list = screens.filter((s) => s.file.startsWith(`${group.dir}/`));
   md += `\n## ${group.title}\n\n**Who:** ${group.role}. ${group.note}\n\n`;
-  md += "| ID | Screen | Route | What it is for | Main action | Also |\n|---|---|---|---|---|---|\n";
+  md +=
+    "| ID | Screen | Route | What it is for | Main action | Also |\n|---|---|---|---|---|---|\n";
   for (const s of list) {
     const also = [
       s.kind && kindLabel[s.kind],
@@ -65,73 +72,41 @@ for (const group of groups) {
 }
 writeFileSync(join(here, "..", "SCREEN-INVENTORY.md"), md);
 
-const esc = (text) =>
-  String(text ?? "").replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
-const figure = (s) => `
-      <figure id="${s.id}">
-        <a href="./${s.file}.webp"><img src="./${s.file}.webp" alt="${esc(s.name)}" loading="lazy"></a>
-        <figcaption>
-          <h3>${esc(s.name)}</h3>
-          <p>${esc(s.purpose)}</p>
-          <p class="meta"><span>${s.id}</span><span>${esc(s.route)}</span>${mobile.has(s.id) ? `<a href="./${mobile.get(s.id)}">Mobile</a>` : ""}${dark.has(s.id) ? `<a href="./${dark.get(s.id)}">Dark</a>` : ""}</p>
-        </figcaption>
-      </figure>`;
-const html = `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RoleCue screens</title>
-<link rel="stylesheet" href="../design-system/tokens.css">
-<style>
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--background);color:var(--foreground);font:400 16px/1.6 "Albert Sans",system-ui,sans-serif}
-  h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
-  h1{font-size:40px;font-weight:800}
-  h2{font-size:28px;font-weight:700}
-  h3{font-size:18px;font-weight:700}
-  p{margin:0}
-  a{color:var(--brand-deep)}
-  header,main{max-width:1360px;margin:0 auto;padding:48px 32px 0}
-  header p{max-width:68ch;margin-top:8px;color:var(--muted-foreground)}
-  nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-  nav a{padding:10px 18px;border-radius:999px;background:var(--card);box-shadow:var(--card-shadow);color:var(--foreground);font-weight:600;font-size:14px;text-decoration:none}
-  nav a:hover{background:var(--accent)}
-  a:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:8px}
-  section{padding-bottom:64px}
-  section>p{max-width:68ch;margin:6px 0 24px;color:var(--muted-foreground)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:24px}
-  figure{margin:0;overflow:hidden;border-radius:20px;background:var(--card);box-shadow:var(--card-shadow)}
-  figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--muted)}
-  figcaption{padding:16px 20px 20px}
-  figcaption p{font-size:14px;color:var(--muted-foreground)}
-  .meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px}
-  .meta span:first-child{font-weight:600;color:var(--foreground)}
-</style>
-</head>
-<body>
-  <header>
-    <h1>RoleCue screens</h1>
-    <p>${pages} pages and ${screens.length - pages} dialogs and states in the pastel blue design. Select a picture to open it full size.</p>
-    <nav aria-label="Groups">${groups.map((g) => `<a href="#${g.dir}">${esc(g.title)}</a>`).join("")}</nav>
-  </header>
-  <main>${groups
-    .map(
-      (g) => `
-    <section id="${g.dir}">
-      <h2>${esc(g.title)}</h2>
-      <p>${esc(g.note.replaceAll("`", ""))}</p>
-      <div class="grid">${screens
-        .filter((s) => s.file.startsWith(`${g.dir}/`))
-        .map(figure)
-        .join("")}
-      </div>
-    </section>`,
-    )
-    .join("")}
-  </main>
-</body>
-</html>
-`;
+// The gallery opens on the workspaces; the inventory keeps the order in which a person meets the screens.
+const order = [
+  "candidate",
+  "recruiter",
+  "admin",
+  "avatars",
+  "account",
+  "auth",
+  "public",
+];
+const rank = (dir) => order.indexOf(dir);
+const data = {
+  groups: groups
+    .map((g) => ({ dir: g.dir, ...g.vi }))
+    .sort((a, b) => rank(a.dir) - rank(b.dir)),
+  screens: screens
+    .toSorted((a, b) => rank(a.file.split("/")[0]) - rank(b.file.split("/")[0]))
+    .map((s) => ({
+      id: s.id,
+      group: s.file.split("/")[0],
+      kind: s.kind,
+      ...s.vi,
+      en: s.name,
+      route: s.route,
+      thumb: `thumbs/${s.file.split("/")[1]}.webp`,
+      desktop: `${s.file}.webp`,
+      mobile: mobile.get(s.id),
+      dark: dark.get(s.id),
+    })),
+};
+const html = readFileSync(join(here, "gallery.html"), "utf8").replace(
+  "/*DATA*/",
+  () => JSON.stringify(data).replaceAll("<", "\\u003c"),
+);
 writeFileSync(join(here, "index.html"), html);
-console.log(`${screens.length} screens, ${mobile.size} mobile, ${dark.size} dark`);
+console.log(
+  `${screens.length} screens, ${mobile.size} mobile, ${dark.size} dark`,
+);

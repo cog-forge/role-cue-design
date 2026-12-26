@@ -4,20 +4,20 @@ Mở [`index.html`](./index.html) bằng trình duyệt để xem component và 
 
 RoleCue giúp ứng viên luyện phỏng vấn kỹ thuật theo đúng mô tả công việc họ nhắm tới, và giúp nhà tuyển dụng sàng lọc bằng cùng một cách hỏi. Có ba không gian làm việc: **Ứng viên**, **Nhà tuyển dụng**, **Quản trị viên**. Giao diện có tiếng Anh và tiếng Việt.
 
-**Tinh thần:** bình tĩnh và thân thiện, như một người bạn ngồi tập cùng trước buổi phỏng vấn thật. Màu chủ đạo là **xanh pastel**, chữ màu mực navy thay cho đen, hình khối tròn, nút bấm có cảm giác như phím.
+**Tinh thần:** bình tĩnh và thân thiện, như một người bạn ngồi tập cùng trước buổi phỏng vấn thật. Người bạn đó là **Cue**, cá voi mascot của RoleCue, xem [`mascot.md`](./mascot.md). Màu chủ đạo là **xanh pastel**, chữ màu mực navy thay cho đen, hình khối tròn, nút bấm có cảm giác như phím.
 
 Token giữ đúng tên biến shadcn mà frontend đang dùng (`background`, `primary`, `card`…), nên đổi giá trị trong `frontend/src/app/globals.css` là cả app đổi theo.
 
 ## Phần giữ nguyên
 
 - **Landing và các trang công khai** (`/`, `/pricing`, `/terms`, `/privacy`) giữ nguyên bảng màu và font. Các trang này gắn `data-rolecue-theme="light"`, và bảng màu của chúng là theme `public` ở đây.
-- **Sidebar** giữ nguyên bố cục, màu và font. Các token `sidebar-*` là giá trị gốc.
+- **Sidebar** giữ nguyên thứ tự mục, nhóm và font. Từ bản 3, nền nhạt hẳn đi và thứ bậc chữ được đổi lại.
 - **Logo và icon ứng dụng** giữ nguyên. Xem mục **Logo**.
 - **Thư viện:** shadcn/ui trên Radix, Tailwind v4, Lucide, Motion, Recharts, TanStack Query.
 
 ## Năm nguyên tắc
 
-1. **Pastel làm nền, xanh đậm để bấm.** Mảng lớn dùng `background`, `secondary`, `hero`. Màu đậm `primary` chỉ dành cho nút chính, mục đang chọn và thanh tiến độ. Chữ trắng không bao giờ nằm trên nền pastel.
+1. **Khung nhạt, trang trắng, xanh đậm để bấm.** Sidebar chỉ hơi xanh để nội dung sáng nhất. Mảng pastel dành cho mục đang mở, `hero` và các ô `muted`. Màu đậm `primary` chỉ dành cho nút chính, mục đang chọn và thanh tiến độ. Chữ trắng không bao giờ nằm trên nền pastel.
 2. **Một việc tiếp theo.** Mỗi màn hình có một nút `primary` và tối đa một mảng `hero`. Nếu đầu trang đã có nút `primary` thì nút trong mảng `hero` là nút trắng.
 3. **Màu phải có nghĩa.** Mỗi chủ đề có một màu `tone-*` cố định trên mọi trang. Trạng thái dùng badge có icon và chữ. Không tô viền thẻ cho vui.
 4. **Điểm của AI đi kèm bằng chứng.** Điểm luôn có "/ 100", phạm vi chấm và câu trả lời làm căn cứ. Điểm thấp không đổi sang màu đỏ.
@@ -33,6 +33,7 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 | Nút | "Bắt đầu phỏng vấn luyện tập", "Duyệt CV", "Nạp và đăng tin" |
 | Trạng thái rỗng | "Bạn chưa có buổi luyện tập nào. Hãy bắt đầu để xem phản hồi tại đây." |
 | Xong việc | "Bạn đã xử lý xong mọi việc" |
+| Cue nói | "Chào mừng bạn quay lại!", "Ai cũng có lúc quên mà." |
 | Lỗi | "Không thể tải đơn ứng tuyển của bạn." kèm nút "Thử lại" |
 | Đang chờ | "Buổi phỏng vấn của bạn đang được đánh giá" |
 
@@ -42,7 +43,8 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 
 ## Màu
 
-- **Nền và mực:** `background` là xanh trời rất nhạt, để thẻ `card` trắng nổi lên. Chữ dùng `foreground` (13.8:1), chữ phụ dùng `muted-foreground` (6.3:1).
+- **Nền và mực:** `background` gần như trắng, chỉ ngả xanh một chút. Thẻ `card` tách ra bằng một đường viền mảnh và bóng ánh xanh. Chữ dùng `foreground` (14.5:1), chữ phụ dùng `muted-foreground` (6.6:1).
+- **Sidebar:** `sidebar` là nền hơi xanh. Tên trang màu `sidebar-foreground` (11.71:1). Tên nhóm nhỏ và nhạt hơn (5.48:1), không có khung và không có icon. Mục đang mở nằm trên viên `sidebar-current`, chữ và icon màu `brand-primary-ink`.
 - **Xanh RoleCue:** `primary` cho nút chính, chữ trắng đạt 4.9:1. `brand-deep` là cạnh dưới của nút và màu khi rê chuột. Khi xanh làm chữ hoặc link, dùng `brand-primary-ink`.
 - **Mảng hero:** `hero` nối tiếp mảng xanh pastel của landing vào trong app. Chữ dùng `hero-foreground`, chữ phụ dùng `hero-muted`.
 - **Màu theo chủ đề:** mỗi `tone-*` có một nền `-soft`. Dùng qua IconTile.
@@ -60,7 +62,7 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 
 - **Trạng thái:** tốt là `rolecue-status-on-ink` trên `rolecue-status-on-bg`. Lỗi và xoá là `destructive`.
 - **Biểu đồ:** `chart-1` là kỳ hiện tại, đường nét đứt `muted-foreground` là kỳ trước. Từ hai chuỗi trở lên luôn có chú giải.
-- **Theme:** `light` là bản mới. `dark` giữ nền xám đậm cũ, thêm bảng màu chủ đề và nút phím bấm. `public` là bảng màu gốc cho landing.
+- **Theme:** `light` là bản mới. `dark` giữ nền xám đậm cũ, sidebar xám xanh, thêm bảng màu chủ đề và nút phím bấm. `public` là bảng màu gốc cho landing.
 
 ## Chữ
 
@@ -85,12 +87,13 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 ## Chuyển động
 
 - Rê chuột và bấm: 150 đến 250ms, đường cong `cubic-bezier(0.22, 1, 0.36, 1)`.
+- Cue thở, chớp mắt, vẫy đuôi rất chậm. Trong toast, Cue nhô lên trong 0,7 giây.
 - Thẻ dashboard hiện dần khi tải trang, mỗi thẻ cách nhau 50ms. Số đếm lên một lần.
 - Khi bật `prefers-reduced-motion`: hiện thẳng trạng thái cuối, nút không lún.
 
 ## Bố cục màn hình
 
-- **Khung chung:** sidebar trắng nổi bên trái, thanh đầu trang có đường dẫn, số coin và ngôn ngữ. Nội dung rộng tối đa 1280px và luôn lấp hết bề ngang khung, để tiêu đề và thẻ thẳng một mép trái.
+- **Khung chung:** sidebar nhạt nổi bên trái, mục đang mở là một viên pastel, thanh đầu trang có đường dẫn, số coin và ngôn ngữ. Nội dung rộng tối đa 1280px và luôn lấp hết bề ngang khung, để tiêu đề và thẻ thẳng một mép trái.
 - **Đầu trang:** trang mục lớn có IconTile cỡ `xl` mang icon của sidebar và màu chủ đề. Trang chi tiết có link quay lại thay cho ô icon. Sau đó là tiêu đề, trạng thái và ngày, một câu mô tả, nút ở bên phải. Không đặt nhãn nhỏ phía trên tiêu đề, không kẻ đường dưới tiêu đề.
 - **Trang chi tiết:** cột chính và cột phụ 320 đến 336px cho thông tin nhanh, trạng thái và quyết định. Trên điện thoại cột phụ xuống dưới, trừ tin tuyển dụng, vì nút ứng tuyển nằm ở đó.
 - **Trong một thẻ:** con số nằm trên ô nền `muted` không viền. Hàng đang chọn dùng nền `accent`. Hàng tiêu đề của bảng dùng nền `muted`.
@@ -104,10 +107,11 @@ Xưng "bạn", câu ngắn, nói rõ việc cần làm. Nút bắt đầu bằng
 
 ## Component
 
-Mười component chạy trực tiếp ở mục Components (`window.RoleCue`, React 18, CSS chỉ dùng token): Button, HeroCard, StatCard, ScoreCard, IconTile, StatusBadge, SegmentedTabs, Field, DataTable, EmptyState. Đây là bản viết tay theo component shadcn trong repo, để xem và để công cụ thiết kế dùng. Khi viết code cho app, dùng component thật ở `frontend/src/components/ui`. README của từng component ghi đường dẫn.
+Mười ba component chạy trực tiếp ở mục Components (`window.RoleCue`, React 18, CSS chỉ dùng token): Cue, Toast, SidebarNav, Button, HeroCard, StatCard, ScoreCard, IconTile, StatusBadge, SegmentedTabs, Field, DataTable, EmptyState. Đây là bản viết tay theo component shadcn trong repo, để xem và để công cụ thiết kế dùng. Khi viết code cho app, dùng component thật ở `frontend/src/components/ui`. README của từng component ghi đường dẫn.
 
 ## Chưa đồng bộ
 
 - Các component shadcn khác (accordion, alert, checkbox, command, dialog, dropdown-menu, popover, radio-group, sheet, switch, tooltip…) đã theo token mới trong code, nhưng chưa có preview ở đây.
 - Màu nhãn và chủ đề do người dùng tự chọn trong ngân hàng câu hỏi vẫn là bảng màu riêng, để các lựa chọn khác hẳn nhau.
-- Thông báo toast vẫn là nền đen của `goey-toast`.
+- Bản code đang ở nhánh `feature/pastel-ui-cue-mascot` của repo app, chưa vào `main`. Xem [`handoff/`](../handoff/README.md).
+- Phòng phỏng vấn giữ giao diện cũ và được thiết kế riêng.

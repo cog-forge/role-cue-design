@@ -6,8 +6,9 @@
 <style>
   html, body { margin: 0; background: var(--background); }
   .cover { position: relative; width: 960px; height: 288px; overflow: hidden; background: var(--background); }
-  svg { position: absolute; inset: 0; }
-  .hero { fill: var(--hero); } .brand { fill: var(--primary); } .deep { fill: var(--brand-deep); } .card { fill: var(--card); } .sun { fill: var(--tone-sun-soft); }
+  .slab { position: absolute; inset: 0 0 0 auto; width: 448px; border-radius: 30.8px 0 0 30.8px; background: var(--hero); }
+  .cue { position: absolute; right: 92px; bottom: -14px; }
+  .cue * { animation: none !important; }
   .text { position: absolute; left: 48px; bottom: 40px; max-width: 440px; }
   .name { margin: 0; font-family: var(--font-heading); font-size: 100px; line-height: .95; font-weight: 800; color: var(--foreground); }
   .tag { margin: 14px 0 0; font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 500; color: var(--muted-foreground); }
@@ -15,23 +16,13 @@
 </head>
 <body>
 <div class="cover">
-  <svg viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
-    <!--
-      blocks: hero slab 448x320 bleeding top, right and bottom; primary bubble 240x104 on a brand-deep edge (the key press); card bubble 208x88; tone-sun-soft pill 104x48
-      arrangement: two speech bubbles facing each other across the slab, question left and answer right
-      pattern: soft, large radii: half-round bubbles with one square corner, from the product itself, an interview is a question and an answer
-      scales: slab left corners radius-3xl (30.8), bubbles rx = half the short side, one corner radius-sm, steps of space-6 and space-8
-    -->
-    <path class="hero" d="M542.8-16H992V304H542.8A30.8 30.8 0 0 1 512 273.200V14.800A30.800 30.800 0 0 1 542.800-16Z"/>
-    <path class="card" d="M604 40H724A44 44 0 0 1 724 128H568.400A8.400 8.400 0 0 1 560 119.600V84A44 44 0 0 1 604 40Z"/>
-    <path class="deep" d="M740 150H860A52 52 0 0 1 912 202V245.600A8.400 8.400 0 0 1 903.600 254H740A52 52 0 0 1 740 150Z"/>
-    <path class="brand" d="M740 142H860A52 52 0 0 1 912 194V237.600A8.400 8.400 0 0 1 903.600 246H740A52 52 0 0 1 740 142Z"/>
-    <rect class="sun" x="808" y="60" width="104" height="48" rx="24"/>
-  </svg>
+  <div class="slab"></div>
+  <div class="cue" id="cue"></div>
   <div class="text">
     <h1 class="name">RoleCue</h1>
     <p class="tag">Luyện phỏng vấn kỹ thuật theo đúng công việc bạn nhắm tới.</p>
   </div>
 </div>
+<script>ReactDOM.createRoot(document.getElementById('cue')).render(React.createElement(window.RoleCue.Cue, { mood: 'hello', size: 272 }));</script>
 </body>
 </html>
